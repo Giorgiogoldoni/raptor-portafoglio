@@ -322,24 +322,32 @@ def main() -> None:
         return
 
     events = build_events(previous, current)
+    daily_report_date = now.date().isoformat()
+    daily_report_due = now.hour == 12 and now.minute >= 40 and previous.get("daily_report_date") != daily_report_date
     regime_events = []
     for name, snap in current.items():
         old_regime = previous.get("sources", {}).get(name, {}).get("regime", "")
         if old_regime and snap.get("regime") and old_regime != snap["regime"]:
             regime_events.append(f"{name}: {old_regime} → {snap['regime']}")
 
-    if events or regime_events:
+    if events or regime_events or daily_report_due:
         text_body, html_body = render(events, current, now)
         if regime_events:
             text_body += "\n\nCAMBI DI REGIME\n" + "\n".join(f"- {x}" for x in regime_events)
             html_body = html_body.replace("</body>", "<h3>Cambi di regime</h3><ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in regime_events) + "</ul></body>")
-        subject = f"RAPTOR consolidato — {len(events)} transizioni · {len(regime_events)} cambi regime"
+        daily_tag = " · riepilogo giornaliero" if daily_report_due else ""
+        subject = f"RAPTOR consolidato — {len(events)} transizioni · {len(regime_events)} cambi regime{daily_tag}"
         send_email(subject, text_body, html_body)
-        print(f"Email consolidata inviata: {len(events)} transizioni; {len(regime_events)} cambi regime.")
+        print(f"Email consolidata inviata: {len(events)} transizioni; {len(regime_events)} cambi regime; daily={daily_report_due}.")
     else:
         print("Nessuna nuova transizione: email non inviata.")
 
-    STATE_PATH.write_text(json.dumps({"initialized": True, "sources": current}, ensure_ascii=False, indent=2), encoding="utf-8")
+    new_state = {"initialized": True, "sources": current}
+    if daily_report_due:
+        new_state["daily_report_date"] = daily_report_date
+    elif previous.get("daily_report_date"):
+        new_state["daily_report_date"] = previous["daily_report_date"]
+    STATE_PATH.write_text(json.dumps(new_state, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":
