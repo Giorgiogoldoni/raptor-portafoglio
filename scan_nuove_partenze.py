@@ -237,6 +237,8 @@ def simboli_portafoglio():
 # ───────────────────────── email ─────────────────────────
 def build_email_html(items, generated_at, testo_regole, in_pf, r):
     tv_map = {'.MI': 'MIL:', '.DE': 'XETR:', '.PA': 'EURONEXT:', '.L': 'LSE:'}
+    buy_count = sum(1 for x in items if x.get('signal') == 'BUY')
+    watch_count = sum(1 for x in items if str(x.get('signal', '')).startswith('WATCHLIST'))
     rows = ''
     for i in items:
         yahoo = i['ticker_yf']
@@ -266,8 +268,8 @@ def build_email_html(items, generated_at, testo_regole, in_pf, r):
     return f"""<html><body style="font-family:Arial,sans-serif;background:#f6f8fa;padding:20px">
     <div style="max-width:900px;margin:0 auto;background:#fff;border-radius:8px;overflow:hidden;border:1px solid #e1e4e8">
       <div style="background:#1a1816;color:#fff;padding:16px 20px">
-        <h2 style="margin:0;font-size:18px">🟢 Nuove Partenze — {len(items)} strumenti</h2>
-        <div style="font-size:11px;opacity:.7">Dati core aggiornati: {generated_at}</div>
+        <h2 style="margin:0;font-size:18px">Screening tecnico — {buy_count} BUY · {watch_count} WATCHLIST</h2>
+        <div style="font-size:11px;opacity:.7">Dati core aggiornati: {generated_at} · {len(items)} strumenti selezionati</div>
       </div>
       <table style="width:100%;border-collapse:collapse">
         <thead><tr style="background:#f6f8fa;font-size:11px;color:#666;text-align:left">
@@ -279,7 +281,7 @@ def build_email_html(items, generated_at, testo_regole, in_pf, r):
         <tbody>{rows}</tbody>
       </table>
       <div style="padding:12px 20px;font-size:10px;color:#999;line-height:1.5">
-        {testo_regole}<br>Fonte dati: <a href="https://giorgiogoldoni.github.io/core/">core</a> (non è un consiglio di investimento).
+        {testo_regole}<br>Fonte dati: <a href="https://giorgiogoldoni.github.io/core/">core</a>. BUY e WATCHLIST sono segnali di screening tecnico, non ordini né posizioni effettive.
       </div>
     </div>
     </body></html>"""
@@ -347,9 +349,13 @@ def main():
     in_pf = simboli_portafoglio()
     output = {
         'generated_at': now.isoformat(), 'core_generated_at': scores.get('generated_at'),
-        'count': len(top), 'regole': rules, 'statistiche': stats,
+        'count': len(top),
+        'buy_count': sum(1 for i in top if i.get('signal') == 'BUY'),
+        'watchlist_count': sum(1 for i in top if str(i.get('signal', '')).startswith('WATCHLIST')),
+        'regole': rules, 'statistiche': stats,
         'items': [{
             'ticker': i['ticker_yf'], 'nome': i.get('name', ''), 'asset_class': i.get('asset_class'),
+            'asset_class_confidence': i.get('asset_class_confidence'),
             'score': i.get('score_operativo'), 'sar_age': i.get('sar_age'), 'prezzo': i.get('close'),
             'signal': i.get('signal'), 'ao_ok': i.get('_ao'),
             'er': None if i.get('_er') is None else round(i['_er'], 3),
@@ -361,7 +367,9 @@ def main():
 
     if not top:
         print("Nessuna nuova partenza oggi con queste regole — invio comunque la mail con le regole usate")
-    send_email(f"🟢 Nuove Partenze — {len(top) if top else 'nessuna'} {'strumenti ' if top else ''}· {now.strftime('%d/%m')}",
+    n_buy = sum(1 for i in top if i.get('signal') == 'BUY')
+    n_watch = sum(1 for i in top if str(i.get('signal', '')).startswith('WATCHLIST'))
+    send_email(f"RAPTOR Screening — {n_buy} BUY · {n_watch} WATCHLIST · {now.strftime('%d/%m')}",
                build_email_html(top, scores.get('generated_at', '—'), testo, in_pf, rules))
 
 
