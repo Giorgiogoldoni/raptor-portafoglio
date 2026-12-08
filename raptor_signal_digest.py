@@ -89,7 +89,7 @@ def snapshot_sniper(state: dict, scan: dict) -> dict:
     exits = state.get("pending_exits") or {}
     signals = {x.get("symbol"): x for x in state.get("signals", []) if x.get("symbol")}
     return {
-        "timestamp": scan.get("generated_at", ""),
+        "timestamp": scan.get("generated_at") or scan.get("run_at_utc", ""),
         "paper_only": state.get("paper_only") is True,
         "freshness": scan.get("market_data_freshness", "NON DISPONIBILE"),
         "expected_last_market_date": scan.get("expected_last_market_date", "n/d"),
