@@ -7,8 +7,9 @@ on:
       - 'raptor_signal_digest.py'
       - '.github/workflows/signal_digest.yml'
   schedule:
-    # 15 e 45 minuti: dopo gli aggiornamenti orari dei motori One e Two
-    - cron: '15,45 6-18 * * 1-5'
+    # Controlli ogni 30 minuti, inclusa la fascia serale dopo SniperChatGPT PAPER.
+    # UTC 22:15/22:45 = 23:15/23:45 Europe/Rome in inverno.
+    - cron: '15,45 6-22 * * 1-5'
   workflow_dispatch:
 
 concurrency:
