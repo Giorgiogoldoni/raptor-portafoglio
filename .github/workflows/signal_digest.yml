@@ -26,8 +26,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Esegui digest da repository ChatGPT
         env:
-          EMAIL_USER: \${{ secrets.EMAIL_USER }}
-          EMAIL_PASS: \${{ secrets.EMAIL_PASS }}
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
         run: python raptor_signal_digest.py
       - name: Salva stato anti-duplicati
         run: |
