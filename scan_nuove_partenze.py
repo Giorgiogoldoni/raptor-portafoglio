@@ -122,6 +122,10 @@ def candidati_sar(scores, r):
             continue
         if i.get('asset_class') not in r['classi']:
             continue
+        # Le classi assegnate per fallback (equity per esclusione) non sono
+        # sufficienti per una proposta BUY: prima serve una classificazione verificata.
+        if i.get('asset_class_confidence') != 'keyword_match':
+            continue
         if (i.get('score_operativo') or 0) < r['punteggio_min']:
             continue
         if r['segnali_ammessi'] and i.get('signal') not in r['segnali_ammessi']:
