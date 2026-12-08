@@ -23,6 +23,8 @@ SOURCES = {
     "RAPTOR One": "https://raw.githubusercontent.com/Giorgiogoldoni/raptor-one/main/raptor_data.json",
     "RAPTOR Two": "https://raw.githubusercontent.com/Giorgiogoldoni/raptor-two/main/raptor_two.json",
 }
+SNIPER_STATE_URL = "https://raw.githubusercontent.com/Giorgiogoldoni/sniperchatgpt/main/data/paper_state.json"
+SNIPER_SCAN_URL = "https://raw.githubusercontent.com/Giorgiogoldoni/sniperchatgpt/main/data/last_scan_report.json"
 ONE_ALERTS = {
     ("", "BUY1"), ("WATCH", "BUY1"), ("EXIT1", "BUY1"), ("EXIT2", "BUY1"),
     ("", "BUY2"), ("WATCH", "BUY2"), ("EXIT1", "BUY2"), ("EXIT2", "BUY2"),
@@ -81,6 +83,24 @@ def snapshot_two(data: dict) -> dict:
     return {"timestamp": data.get("timestamp", ""), "regime": data.get("regime", ""), "symbols": symbols}
 
 
+def snapshot_sniper(state: dict, scan: dict) -> dict:
+    positions = state.get("positions") or {}
+    entries = state.get("pending_entries") or {}
+    exits = state.get("pending_exits") or {}
+    signals = {x.get("symbol"): x for x in state.get("signals", []) if x.get("symbol")}
+    return {
+        "timestamp": scan.get("generated_at", ""),
+        "paper_only": state.get("paper_only") is True,
+        "freshness": scan.get("market_data_freshness", "NON DISPONIBILE"),
+        "expected_last_market_date": scan.get("expected_last_market_date", "n/d"),
+        "observed_last_market_date": scan.get("observed_last_market_date") or scan.get("last_completed_market_date") or "n/d",
+        "positions": positions,
+        "pending_entries": entries,
+        "pending_exits": exits,
+        "signals": signals,
+    }
+
+
 def action_for_one(new: str) -> str:
     return {"BUY1": "ACQUISTA", "BUY2": "ACQUISTA", "BUY3": "ACQUISTA",
             "EXIT1": "ALLEGGERISCI", "EXIT2": "VENDI"}.get(new, "VERIFICA")
@@ -127,6 +147,54 @@ def build_events(previous: dict, current: dict) -> list[dict]:
                     "action": action_for_two(new), "transition": f"{old} → {new}",
                     "score": item.get("score"), "price": item.get("price"), "entry": item.get("entry"),
                 })
+    old_paper = previous.get("sources", {}).get("SniperChatGPT PAPER", {})
+    paper = current.get("SniperChatGPT PAPER", {})
+    if old_paper.get("timestamp") and old_paper.get("timestamp") != paper.get("timestamp"):
+        old_entries = old_paper.get("pending_entries", {})
+        for ticker, entry in paper.get("pending_entries", {}).items():
+            if ticker not in old_entries or old_entries.get(ticker) != entry:
+                sig = paper.get("signals", {}).get(ticker, {})
+                events.append({
+                    "ticker": ticker, "name": sig.get("name", ""), "source": "SniperChatGPT PAPER",
+                    "action": "ACQUISTA PAPER", "transition": "nuovo ingresso in attesa",
+                    "score": sig.get("score"), "price": sig.get("close"), "entry": entry.get("signal_date", ""),
+                })
+        old_exits = old_paper.get("pending_exits", {})
+        for ticker, reason in paper.get("pending_exits", {}).items():
+            if ticker not in old_exits or old_exits.get(ticker) != reason:
+                pos = paper.get("positions", {}).get(ticker, {})
+                events.append({
+                    "ticker": ticker, "name": pos.get("name", ""), "source": "SniperChatGPT PAPER",
+                    "action": "VENDI PAPER", "transition": str(reason),
+                    "score": "", "price": pos.get("latest_close"), "entry": pos.get("entry_date", ""),
+                })
+        old_positions = old_paper.get("positions", {})
+        for ticker, pos in paper.get("positions", {}).items():
+            if ticker not in old_positions:
+                events.append({
+                    "ticker": ticker, "name": pos.get("name", ""), "source": "SniperChatGPT PAPER",
+                    "action": "MANTIENI PAPER", "transition": "nuova posizione PAPER aperta",
+                    "score": "", "price": pos.get("latest_close"), "entry": pos.get("entry_date", ""),
+                })
+        for ticker, pos in old_positions.items():
+            if ticker not in paper.get("positions", {}):
+                events.append({
+                    "ticker": ticker, "name": pos.get("name", ""), "source": "SniperChatGPT PAPER",
+                    "action": "POSIZIONE CHIUSA PAPER", "transition": "non più presente nello stato PAPER",
+                    "score": "", "price": pos.get("latest_close"), "entry": pos.get("entry_date", ""),
+                })
+        if old_paper.get("freshness") == "OK" and paper.get("freshness") != "OK":
+            events.append({
+                "ticker": "QUALITÀ DATI", "name": "SniperChatGPT", "source": "SniperChatGPT PAPER",
+                "action": "ALERT DATI", "transition": f"freschezza {paper.get('freshness')}",
+                "score": "", "price": "", "entry": "",
+            })
+    if paper and paper.get("paper_only") is not True:
+        events.append({
+            "ticker": "PAPER_ONLY", "name": "SniperChatGPT", "source": "SniperChatGPT PAPER",
+            "action": "BLOCCO SICUREZZA", "transition": "stato PAPER_ONLY non confermato",
+            "score": "", "price": "", "entry": "",
+        })
     return events
 
 
@@ -157,12 +225,36 @@ def render(events: list[dict], current: dict, now: datetime) -> tuple[str, str]:
         f"- {name}: dati {snap.get('timestamp') or 'n/d'} | regime {snap.get('regime') or 'n/d'}"
         for name, snap in current.items()
     ]
+    paper = current.get("SniperChatGPT PAPER", {})
+    paper_entries = paper.get("pending_entries", {})
+    paper_positions = paper.get("positions", {})
+    paper_exits = paper.get("pending_exits", {})
+    signals = paper.get("signals", {})
+    buy_lines = [
+        f"- {ticker} — {signals.get(ticker, {}).get('name', 'n/d')} | data segnale {entry.get('signal_date', 'n/d')} | motivo {signals.get(ticker, {}).get('reason', 'breakout/strategia PAPER')}"
+        for ticker, entry in sorted(paper_entries.items())
+    ]
+    hold_lines = [
+        f"- {ticker} — {pos.get('name', 'n/d')} | entrata {pos.get('entry_date', 'n/d')} @ {pos.get('entry_price', 'n/d')} | ultimo close {pos.get('latest_close', 'n/d')} ({pos.get('latest_price_date', 'n/d')}) | P/L {pos.get('unrealized_return_pct', 'n/d')}% | stop {pos.get('stop_price', 'n/d')}"
+        for ticker, pos in sorted(paper_positions.items())
+    ]
+    sell_lines = [
+        f"- {ticker} — {paper_positions.get(ticker, {}).get('name', 'n/d')} | motivo {reason}"
+        for ticker, reason in sorted(paper_exits.items())
+    ]
+    paper_sections = (
+        "\n\nSNIPERCHATGPT — ACQUISTA (PAPER)\n" + ("\n".join(buy_lines) if buy_lines else "Nessun ingresso in attesa.")
+        + "\n\nSNIPERCHATGPT — MANTIENI (PAPER)\n" + ("\n".join(hold_lines) if hold_lines else "Nessuna posizione aperta.")
+        + "\n\nSNIPERCHATGPT — VENDI (PAPER)\n" + ("\n".join(sell_lines) if sell_lines else "Nessuna uscita in attesa.")
+        + f"\n\nControllo dati PAPER: {paper.get('freshness', 'n/d')} | seduta attesa {paper.get('expected_last_market_date', 'n/d')} | osservata {paper.get('observed_last_market_date', 'n/d')}."
+    )
     text_body = (
         "RAPTOR — RIEPILOGO SEGNALI CONSOLIDATO\n"
         f"{now.strftime('%d/%m/%Y %H:%M')} Europe/Rome\n\n"
         + ("\n".join(rows) if rows else "Nessun nuovo cambio operativo.")
         + "\n\nAGGIORNAMENTO FONTI\n" + "\n".join(source_lines)
-        + "\n\nNOTA: sono transizioni dei motori, non posizioni effettivamente detenute né ordini impartiti. "
+        + paper_sections
+        + "\n\nNOTA: le transizioni RAPTOR non sono posizioni effettivamente detenute né ordini impartiti. "
           "MANTIENI riguarda solo posizioni reali/PAPER registrate nei rispettivi portafogli."
     )
     html_rows = "".join(
@@ -182,8 +274,14 @@ def render(events: list[dict], current: dict, now: datetime) -> tuple[str, str]:
         "<tr><th>Azione</th><th>Ticker</th><th>Strumento</th><th>Motore</th><th>Transizione</th><th>Score</th></tr>"
         + html_rows + "</table><h3>Aggiornamento fonti</h3><ul>"
         + "".join(f"<li>{html.escape(line[2:])}</li>" for line in source_lines)
-        + "</ul><p><b>Nota:</b> transizioni dei motori, non posizioni detenute né ordini. "
-          "MANTIENI riguarda solo posizioni reali/PAPER registrate nei rispettivi portafogli.</p>"
+        + "</ul><h3>SniperChatGPT — ACQUISTA (PAPER)</h3><ul>"
+        + ("".join(f"<li>{html.escape(x[2:])}</li>" for x in buy_lines) if buy_lines else "<li>Nessun ingresso in attesa.</li>")
+        + "</ul><h3>SniperChatGPT — MANTIENI (PAPER)</h3><ul>"
+        + ("".join(f"<li>{html.escape(x[2:])}</li>" for x in hold_lines) if hold_lines else "<li>Nessuna posizione aperta.</li>")
+        + "</ul><h3>SniperChatGPT — VENDI (PAPER)</h3><ul>"
+        + ("".join(f"<li>{html.escape(x[2:])}</li>" for x in sell_lines) if sell_lines else "<li>Nessuna uscita in attesa.</li>")
+        + f"</ul><p>Controllo dati PAPER: {html.escape(str(paper.get('freshness', 'n/d')))} | seduta attesa {html.escape(str(paper.get('expected_last_market_date', 'n/d')))} | osservata {html.escape(str(paper.get('observed_last_market_date', 'n/d')))}.</p>"
+        + "<p><b>Nota:</b> le transizioni RAPTOR non sono posizioni effettive né ordini. Le sezioni SniperChatGPT sono esclusivamente simulazioni PAPER.</p>"
         "</body></html>"
     )
     return text_body, html_body
@@ -208,9 +306,12 @@ def send_email(subject: str, text_body: str, html_body: str) -> None:
 def main() -> None:
     now = datetime.now(ZoneInfo("Europe/Rome"))
     current_raw = {name: fetch_json(url) for name, url in SOURCES.items()}
+    sniper_state = fetch_json(SNIPER_STATE_URL)
+    sniper_scan = fetch_json(SNIPER_SCAN_URL)
     current = {
         "RAPTOR One": snapshot_one(current_raw["RAPTOR One"]),
         "RAPTOR Two": snapshot_two(current_raw["RAPTOR Two"]),
+        "SniperChatGPT PAPER": snapshot_sniper(sniper_state, sniper_scan),
     }
     previous = load_state()
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
