@@ -1,0 +1,39 @@
+name: RAPTOR Consolidated Signal Digest
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'raptor_signal_digest.py'
+      - '.github/workflows/signal_digest.yml'
+  schedule:
+    # 15 e 45 minuti: dopo gli aggiornamenti orari dei motori One e Two
+    - cron: '15,45 6-18 * * 1-5'
+  workflow_dispatch:
+
+concurrency:
+  group: raptor-consolidated-digest
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Esegui digest da repository ChatGPT
+        env:
+          EMAIL_USER: \${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: \${{ secrets.EMAIL_PASS }}
+        run: python raptor_signal_digest.py
+      - name: Salva stato anti-duplicati
+        run: |
+          git config user.name "RAPTOR Digest Bot"
+          git config user.email "raptor-digest-bot@users.noreply.github.com"
+          git add data/raptor_signal_digest_state.json
+          git diff --cached --quiet || git commit -m "RAPTOR digest: aggiorna stato anti-duplicati"
+          git pull --rebase origin main
+          git push
