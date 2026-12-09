@@ -1,0 +1,14 @@
+{
+  "initialized": true,
+  "signatures": {
+    "portfolio": "416a1eebbfcca08299b285cc7632d6ad4db62a1f8be149397f3340c1766a4910",
+    "targets": "06d8622cfd471898a95ce73e58b91dad98b5b79412419ffe8926c11ae3cc2949",
+    "ledger": "3e2764c494cf5703de3e08c95dada4eb5f43ada07013728e5decdccc2a98218a"
+  },
+  "flags": [
+    "posizioni personali non aggiornate",
+    "strumenti da confermare"
+  ],
+  "last_checked": "2026-12-09T01:58:13.731862+01:00",
+  "weekly_report_date": ""
+}
