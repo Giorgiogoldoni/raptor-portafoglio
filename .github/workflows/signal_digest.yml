@@ -33,8 +33,8 @@ jobs:
       - name: Email fiscale TAX-ETP separata
         continue-on-error: true
         env:
-          EMAIL_USER: \u0024{{ secrets.EMAIL_USER }}
-          EMAIL_PASS: \u0024{{ secrets.EMAIL_PASS }}
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
         run: python tax_email_digest.py
       - name: Salva stato anti-duplicati
         run: |
