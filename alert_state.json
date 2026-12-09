@@ -1,114 +1,66 @@
 {
   "LCOP.MI": {
     "zona": "LONG",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
   "2PAL.MI": {
-    "zona": "LONG",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "zona": "USCITA",
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
   "NCLR.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "zona": "WATCH",
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
   "HSTE.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
   "INDO.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
   "BATT.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "zona": "WATCH",
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
   "HIM3.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "XFVT.MI": {
-    "zona": "LONG",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
   "WRNW.MI": {
-    "zona": "LONG",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "zona": "WATCH",
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
   "INRG.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "XNAS.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "SEML.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "XEON.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "STHE.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "GLUG.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "LGGL.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "SP1E.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "GERD.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "LABL.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "SUSW.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
-  },
-  "STHY.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "zona": "WATCH",
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
   "IEMB.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
-  "EMLI.MI": {
+  "LCOC.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
-  "MLAY.DE": {
+  "VUKE.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
-  "WWRD.MI": {
+  "IEMO.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
-  "WSPX.MI": {
+  "MEUD.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
-  "WRTY.MI": {
+  "DJLEV.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   },
-  "IWVL.MI": {
+  "WS5X.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-09T04:25:06.096345"
+    "last_sent": "2026-12-09T21:11:55.824991"
   }
 }
