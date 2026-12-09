@@ -1,0 +1,53 @@
+name: TAX-ETP-MANAGER Independent Email
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tax_etp_digest.py'
+      - '.github/workflows/tax_etp_digest.yml'
+  schedule:
+    # Controllo separato dal digest RAPTOR, con invio solo su variazioni utili.
+    - cron: '20,50 6-22 * * 1-5'
+  workflow_dispatch:
+
+concurrency:
+  # Serializza gli aggiornamenti di stato con il digest RAPTOR nello stesso repository.
+  group: raptor-consolidated-digest
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  tax-email:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Controlla TAX-ETP-MANAGER e invia email separata
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
+        run: python tax_etp_digest.py
+      - name: Salva stato anti-duplicati
+        run: |
+          git config user.name "TAX ETP Digest Bot"
+          git config user.email "tax-etp-digest-bot@users.noreply.github.com"
+          git add data/tax_etp_digest_state.json
+          if git diff --cached --quiet; then
+            echo "Nessun aggiornamento dello stato."
+          else
+            git commit -m "TAX ETP digest: aggiorna stato anti-duplicati"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push; then exit 0; fi
+              echo "Push attempt $attempt failed; retrying after sync."
+              sleep 2
+            done
+            exit 1
+          fi
