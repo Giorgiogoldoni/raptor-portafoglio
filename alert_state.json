@@ -1,66 +1,54 @@
 {
   "LCOP.MI": {
-    "zona": "LONG",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "zona": "USCITA",
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
   "2PAL.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "zona": "WATCH",
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
   "NCLR.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
   "HSTE.MI": {
-    "zona": "WATCH",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "zona": "LONG",
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
   "INDO.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
   "BATT.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
   "HIM3.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
   "WRNW.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
   "INRG.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
-  "IEMB.MI": {
+  "ISPY.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
-  "LCOC.MI": {
+  "STHE.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-09T21:11:55.824991"
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
-  "VUKE.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T21:11:55.824991"
+  "LTAM.MI": {
+    "zona": "WATCH",
+    "last_sent": "2026-12-10T23:08:43.183351"
   },
-  "IEMO.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T21:11:55.824991"
-  },
-  "MEUD.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T21:11:55.824991"
-  },
-  "DJLEV.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T21:11:55.824991"
-  },
-  "WS5X.MI": {
-    "zona": "USCITA",
-    "last_sent": "2026-12-09T21:11:55.824991"
+  "XNAS.MI": {
+    "zona": "WATCH",
+    "last_sent": "2026-12-10T23:08:43.183351"
   }
 }
