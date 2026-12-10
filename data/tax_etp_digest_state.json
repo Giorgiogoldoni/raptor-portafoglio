@@ -2,7 +2,7 @@
   "portfolio_hash": "25e2e54eba2b15f43b639b8aae255ba493f64133c9f6f5984a4c5f0be63de1da",
   "ledger_hash": "3e2764c494cf5703de3e08c95dada4eb5f43ada07013728e5decdccc2a98218a",
   "portfolio_as_of": "2026-11-14",
-  "portfolio_age_days": 25,
+  "portfolio_age_days": 26,
   "position_count": 18,
   "unverified_positions": [
     "IMEU",
@@ -14,7 +14,7 @@
     "distribuzioni": 0
   },
   "market_as_of": "2026-11-13",
-  "market_age_days": 26,
+  "market_age_days": 27,
   "market_status": "partial",
   "market_instrument_count": 16,
   "quality": {
