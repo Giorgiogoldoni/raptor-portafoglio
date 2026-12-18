@@ -2,4038 +2,4038 @@
   "initialized": true,
   "sources": {
     "RAPTOR One": {
-      "timestamp": "2026-12-18T11:47:43.209134",
-      "regime": "ATTENZIONE",
+      "timestamp": "2026-12-18T17:08:14.404299",
+      "regime": "NORMALE",
       "symbols": {
         "IAEX": {
           "signal": "BUY2",
-          "score": 39.4,
-          "price": 110.72,
+          "score": 47.3,
+          "price": 111.5,
           "name": "iShares AEX UCITS ETF EUR (Dist)",
           "entry": "17/12/2026"
         },
         "TOF": {
-          "signal": "EXIT2",
-          "score": 15.4,
-          "price": 93.35,
+          "signal": "BUY2",
+          "score": 43.3,
+          "price": 94.26,
           "name": "VanEck Multi-Asset Growth Allocation UCITS ETF",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "18MN": {
           "signal": "EXIT2",
-          "score": 10.5,
-          "price": 14.61,
+          "score": 14.5,
+          "price": 14.746,
           "name": "Amundi Index Solutions - Amundi MSCI Switzerland UCITS ETF-C",
           "entry": "17/12/2026"
         },
         "CBUH": {
           "signal": "BUY2",
-          "score": 46.9,
-          "price": 6.728,
+          "score": 59.9,
+          "price": 6.817,
           "name": "iShares MSCI World Momentum Factor Advanced UCITS ETF USD (A",
           "entry": "16/12/2026"
         },
         "CEB4": {
           "signal": "EXIT2",
-          "score": 17.1,
-          "price": 6.611,
+          "score": 18.4,
+          "price": 6.664,
           "name": "iShares Core FTSE 100 UCITS ETF EUR Hedged (Acc)",
           "entry": "09/12/2026"
         },
         "GXDW": {
           "signal": "BUY1",
-          "score": 82.6,
+          "score": 92.3,
           "price": 23.394,
           "name": "Global X Dorsey Wright Thematic ETF",
           "entry": "17/12/2026"
         },
         "DBZB": {
           "signal": "WATCH",
-          "score": 24.3,
-          "price": 207.6,
+          "score": 27.0,
+          "price": 207.58,
           "name": "Xtrackers II Global Government Bond UCITS ETF 1C - EUR Hedge",
           "entry": "17/12/2026"
         },
         "EUNY": {
           "signal": "BUY2",
-          "score": 42.8,
-          "price": 16.102,
+          "score": 50.0,
+          "price": 16.17,
           "name": "iShares EM Dividend UCITS ETF USD (Dist)",
           "entry": "16/12/2026"
         },
         "FTGM": {
           "signal": "BUY2",
-          "score": 47.1,
-          "price": 25.905,
+          "score": 65.6,
+          "price": 26.455,
           "name": "First Trust US Momentum UCITS ETF Class A USD Acc",
           "entry": "16/12/2026"
         },
         "IBCJ": {
           "signal": "EXIT2",
-          "score": 17.0,
-          "price": 34.995,
+          "score": 19.2,
+          "price": 35.235,
           "name": "iShares MSCI Poland UCITS ETF USD (Acc)",
           "entry": "07/12/2026"
         },
         "IQQ9": {
-          "signal": "WATCH",
-          "score": 6.4,
-          "price": 18.58,
+          "signal": "BUY2",
+          "score": 29.3,
+          "price": 18.774,
           "name": "iShares BIC 50 UCITS ETF USD (Dist)",
           "entry": "26/11/2026"
         },
         "IQQF": {
-          "signal": "EXIT2",
-          "score": 20.1,
-          "price": 72.47,
+          "signal": "EXIT1",
+          "score": 23.6,
+          "price": 73.4,
           "name": "iShares MSCI AC Far East ex-Japan UCITS ETF USD (Dist)",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "IS3C": {
           "signal": "EXIT2",
-          "score": 8.7,
-          "price": 63.25,
+          "score": 9.4,
+          "price": 63.408,
           "name": "iShares J.P. Morgan $ EM Bond EUR Hedged UCITS ETF (Dist)",
           "entry": "09/12/2026"
         },
         "IS3N": {
-          "signal": "EXIT1",
-          "score": 17.9,
-          "price": 44.16,
+          "signal": "BUY2",
+          "score": 61.9,
+          "price": 44.667,
           "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "IS3U": {
           "signal": "EXIT2",
-          "score": 16.0,
-          "price": 64.18,
+          "score": 17.2,
+          "price": 64.52,
           "name": "iShares MSCI France UCITS ETF EUR (Acc)",
           "entry": "09/12/2026"
         },
         "ISPA": {
-          "signal": "EXIT2",
-          "score": 15.6,
-          "price": 38.875,
+          "signal": "BUY2",
+          "score": 43.0,
+          "price": 39.265,
           "name": "iShares STOXX Global Select Dividend 100 UCITS ETF (DE) EUR ",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "IUSQ": {
           "signal": "BUY2",
-          "score": 43.8,
-          "price": 106.84,
+          "score": 58.6,
+          "price": 108.48,
           "name": "iShares MSCI All Country World UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "IUSS": {
           "signal": "BUY2",
-          "score": 34.3,
-          "price": 5.594,
+          "score": 41.2,
+          "price": 5.638,
           "name": "iShares MSCI Saudi Arabia Capped UCITS ETF USD (Acc)",
           "entry": "17/12/2026"
         },
         "LCUJ": {
           "signal": "BUY2",
-          "score": 51.1,
-          "price": 22.962,
+          "score": 63.0,
+          "price": 23.183,
           "name": "Amundi Core MSCI Japan UCITS ETF Acc",
           "entry": "16/12/2026"
         },
         "MJMT": {
           "signal": "BUY2",
-          "score": 39.1,
-          "price": 142.94,
+          "score": 46.5,
+          "price": 144.0,
           "name": "Amundi Index Solutions - Amundi MSCI Europe Momentum Factor ",
           "entry": "17/12/2026"
         },
         "QDVA": {
           "signal": "BUY1",
-          "score": 76.2,
-          "price": 17.112,
+          "score": 98.1,
+          "price": 17.362,
           "name": "iShares Edge MSCI USA Momentum Factor UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "SPYX": {
           "signal": "BUY1",
-          "score": 53.8,
-          "price": 127.64,
+          "score": 82.8,
+          "price": 128.94,
           "name": "State Street SPDR MSCI Emerging Markets Small Cap UCITS ETF",
           "entry": "16/12/2026"
         },
         "SXR1": {
           "signal": "EXIT2",
-          "score": 13.9,
-          "price": 207.9,
+          "score": 15.2,
+          "price": 209.75,
           "name": "iShares VII PLC - iShares Core MSCI Pac ex-Jpn ETF USD Acc",
           "entry": "10/12/2026"
         },
         "SXRT": {
-          "signal": "EXIT2",
-          "score": 15.4,
-          "price": 238.4,
+          "signal": "BUY2",
+          "score": 43.9,
+          "price": 239.75,
           "name": "iShares VII PLC - iShares Core EURO STOXX 50 ETF EUR Acc",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "SXRU": {
           "signal": "BUY2",
-          "score": 38.8,
-          "price": 559.0,
+          "score": 52.4,
+          "price": 569.1,
           "name": "iShares VII PLC - iShares Dow Jones Indust Avg ETF USD Acc",
           "entry": "17/12/2026"
         },
         "SXRW": {
           "signal": "EXIT2",
-          "score": 16.6,
-          "price": 263.05,
+          "score": 17.9,
+          "price": 264.95,
           "name": "iShares VII PLC - iShares Core FTSE 100 ETF GBP Acc",
           "entry": "10/12/2026"
         },
         "VGWE": {
           "signal": "BUY2",
-          "score": 37.5,
-          "price": 94.6,
+          "score": 46.4,
+          "price": 95.67,
           "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Ac",
           "entry": "17/12/2026"
         },
         "VUKG": {
           "signal": "EXIT2",
-          "score": 16.8,
-          "price": 68.37,
+          "score": 17.9,
+          "price": 69.13,
           "name": "Vanguard FTSE 100 UCITS ETF GBP Accumulation",
           "entry": "10/12/2026"
         },
         "XBAS": {
           "signal": "EXIT2",
-          "score": 13.3,
-          "price": 2.0645,
+          "score": 15.1,
+          "price": 2.08,
           "name": "Xtrackers MSCI Singapore UCITS ETF 1C",
           "entry": "06/12/2026"
         },
         "XCS3": {
           "signal": "EXIT2",
-          "score": 6.2,
-          "price": 11.936,
+          "score": 11.1,
+          "price": 12.016,
           "name": "Xtrackers MSCI Malaysia UCITS ETF 1C",
           "entry": "03/12/2026"
         },
         "XCS4": {
-          "signal": "WATCH",
-          "score": 20.4,
-          "price": 23.38,
+          "signal": "BUY1",
+          "score": 43.3,
+          "price": 23.57,
           "name": "Xtrackers MSCI Thailand UCITS ETF 1C",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "XD9E": {
           "signal": "BUY2",
-          "score": 39.1,
-          "price": 142.25,
+          "score": 54.6,
+          "price": 144.825,
           "name": "Xtrackers MSCI USA UCITS ETF 2C - EUR Hedged",
           "entry": "16/12/2026"
         },
         "XD9U": {
-          "signal": "BUY2",
-          "score": 44.4,
-          "price": 198.745,
+          "signal": "BUY1",
+          "score": 81.8,
+          "price": 202.81,
           "name": "Xtrackers MSCI USA UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XDEM": {
           "signal": "BUY1",
-          "score": 69.7,
-          "price": 78.36,
+          "score": 85.9,
+          "price": 79.29,
           "name": "Xtrackers MSCI World Momentum UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XESD": {
           "signal": "EXIT2",
-          "score": 14.6,
-          "price": 44.005,
+          "score": 15.9,
+          "price": 44.145,
           "name": "Xtrackers Spain UCITS ETF 1D",
           "entry": "09/12/2026"
         },
         "XGIN": {
           "signal": "WATCH",
-          "score": 32.5,
-          "price": 216.24,
+          "score": 40.3,
+          "price": 216.77,
           "name": "Xtrackers II Global Inflation-Linked Bond UCITS ETF 1C - EUR",
           "entry": "06/12/2026"
         },
         "XMKA": {
           "signal": "WATCH",
-          "score": 16.4,
-          "price": 8.577,
+          "score": 17.6,
+          "price": 8.603,
           "name": "Xtrackers MSCI Africa Top 50 Swap UCITS ETF 1C",
           "entry": "13/12/2026"
         },
         "XPQP": {
           "signal": "BUY2",
-          "score": 34.1,
-          "price": 1.2322,
+          "score": 51.1,
+          "price": 1.2448,
           "name": "Xtrackers MSCI Philippines UCITS ETF 1C",
           "entry": "26/11/2026"
         },
         "XWEM": {
           "signal": "BUY1",
-          "score": 58.0,
-          "price": 54.74,
+          "score": 72.9,
+          "price": 55.5,
           "name": "Xtrackers MSCI World Momentum ESG UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "F701": {
           "signal": "WATCH",
-          "score": 19.0,
+          "score": 21.3,
           "price": 186.38,
           "name": "Amundi Multi-Asset Portfolio UCITS ETF Dist",
           "entry": "10/12/2026"
         },
         "F702": {
           "signal": "EXIT1",
-          "score": 14.1,
+          "score": 15.7,
           "price": 142.8,
           "name": "Amundi Multi-Asset Portfolio Defensive UCITS ETF Dist",
           "entry": "16/12/2026"
         },
         "F703": {
           "signal": "EXIT2",
-          "score": 9.2,
+          "score": 10.3,
           "price": 187.14,
           "name": "Amundi Multi-Asset Portfolio Offensive UCITS ETF Dist",
           "entry": "13/12/2026"
         },
         "IUSN": {
           "signal": "EXIT1",
-          "score": 17.5,
+          "score": 19.5,
           "price": 9.144,
           "name": "iShares MSCI World Small Cap UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "IVAI": {
           "signal": "BUY1",
-          "score": 69.9,
-          "price": 8.572,
+          "score": 106.8,
+          "price": 8.792,
           "name": "Invesco Funds - Invesco Artificial Intelligence Enablers UCI",
           "entry": "16/12/2026"
         },
         "IVDF": {
-          "signal": "BUY2",
-          "score": 49.5,
-          "price": 8.423,
+          "signal": "BUY1",
+          "score": 82.6,
+          "price": 8.614,
           "name": "Invesco Markets II plc - Invesco Defence Innovation UCITS ET",
           "entry": "16/12/2026"
         },
         "NQSE": {
           "signal": "EXIT1",
-          "score": 22.1,
+          "score": 24.7,
           "price": 15.76,
           "name": "iShares VII PLC - iShares NASDAQ 100 ETF EUR Hdg Acc",
           "entry": "16/12/2026"
         },
         "NTSZ": {
           "signal": "BUY2",
-          "score": 34.6,
-          "price": 27.67,
+          "score": 40.4,
+          "price": 27.76,
           "name": "WisdomTree Eurozone Efficient Core UCITS ETF - EUR Acc",
           "entry": "17/12/2026"
         },
         "IEFM": {
           "signal": "BUY2",
-          "score": 38.8,
-          "price": 1257.0,
+          "score": 45.2,
+          "price": 1264.2,
           "name": "iShares Edge MSCI Europe Momentum Factor UCITS ETF EUR (Acc)",
           "entry": "18/12/2026"
         },
         "ACT20": {
           "signal": "EXIT1",
-          "score": 15.2,
-          "price": 10.494,
+          "score": 17.7,
+          "price": 10.5,
           "name": "Fineco AM Active Portfolios 20% Equity UCITS ETF A Eur Acc",
           "entry": "16/12/2026"
         },
         "ACT60": {
           "signal": "BUY1",
-          "score": 50.2,
-          "price": 11.466,
+          "score": 66.3,
+          "price": 11.63,
           "name": "Fineco AM Active Portfolios 60% Equity UCITS ETF A Eur Acc",
           "entry": "16/12/2026"
         },
         "ACTEQ": {
           "signal": "BUY2",
-          "score": 42.7,
-          "price": 12.574,
+          "score": 55.8,
+          "price": 12.752,
           "name": "Fineco AM Active Portfolios 100% Equity UCITS ETF A Eur Acc",
           "entry": "16/12/2026"
         },
         "AGED": {
           "signal": "BUY2",
-          "score": 42.6,
-          "price": 9.567,
+          "score": 61.2,
+          "price": 9.676,
           "name": "iShares Ageing Population UCITS ETF USD (Acc)",
           "entry": "17/12/2026"
         },
         "AI4UJ": {
           "signal": "WATCH",
-          "score": 44.8,
+          "score": 50.1,
           "price": 13570.9404,
           "name": "Fineco AM MarketVector Artificial Intelligence Sustainable U",
           "entry": "03/12/2026"
         },
         "AIAA": {
           "signal": "BUY2",
-          "score": 45.3,
-          "price": 5.603,
+          "score": 58.7,
+          "price": 5.693,
           "name": "iShares AI Adopters & Applications UCITS ETF USD (Acc)",
           "entry": "17/12/2026"
         },
         "AIAI": {
           "signal": "BUY1",
-          "score": 98.6,
-          "price": 33.635,
+          "score": 114.7,
+          "price": 34.45,
           "name": "L&G Artificial Intelligence UCITS ETF",
           "entry": "16/12/2026"
         },
         "AIGA": {
-          "signal": "BUY2",
-          "score": 46.6,
-          "price": 5.872,
+          "signal": "BUY1",
+          "score": 71.8,
+          "price": 5.914,
           "name": "WisdomTree Agriculture",
           "entry": "17/12/2026"
         },
         "AIGC": {
           "signal": "BUY2",
-          "score": 40.5,
-          "price": 14.262,
+          "score": 50.1,
+          "price": 14.376,
           "name": "WisdomTree Broad Commodities",
           "entry": "16/12/2026"
         },
         "AIGE": {
-          "signal": "EXIT2",
-          "score": 15.3,
-          "price": 5.051,
+          "signal": "BUY2",
+          "score": 62.4,
+          "price": 5.125,
           "name": "WisdomTree Energy",
-          "entry": "03/12/2026"
+          "entry": "17/12/2026"
         },
         "AIGG": {
           "signal": "EXIT1",
-          "score": 13.6,
+          "score": 15.2,
           "price": 3.1355,
           "name": "WisdomTree Grains",
           "entry": "17/12/2026"
         },
         "AIGI": {
-          "signal": "EXIT2",
-          "score": 9.6,
-          "price": 15.958,
+          "signal": "BUY2",
+          "score": 44.5,
+          "price": 16.06,
           "name": "WisdomTree Industrial Metals",
-          "entry": "06/12/2026"
+          "entry": "17/12/2026"
         },
         "AIGL": {
           "signal": "WATCH",
-          "score": 35.5,
+          "score": 39.7,
           "price": 2.8795,
           "name": "WisdomTree Livestock",
           "entry": "10/12/2026"
         },
         "AIGO": {
           "signal": "EXIT1",
-          "score": 25.1,
-          "price": 34.21,
+          "score": 29.4,
+          "price": 34.595,
           "name": "WisdomTree Petroleum",
           "entry": "17/12/2026"
         },
         "AIGP": {
           "signal": "WATCH",
-          "score": 31.6,
-          "price": 37.32,
+          "score": 35.2,
+          "price": 37.26,
           "name": "WisdomTree Precious Metals",
           "entry": "17/12/2026"
         },
         "AIGS": {
           "signal": "WATCH",
-          "score": 34.7,
+          "score": 38.8,
           "price": 6.629,
           "name": "WisdomTree Softs",
           "entry": "09/12/2026"
         },
         "AINF": {
           "signal": "BUY1",
-          "score": 96.9,
-          "price": 9.25,
+          "score": 113.8,
+          "price": 9.471,
           "name": "iShares AI Infrastructure UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "AIQE": {
           "signal": "BUY1",
-          "score": 94.2,
-          "price": 24.21,
+          "score": 113.6,
+          "price": 24.805,
           "name": "Global X Artificial Intelligence UCITS ETF USD Accumulating",
           "entry": "16/12/2026"
         },
         "ALAT": {
-          "signal": "WATCH",
-          "score": 30.7,
-          "price": 19.512,
+          "signal": "BUY1",
+          "score": 60.0,
+          "price": 19.686,
           "name": "Amundi Index Solutions - Amundi MSCI Em Latin America UCITS ",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "ALUM": {
           "signal": "EXIT2",
-          "score": 10.3,
-          "price": 3.5035,
+          "score": 18.3,
+          "price": 3.5325,
           "name": "WisdomTree Aluminium",
           "entry": "06/12/2026"
         },
         "ANAU": {
           "signal": "BUY1",
-          "score": 63.7,
+          "score": 71.2,
           "price": 22.175,
           "name": "BNP PARIBAS EASY II Nasdaq 100 UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "AQWA": {
           "signal": "EXIT2",
-          "score": 10.6,
+          "score": 11.9,
           "price": 28.42,
           "name": "Global X Clean Water UCITS ETF USD Acc",
           "entry": "09/12/2026"
         },
         "ARMI": {
           "signal": "WATCH",
-          "score": 38.8,
-          "price": 10.302,
+          "score": 45.0,
+          "price": 10.35,
           "name": "HANetf ICAV - Future of European Defence Screened UCITS ETF ",
           "entry": "15/12/2026"
         },
         "ARMR": {
           "signal": "EXIT2",
-          "score": 23.0,
+          "score": 25.7,
           "price": 25.89,
           "name": "Global X Defence Tech UCITS ETF USD Accumulating",
           "entry": "15/12/2026"
         },
         "AUCO": {
           "signal": "EXIT2",
-          "score": 14.7,
-          "price": 90.21,
+          "score": 16.5,
+          "price": 91.89,
           "name": "L&G Gold Mining UCITS ETF",
           "entry": "13/12/2026"
         },
         "AUHEUA": {
           "signal": "EXIT2",
-          "score": 12.5,
+          "score": 14.0,
           "price": 23.46,
           "name": "UBS MSCI Australia UCITS ETF hEUR acc",
           "entry": "09/12/2026"
         },
         "BATT": {
           "signal": "BUY2",
-          "score": 70.5,
-          "price": 20.965,
+          "score": 85.4,
+          "price": 21.32,
           "name": "L&G Battery Value-Chain UCITS ETF",
           "entry": "16/12/2026"
         },
         "BCHN": {
-          "signal": "EXIT2",
-          "score": 18.1,
-          "price": 125.41,
+          "signal": "BUY2",
+          "score": 70.0,
+          "price": 128.99,
           "name": "Invesco CoinShares Global Blockchain UCITS ETF",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "BENE": {
           "signal": "EXIT2",
-          "score": 9.7,
+          "score": 10.8,
           "price": 41.9,
           "name": "WisdomTree Energy Enhanced",
           "entry": "06/12/2026"
         },
         "BIOT": {
           "signal": "BUY2",
-          "score": 68.8,
-          "price": 14.492,
+          "score": 76.2,
+          "price": 14.45,
           "name": "L&G Pharma Breakthrough UCITS ETF",
           "entry": "16/12/2026"
         },
         "BKCH": {
           "signal": "EXIT2",
-          "score": 7.4,
-          "price": 7.413,
+          "score": 23.2,
+          "price": 7.838,
           "name": "Global X Blockchain UCITS ETF USD Acc",
           "entry": "01/12/2026"
         },
         "BLTH": {
           "signal": "EXIT2",
-          "score": 12.7,
-          "price": 9.937,
+          "score": 23.2,
+          "price": 10.272,
           "name": "iShares Blockchain Technology UCITS ETF USD Cap",
           "entry": "03/12/2026"
         },
         "BNK": {
           "signal": "EXIT2",
-          "score": 10.8,
-          "price": 64.37,
+          "score": 12.0,
+          "price": 64.78,
           "name": "Multi Units Luxembourg - Amundi STOXX Europe 600 Banks UCITS",
           "entry": "09/12/2026"
         },
         "BNKE": {
-          "signal": "EXIT2",
-          "score": 9.0,
-          "price": 4.336,
+          "signal": "WATCH",
+          "score": 20.5,
+          "price": 4.3645,
           "name": "Amundi Euro Stoxx Banks UCITS ETF Acc",
           "entry": "21/09/2026"
         },
         "BOTZ": {
-          "signal": "BUY2",
-          "score": 70.9,
-          "price": 18.962,
+          "signal": "BUY1",
+          "score": 102.5,
+          "price": 19.22,
           "name": "Global X Robotics & Artificial Intelligence UCITS ETF USD Ac",
           "entry": "16/12/2026"
         },
         "BRENT": {
-          "signal": "EXIT2",
-          "score": 14.2,
-          "price": 27.34,
+          "signal": "BUY2",
+          "score": 77.1,
+          "price": 28.72,
           "name": "CoreShares Brent Oil ETC",
-          "entry": "06/12/2026"
+          "entry": "17/12/2026"
         },
         "BRES": {
           "signal": "EXIT2",
-          "score": 15.7,
-          "price": 116.66,
+          "score": 17.6,
+          "price": 117.68,
           "name": "Multi Units Luxembourg - Amundi STOXX Europe 600 Basic Resou",
           "entry": "09/12/2026"
         },
         "BRIJ": {
           "signal": "EXIT2",
-          "score": 21.6,
-          "price": 20.365,
+          "score": 23.8,
+          "price": 20.38,
           "name": "Global X European Infrastructure Development UCITS ETF EUR A",
           "entry": "14/12/2026"
         },
         "BRNT": {
           "signal": "BUY2",
-          "score": 55.8,
-          "price": 87.47,
+          "score": 69.7,
+          "price": 88.53,
           "name": "WisdomTree Brent Crude Oil",
           "entry": "16/12/2026"
         },
         "BTC": {
           "signal": "EXIT2",
-          "score": 9.1,
-          "price": 8.29,
+          "score": 20.9,
+          "price": 8.437,
           "name": "Mélanion BTC Equities Universe UCITS ETF EUR",
           "entry": "01/12/2026"
         },
         "BTECH": {
           "signal": "BUY1",
-          "score": 89.2,
-          "price": 160.08,
+          "score": 121.3,
+          "price": 162.0,
           "name": "Fineco AM MarketVector Bioproduction Tech and Tools Sustaina",
           "entry": "15/12/2026"
         },
         "BTECJ": {
           "signal": "WATCH",
-          "score": 40.9,
+          "score": 45.7,
           "price": 15214.4199,
           "name": "Fineco AM MarketVector Bioproduction Tech and Tools Sustaina",
           "entry": "23/11/2026"
         },
         "BUG": {
           "signal": "BUY2",
-          "score": 70.1,
-          "price": 23.645,
+          "score": 88.0,
+          "price": 24.99,
           "name": "Global X Cybersecurity UCITS ETF USD Acc",
           "entry": "17/11/2026"
         },
         "C40": {
           "signal": "EXIT2",
-          "score": 16.8,
-          "price": 143.58,
+          "score": 17.3,
+          "price": 144.56,
           "name": "Amundi Index Solutions - AMUNDI CAC 40 ESG UCITS ETF DR - EU",
           "entry": "09/12/2026"
         },
         "CAHEUA": {
           "signal": "EXIT2",
-          "score": 15.5,
-          "price": 40.15,
+          "score": 17.4,
+          "price": 40.13,
           "name": "UBS MSCI Canada UCITS ETF hEUR acc",
           "entry": "09/12/2026"
         },
         "CARB": {
           "signal": "BUY1",
-          "score": 59.2,
-          "price": 26.89,
+          "score": 79.9,
+          "price": 27.06,
           "name": "WisdomTree Carbon",
           "entry": "16/12/2026"
         },
         "CAUT": {
           "signal": "WATCH",
-          "score": 53.4,
+          "score": 59.7,
           "price": 19.086,
           "name": "Global X China Electric Vehicle and Battery UCITS ETF USD Ac",
           "entry": "13/12/2026"
         },
         "CCEUAS": {
           "signal": "BUY2",
-          "score": 37.1,
-          "price": 98.65,
+          "score": 42.9,
+          "price": 98.95,
           "name": "UBS CMCI Composite SF UCITS ETF hEUR acc",
           "entry": "17/12/2026"
         },
         "CCUSAS": {
           "signal": "BUY2",
-          "score": 43.2,
-          "price": 128.43,
+          "score": 48.7,
+          "price": 128.53,
           "name": "UBS CMCI Composite SF UCITS ETF USD acc",
           "entry": "16/12/2026"
         },
         "CHIP": {
           "signal": "BUY1",
-          "score": 84.3,
-          "price": 92.77,
+          "score": 98.1,
+          "price": 93.7,
           "name": "Amundi MSCI Semiconductors UCITS ETF Acc",
           "entry": "16/12/2026"
         },
         "CHM": {
           "signal": "EXIT2",
-          "score": 17.6,
+          "score": 19.7,
           "price": 192.52,
           "name": "Amundi STOXX Europe 600 Basic Materials UCITS ETF Acc",
           "entry": "09/12/2026"
         },
         "CIBR": {
           "signal": "BUY2",
-          "score": 78.8,
-          "price": 65.62,
+          "score": 95.3,
+          "price": 68.74,
           "name": "First Trust Nasdaq Cybersecurity UCITS ETF Class A USD Accum",
           "entry": "25/11/2026"
         },
         "CIT": {
           "signal": "WATCH",
-          "score": 19.0,
-          "price": 5.214,
+          "score": 23.4,
+          "price": 5.223,
           "name": "UBS Solactive China Technology UCITS ETF USD acc",
           "entry": "26/11/2026"
         },
         "CITE": {
           "signal": "WATCH",
-          "score": 6.3,
-          "price": 4.356,
+          "score": 17.2,
+          "price": 4.393,
           "name": "UBS Solactive China Technology UCITS ETF hEUR acc",
           "entry": "26/11/2026"
         },
         "CITY": {
           "signal": "BUY1",
-          "score": 79.8,
-          "price": 9.571,
+          "score": 106.9,
+          "price": 9.741,
           "name": "iShares Smart City Infrastructure UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "CLOU": {
           "signal": "BUY2",
-          "score": 76.3,
+          "score": 85.3,
           "price": 12.154,
           "name": "Global X Cloud Computing UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "CMOC": {
           "signal": "WATCH",
-          "score": 30.6,
+          "score": 34.2,
           "price": 6.727,
           "name": "Invesco Bloomberg Commodity Carbon Tilted UCITS ETF USD",
           "entry": "13/12/2026"
         },
         "CMOD": {
           "signal": "BUY2",
-          "score": 40.5,
-          "price": 29.515,
+          "score": 48.0,
+          "price": 29.67,
           "name": "Invesco Bloomberg Commodity UCITS ETF",
           "entry": "16/12/2026"
         },
         "CMOE": {
-          "signal": "EXIT2",
-          "score": 12.6,
-          "price": 62.48,
+          "signal": "BUY2",
+          "score": 43.1,
+          "price": 62.85,
           "name": "Invesco Bloomberg Commodity UCITS ETF EUR Hedged",
-          "entry": "03/12/2026"
+          "entry": "17/12/2026"
         },
         "CN1": {
           "signal": "EXIT2",
-          "score": 16.2,
-          "price": 720.6,
+          "score": 17.8,
+          "price": 722.4,
           "name": "Amundi Index Solutions - Amundi MSCI Nordic UCITS ETF-C",
           "entry": "10/12/2026"
         },
         "CO2": {
           "signal": "BUY1",
-          "score": 72.7,
-          "price": 80.96,
+          "score": 94.6,
+          "price": 81.23,
           "name": "SparkChange Physical Carbon EUA ETC",
           "entry": "16/12/2026"
         },
         "COCO": {
           "signal": "BUY2",
-          "score": 66.5,
-          "price": 8.087,
+          "score": 79.5,
+          "price": 8.208,
           "name": "WisdomTree Cocoa",
           "entry": "13/12/2026"
         },
         "COFF": {
           "signal": "BUY2",
-          "score": 81.6,
-          "price": 61.77,
+          "score": 93.5,
+          "price": 62.27,
           "name": "WisdomTree Coffee",
           "entry": "02/12/2026"
         },
         "COMF": {
           "signal": "BUY2",
-          "score": 39.9,
-          "price": 27.505,
+          "score": 48.0,
+          "price": 27.72,
           "name": "L&G Longer Dated All Commodities UCITS ETF",
           "entry": "16/12/2026"
         },
         "COMH": {
           "signal": "EXIT2",
-          "score": 10.0,
-          "price": 36.97,
+          "score": 11.3,
+          "price": 37.055,
           "name": "Amundi Bloomberg Equal-weight Commodity ex-Agriculture UCITS",
           "entry": "09/12/2026"
         },
         "COMO": {
-          "signal": "EXIT2",
-          "score": 13.6,
-          "price": 34.94,
+          "signal": "EXIT1",
+          "score": 16.9,
+          "price": 35.345,
           "name": "Amundi Bloomberg Equal-weight Commodity ex-Agriculture UCITS",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "COPA": {
           "signal": "EXIT2",
-          "score": 9.1,
-          "price": 42.895,
+          "score": 10.5,
+          "price": 43.14,
           "name": "WisdomTree Copper",
           "entry": "09/12/2026"
         },
         "COPM": {
-          "signal": "EXIT2",
-          "score": 17.3,
-          "price": 7.91,
+          "signal": "BUY2",
+          "score": 50.4,
+          "price": 8.023,
           "name": "iShares Copper Miners UCITS ETF",
-          "entry": "10/12/2026"
+          "entry": "17/12/2026"
         },
         "COPR": {
           "signal": "BUY1",
-          "score": 56.1,
-          "price": 15.532,
+          "score": 63.9,
+          "price": 15.564,
           "name": "Sprott Pure Play Copper Miners UCITS ETF",
           "entry": "16/12/2026"
         },
         "COPX": {
           "signal": "BUY2",
-          "score": 46.8,
-          "price": 44.445,
+          "score": 56.7,
+          "price": 44.74,
           "name": "Global X Copper Miners UCITS ETF USD Acc",
           "entry": "17/12/2026"
         },
         "CORN": {
           "signal": "EXIT2",
-          "score": 10.9,
-          "price": 15.444,
+          "score": 14.8,
+          "price": 15.612,
           "name": "WisdomTree Corn",
           "entry": "10/12/2026"
         },
         "COTN": {
-          "signal": "EXIT1",
-          "score": 24.6,
-          "price": 2.51,
+          "signal": "WATCH",
+          "score": 70.9,
+          "price": 2.56,
           "name": "WisdomTree Cotton",
           "entry": "17/12/2026"
         },
         "CROP": {
           "signal": "EXIT2",
-          "score": 12.2,
-          "price": 8.301,
+          "score": 14.7,
+          "price": 8.406,
           "name": "Global X AgTech & Food Innovation UCITS ETF USD Acc",
           "entry": "06/12/2026"
         },
         "CRRY": {
           "signal": "WATCH",
-          "score": 20.3,
-          "price": 19.15,
+          "score": 36.5,
+          "price": 19.328,
           "name": "WisdomTree Enhanced Commodity Carry",
           "entry": "26/10/2026"
         },
         "CRUD": {
           "signal": "BUY2",
-          "score": 51.1,
-          "price": 14.984,
+          "score": 61.8,
+          "price": 15.122,
           "name": "WisdomTree WTI Crude Oil",
           "entry": "16/12/2026"
         },
         "CSCA": {
-          "signal": "EXIT2",
-          "score": 18.1,
-          "price": 272.93,
+          "signal": "BUY2",
+          "score": 49.5,
+          "price": 277.05,
           "name": "iShares VII PLC - iShares MSCI Canada ETF USD Acc",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "CSEMAS": {
-          "signal": "EXIT2",
-          "score": 18.6,
-          "price": 238.0,
+          "signal": "EXIT1",
+          "score": 24.1,
+          "price": 240.45,
           "name": "iShares VII PLC - iShares MSCI EM Asia ETF USD Acc",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "CSMIB": {
           "signal": "BUY2",
-          "score": 34.6,
-          "price": 249.6,
+          "score": 43.1,
+          "price": 251.75,
           "name": "iShares VII PLC - iShares FTSE MIB ETF EUR Acc",
           "entry": "17/12/2026"
         },
         "CSNDX": {
           "signal": "BUY1",
-          "score": 80.3,
-          "price": 1462.0699,
+          "score": 105.9,
+          "price": 1490.5601,
           "name": "iShares NASDAQ 100 UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "CSPXJ": {
           "signal": "EXIT2",
-          "score": 13.9,
-          "price": 207.74,
+          "score": 15.1,
+          "price": 209.5,
           "name": "iShares VII PLC - iShares Core MSCI Pac ex-Jpn ETF USD Acc",
           "entry": "09/12/2026"
         },
         "CSSPX": {
           "signal": "BUY2",
-          "score": 44.0,
-          "price": 724.82,
+          "score": 66.6,
+          "price": 738.76,
           "name": "iShares Core S&P 500 UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "CSUS": {
-          "signal": "BUY2",
-          "score": 43.9,
-          "price": 697.11,
+          "signal": "BUY1",
+          "score": 81.9,
+          "price": 711.67,
           "name": "iShares VII PLC - iShares MSCI USA ETF USD Acc",
           "entry": "16/12/2026"
         },
         "CSUSS": {
           "signal": "BUY2",
-          "score": 39.0,
-          "price": 610.32,
+          "score": 64.5,
+          "price": 623.3,
           "name": "iShares MSCI USA Small Cap CTB Enhanced ESG UCITS ETF USD Ac",
           "entry": "16/12/2026"
         },
         "CTEK": {
           "signal": "WATCH",
-          "score": 32.7,
+          "score": 36.5,
           "price": 6.209,
           "name": "Global X CleanTech UCITS ETF USD Acc",
           "entry": "06/12/2026"
         },
         "CURE": {
           "signal": "BUY1",
-          "score": 87.4,
-          "price": 25.895,
+          "score": 97.4,
+          "price": 25.89,
           "name": "VanEck Genomics and Healthcare Innovators UCITS ETF",
           "entry": "16/12/2026"
         },
         "CWE": {
-          "signal": "EXIT2",
-          "score": 15.8,
-          "price": 498.75,
+          "signal": "BUY2",
+          "score": 46.8,
+          "price": 504.4,
           "name": "Amundi Global Bioenergy UCITS ETF EUR Acc",
-          "entry": "07/12/2026"
+          "entry": "17/12/2026"
         },
         "CYBO": {
           "signal": "BUY2",
-          "score": 47.0,
-          "price": 19.056,
+          "score": 64.9,
+          "price": 19.274,
           "name": "VanEck Medical Robotics and Bionic Engineering UCITS ETF",
           "entry": "08/10/2026"
         },
         "CYBR": {
           "signal": "BUY2",
-          "score": 68.4,
-          "price": 13.422,
+          "score": 88.6,
+          "price": 14.15,
           "name": "Rize UCITS ICAV - Rize Cybersecurity Data Privacy ETF",
           "entry": "17/11/2026"
         },
         "DAPP": {
           "signal": "EXIT2",
-          "score": 9.7,
-          "price": 6.953,
+          "score": 22.2,
+          "price": 7.222,
           "name": "VanEck Crypto& Blockchain Innovators ETF A USD Acc",
           "entry": "02/12/2026"
         },
         "DEFS": {
           "signal": "EXIT2",
-          "score": 17.7,
-          "price": 5.96,
+          "score": 19.6,
+          "price": 5.967,
           "name": "AMUNDI STOXX EUROPE DEFENSE UCI",
           "entry": "15/12/2026"
         },
         "DEMR": {
-          "signal": "BUY2",
-          "score": 44.0,
-          "price": 33.14,
+          "signal": "BUY1",
+          "score": 73.5,
+          "price": 33.5,
           "name": "WisdomTree Emerging Markets High Dividend UCITS ETF - Acc",
           "entry": "16/12/2026"
         },
         "DFND": {
           "signal": "BUY2",
-          "score": 40.3,
-          "price": 8.335,
+          "score": 55.4,
+          "price": 8.482,
           "name": "iShares Global Aerospace & Defence UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "DFNS": {
           "signal": "WATCH",
-          "score": 42.0,
-          "price": 54.35,
+          "score": 66.1,
+          "price": 55.58,
           "name": "VanEck Defense ETF A USD Acc",
           "entry": "16/12/2026"
         },
         "DGTL": {
-          "signal": "BUY2",
-          "score": 66.2,
-          "price": 11.148,
+          "signal": "BUY1",
+          "score": 112.3,
+          "price": 11.438,
           "name": "iShares Digitalisation UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "DISW": {
-          "signal": "EXIT2",
-          "score": 13.4,
-          "price": 13.67,
+          "signal": "EXIT1",
+          "score": 32.7,
+          "price": 14.318,
           "name": "Amundi ETF ICAV - Amundi S&P World Consumer Discretionary Sc",
-          "entry": "10/12/2026"
+          "entry": "17/12/2026"
         },
         "DJE": {
           "signal": "BUY2",
-          "score": 38.2,
-          "price": 462.1,
+          "score": 52.1,
+          "price": 470.8,
           "name": "Amundi Dow Jones Industrial Average UCITS ETF Dist",
           "entry": "17/12/2026"
         },
         "DMAT": {
           "signal": "EXIT2",
-          "score": 10.4,
+          "score": 11.7,
           "price": 16.52,
           "name": "Global X Disruptive Materials UCITS ETF USD Acc",
           "entry": "13/12/2026"
         },
         "DOCT": {
           "signal": "BUY2",
-          "score": 79.7,
-          "price": 17.468,
+          "score": 97.6,
+          "price": 17.616,
           "name": "L&G Healthcare Technology & Innovation ETF USD Acc",
           "entry": "14/12/2026"
         },
         "DPAY": {
           "signal": "EXIT2",
-          "score": 11.4,
+          "score": 12.7,
           "price": 6.599,
           "name": "Legal & General UCITS ETF Plc - L&G Digital Payments UCITS E",
           "entry": "13/12/2026"
         },
         "DRVE": {
           "signal": "BUY1",
-          "score": 72.9,
-          "price": 12.718,
+          "score": 89.4,
+          "price": 12.888,
           "name": "Global X Autonomous & Electric Vehicles UCITS ETF USD Acc",
           "entry": "17/12/2026"
         },
         "DXJF": {
-          "signal": "EXIT2",
-          "score": 17.0,
-          "price": 53.89,
+          "signal": "BUY2",
+          "score": 50.2,
+          "price": 54.39,
           "name": "WisdomTree Japan Equity UCITS ETF - EUR Hedged Acc",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "EALU": {
           "signal": "EXIT2",
-          "score": 6.4,
-          "price": 6.548,
+          "score": 7.2,
+          "price": 6.645,
           "name": "WisdomTree Aluminium - EUR Daily Hedged",
           "entry": "06/12/2026"
         },
         "EBIZ": {
           "signal": "WATCH",
-          "score": 30.3,
+          "score": 33.9,
           "price": 12.176,
           "name": "Global X E-commerce UCITS ETF USD Acc",
           "entry": "29/11/2026"
         },
         "EBRT": {
-          "signal": "EXIT1",
-          "score": 12.1,
-          "price": 8.191,
+          "signal": "BUY2",
+          "score": 51.1,
+          "price": 8.229,
           "name": "WisdomTree Brent Crude Oil - EUR Daily Hedged",
           "entry": "16/12/2026"
         },
         "EBUY": {
           "signal": "BUY1",
-          "score": 93.1,
-          "price": 21.275,
+          "score": 111.5,
+          "price": 21.62,
           "name": "Amundi MSCI Digital Economy UCITS ETF Acc",
           "entry": "16/12/2026"
         },
         "ECAR": {
           "signal": "BUY1",
-          "score": 72.2,
-          "price": 10.068,
+          "score": 105.9,
+          "price": 10.29,
           "name": "iShares Electric Vehicles and Driving Technology UCITS ETF U",
           "entry": "16/12/2026"
         },
         "ECEH": {
           "signal": "BUY2",
-          "score": 35.9,
-          "price": 12.24,
+          "score": 42.3,
+          "price": 12.296,
           "name": "L&G Multi Strategy Enhanced Commodities EUR Hedged Acc UCITS",
           "entry": "16/12/2026"
         },
         "ECOF": {
           "signal": "BUY1",
-          "score": 90.8,
-          "price": 7.328,
+          "score": 110.9,
+          "price": 7.411,
           "name": "WisdomTree Coffee - EUR Daily Hedged",
           "entry": "16/12/2026"
         },
         "ECOM": {
-          "signal": "EXIT2",
-          "score": 13.2,
-          "price": 18.334,
+          "signal": "BUY2",
+          "score": 51.5,
+          "price": 18.572,
           "name": "L&G Ecommerce Logistics UCITS ETF",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "ECOP": {
           "signal": "EXIT2",
-          "score": 8.0,
-          "price": 8.2,
+          "score": 9.2,
+          "price": 8.231,
           "name": "WisdomTree Copper - EUR Daily Hedged",
           "entry": "09/12/2026"
         },
         "ECRD": {
-          "signal": "EXIT2",
-          "score": 18.0,
-          "price": 4.2125,
+          "signal": "BUY2",
+          "score": 55.3,
+          "price": 4.261,
           "name": "WisdomTree WTI Crude Oil - EUR Daily Hedged",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "ECRN": {
           "signal": "EXIT2",
-          "score": 9.8,
+          "score": 10.9,
           "price": 2.61,
           "name": "WisdomTree Corn - EUR Daily Hedged",
           "entry": "09/12/2026"
         },
         "ECTN": {
           "signal": "WATCH",
-          "score": 32.4,
-          "price": 8.783,
+          "score": 53.0,
+          "price": 9.014,
           "name": "WisdomTree Cotton - EUR Daily Hedged",
-          "entry": "13/12/2026"
+          "entry": "17/12/2026"
         },
         "EDOC": {
           "signal": "BUY1",
-          "score": 76.2,
+          "score": 85.2,
           "price": 9.06,
           "name": "Global X Telemedicine & Digital Health ETF A",
           "entry": "16/12/2026"
         },
         "EEA": {
           "signal": "WATCH",
-          "score": 34.9,
-          "price": 8.419,
+          "score": 44.9,
+          "price": 8.497,
           "name": "BNP Paribas Easy FTSE EPRA/NAREIT Eurozone Capped UCITS ETF ",
           "entry": "16/12/2026"
         },
         "EEIA": {
           "signal": "EXIT2",
-          "score": 10.4,
-          "price": 28.695,
+          "score": 22.3,
+          "price": 29.09,
           "name": "WisdomTree Europe High Dividend UCITS ETF Acc",
           "entry": "10/12/2026"
         },
         "EENG": {
           "signal": "BUY2",
-          "score": 54.3,
-          "price": 107.77,
+          "score": 78.8,
+          "price": 109.48,
           "name": "BNP Paribas EASY ECPI Global ESG Infrastructure UCITS ETF EU",
           "entry": "26/11/2026"
         },
         "EFCM": {
-          "signal": "EXIT1",
-          "score": 12.8,
-          "price": 9.408,
+          "signal": "BUY2",
+          "score": 40.6,
+          "price": 9.465,
           "name": "WisdomTree Broad Commodities Longer Dated - EUR Daily Hedged",
           "entry": "16/12/2026"
         },
         "EGEHE": {
           "signal": "EXIT2",
-          "score": 13.8,
+          "score": 15.4,
           "price": 13.96,
           "name": "BNP Paribas Easy ECPI Global ESG Hydrogen Economy UCITS ETF ",
           "entry": "13/12/2026"
         },
         "EIMI": {
-          "signal": "EXIT1",
-          "score": 18.0,
-          "price": 44.165,
+          "signal": "BUY2",
+          "score": 62.3,
+          "price": 44.695,
           "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "EIMT": {
           "signal": "EXIT2",
-          "score": 4.5,
-          "price": 8.426,
+          "score": 10.3,
+          "price": 8.47,
           "name": "WisdomTree Industrial Metals - EUR Daily Hedged",
           "entry": "02/11/2026"
         },
         "ELCR": {
-          "signal": "BUY2",
-          "score": 71.2,
-          "price": 22.06,
+          "signal": "BUY1",
+          "score": 97.5,
+          "price": 22.525,
           "name": "Amundi MSCI Smart Mobility UCITS ETF Acc",
           "entry": "16/12/2026"
         },
         "EMOVE": {
           "signal": "BUY1",
-          "score": 61.3,
-          "price": 107.42,
+          "score": 79.3,
+          "price": 109.08,
           "name": "Fineco AM MarketVector Global Clean Energy Transition Sustai",
           "entry": "16/12/2026"
         },
         "EMOVJ": {
           "signal": "WATCH",
-          "score": 32.2,
+          "score": 35.9,
           "price": 10469.0498,
           "name": "Fineco AM MarketVector Global Clean Energy Transition Sustai",
           "entry": "13/12/2026"
         },
         "EMQQ": {
-          "signal": "WATCH",
-          "score": 39.3,
-          "price": 8.211,
+          "signal": "BUY2",
+          "score": 53.3,
+          "price": 8.288,
           "name": "EMQQ Emerging Markets Internet UCITS ETF - Accumulating",
           "entry": "25/11/2026"
         },
         "ENCO": {
           "signal": "BUY2",
-          "score": 42.4,
-          "price": 16.81,
+          "score": 54.5,
+          "price": 16.962,
           "name": "L&G Multi-Strategy Enhanced Commodities UCITS ETF",
           "entry": "16/12/2026"
         },
         "ENERW": {
-          "signal": "EXIT2",
-          "score": 15.5,
-          "price": 15.388,
+          "signal": "BUY2",
+          "score": 49.1,
+          "price": 15.728,
           "name": "Amundi ETF ICAV - Amundi S&P World Energy Screened UCITS ETF",
-          "entry": "10/12/2026"
+          "entry": "17/12/2026"
         },
         "ENGS": {
           "signal": "WATCH",
-          "score": 0.2,
-          "price": 0.166,
+          "score": -2.0,
+          "price": 0.1648,
           "name": "WisdomTree Natural Gas - EUR Daily Hedged",
           "entry": "16/12/2026"
         },
         "ENIK": {
           "signal": "EXIT2",
-          "score": 10.2,
+          "score": 11.4,
           "price": 4.9945,
           "name": "WisdomTree Nickel - EUR Daily Hedged",
           "entry": "08/12/2026"
         },
         "ENRG": {
           "signal": "BUY2",
-          "score": 45.4,
-          "price": 109.52,
+          "score": 55.9,
+          "price": 110.46,
           "name": "Multi Units Luxembourg - Amundi STOXX Europe 600 Energy Scre",
           "entry": "16/12/2026"
         },
         "ENTR": {
           "signal": "EXIT2",
-          "score": 13.2,
+          "score": 14.8,
           "price": 11.65,
           "name": "L&G New Energy Commodities ETF USD Acc",
           "entry": "06/12/2026"
         },
         "EPRA": {
           "signal": "BUY2",
-          "score": 43.8,
-          "price": 74.57,
+          "score": 61.5,
+          "price": 75.32,
           "name": "Amundi Index Solutions - Amundi FTSE EPRA NAREIT Global UCIT",
           "entry": "25/11/2026"
         },
         "EPRE": {
           "signal": "WATCH",
-          "score": 33.9,
+          "score": 37.8,
           "price": 332.8,
           "name": "Amundi Index Solutions - Amundi FTSE EPRA Europe Real Estate",
           "entry": "15/12/2026"
         },
         "EROX": {
-          "signal": "EXIT2",
-          "score": 16.5,
-          "price": 408.4,
+          "signal": "BUY2",
+          "score": 52.9,
+          "price": 412.6,
           "name": "State Street SPDR MSCI Europe UCITS ETF",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "ESGO": {
           "signal": "WATCH",
-          "score": 32.1,
-          "price": 15.642,
+          "score": 49.4,
+          "price": 15.638,
           "name": "Gold Miners Screened UCITS ETF",
           "entry": "14/12/2026"
         },
         "ESOY": {
           "signal": "EXIT2",
-          "score": 16.3,
+          "score": 18.2,
           "price": 9.659,
           "name": "WisdomTree Soybeans - EUR Daily Hedged",
           "entry": "15/12/2026"
         },
         "ESPO": {
           "signal": "BUY2",
-          "score": 26.6,
-          "price": 61.03,
+          "score": 61.0,
+          "price": 61.99,
           "name": "VanEck Video Gaming and eSports UCITS ETF A USD",
           "entry": "17/12/2026"
         },
         "ESPY": {
           "signal": "BUY2",
-          "score": 81.0,
-          "price": 26.92,
+          "score": 96.2,
+          "price": 28.355,
           "name": "L&G Cyber Security Innovation UCITS ETF USD Accumulating",
           "entry": "29/11/2026"
         },
         "EST": {
           "signal": "EXIT2",
-          "score": 16.2,
-          "price": 45.535,
+          "score": 18.2,
+          "price": 45.71,
           "name": "Amundi MSCI Eastern Europe Ex Russia UCITS ETF Acc",
           "entry": "07/12/2026"
         },
         "ESUG": {
           "signal": "EXIT2",
-          "score": 13.3,
+          "score": 14.9,
           "price": 3.532,
           "name": "WisdomTree Sugar - EUR Daily Hedged",
           "entry": "06/12/2026"
         },
         "EWAT": {
           "signal": "EXIT2",
-          "score": 2.1,
-          "price": 1.7406,
+          "score": 2.4,
+          "price": 1.7386,
           "name": "WisdomTree Wheat - EUR Daily Hedged",
           "entry": "02/09/2026"
         },
         "EXS1": {
           "signal": "EXIT2",
-          "score": 15.8,
-          "price": 208.1,
+          "score": 17.3,
+          "price": 209.7,
           "name": "iShares Core DAX UCITS ETF (DE) EUR (Acc)",
           "entry": "09/12/2026"
         },
         "EXXY": {
           "signal": "BUY2",
-          "score": 40.0,
-          "price": 34.695,
+          "score": 48.2,
+          "price": 34.95,
           "name": "iShares Diversified Commodity Swap UCITS ETF (DE)",
           "entry": "16/12/2026"
         },
         "EZNC": {
           "signal": "EXIT2",
-          "score": 5.5,
+          "score": 6.1,
           "price": 13.338,
           "name": "WisdomTree Zinc - EUR Daily Hedged",
           "entry": "02/12/2026"
         },
         "FAMAMW": {
-          "signal": "EXIT2",
-          "score": 15.5,
-          "price": 164.76,
+          "signal": "EXIT1",
+          "score": 21.6,
+          "price": 166.72,
           "name": "Fineco AM MSCI World Metals and Mining UCITS ETF A EUR Acc",
-          "entry": "10/12/2026"
+          "entry": "17/12/2026"
         },
         "FAMMAI": {
           "signal": "BUY2",
-          "score": 73.9,
-          "price": 214.0,
+          "score": 95.0,
+          "price": 222.93,
           "name": "FINECO AM MSCI ACWI IMI Cyber Security UCITS ETF A EUR Acc",
           "entry": "25/11/2026"
         },
         "FAMMWF": {
-          "signal": "EXIT2",
-          "score": 7.4,
-          "price": 186.51,
+          "signal": "BUY2",
+          "score": 38.7,
+          "price": 189.51,
           "name": "Fineco AM MSCI World Financials Sustainable Selection P-Seri",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "FAMMWS": {
           "signal": "BUY1",
-          "score": 93.2,
-          "price": 525.9,
+          "score": 106.7,
+          "price": 529.69,
           "name": "Fineco AM MSCI World Semiconductors and Semiconductor Equipm",
           "entry": "16/12/2026"
         },
         "FAMTEL": {
           "signal": "BUY1",
-          "score": 71.8,
-          "price": 258.52,
+          "score": 95.2,
+          "price": 264.74,
           "name": "Fineco AM MSCI World Information Technology Sustainable Sele",
           "entry": "16/12/2026"
         },
         "FAMWCS": {
-          "signal": "EXIT2",
-          "score": 18.1,
-          "price": 114.4,
+          "signal": "BUY2",
+          "score": 39.2,
+          "price": 116.47,
           "name": "Fineco AM MSCI World Consumer Staples Sustainable Selection ",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "FCRU": {
           "signal": "EXIT2",
-          "score": 4.1,
+          "score": 4.6,
           "price": 82.8,
           "name": "WisdomTree WTI Crude Oil Longer Dated",
           "entry": "18/11/2026"
         },
         "FGEA": {
-          "signal": "EXIT1",
-          "score": 14.3,
-          "price": 5.788,
+          "signal": "BUY2",
+          "score": 49.6,
+          "price": 5.888,
           "name": "Fidelity Global Quality Income UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "FINSW": {
-          "signal": "EXIT2",
-          "score": 13.3,
-          "price": 400.02,
+          "signal": "BUY2",
+          "score": 43.2,
+          "price": 406.99,
           "name": "Amundi MSCI World Financials UCITS ETF EUR Acc",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "FINX": {
           "signal": "EXIT1",
-          "score": 21.9,
-          "price": 6.301,
+          "score": 26.7,
+          "price": 6.42,
           "name": "Global X FinTech UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "FLXI": {
-          "signal": "WATCH",
-          "score": 28.8,
-          "price": 41.03,
+          "signal": "BUY2",
+          "score": 48.0,
+          "price": 41.215,
           "name": "Franklin FTSE India UCITS ETF",
           "entry": "28/10/2026"
         },
         "FLXT": {
-          "signal": "EXIT2",
-          "score": 27.5,
-          "price": 53.19,
+          "signal": "EXIT1",
+          "score": 30.0,
+          "price": 54.21,
           "name": "Franklin FTSE Taiwan UCITS ETF",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "FLXU": {
           "signal": "BUY1",
-          "score": 46.1,
+          "score": 51.6,
           "price": 65.8,
           "name": "Franklin U.S. Equity UCITS ETF",
           "entry": "16/12/2026"
         },
         "FMI": {
           "signal": "BUY2",
-          "score": 36.1,
-          "price": 122.5,
+          "score": 46.3,
+          "price": 123.72,
           "name": "Amundi Index Solutions - Amundi ITALY MIB ESG UCITS ETF DR -",
           "entry": "16/12/2026"
         },
         "FOFD": {
           "signal": "WATCH",
-          "score": 54.2,
+          "score": 60.6,
           "price": 26.22,
           "name": "Franklin Future of Food UCITS ETF",
           "entry": "07/12/2026"
         },
         "FOO": {
           "signal": "EXIT2",
-          "score": 16.2,
-          "price": 102.88,
+          "score": 17.3,
+          "price": 103.42,
           "name": "Amundi STOXX Europe 600 Consumer Staples UCITS ETF Acc",
           "entry": "15/12/2026"
         },
         "FOOD": {
-          "signal": "EXIT2",
-          "score": 15.8,
-          "price": 3.3505,
+          "signal": "BUY2",
+          "score": 56.4,
+          "price": 3.41,
           "name": "Rize Sustainable Future of Food UCITS ETF A USD",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "FUSU": {
           "signal": "BUY2",
-          "score": 28.6,
-          "price": 11.404,
+          "score": 40.5,
+          "price": 11.588,
           "name": "Fidelity US Quality Income UCITS ETF EUR Hedged Acc",
           "entry": "16/12/2026"
         },
         "GAS": {
           "signal": "WATCH",
-          "score": 51.2,
+          "score": 57.2,
           "price": 4.4645,
           "name": "CoreShares Natural Gas ETC",
           "entry": "30/11/2026"
         },
         "GCLE": {
           "signal": "WATCH",
-          "score": 29.2,
-          "price": 17.31,
+          "score": 64.6,
+          "price": 18.14,
           "name": "Invesco Markets II plc - Invesco Global Clean Energy UCITS E",
           "entry": "29/11/2026"
         },
         "GDIG": {
-          "signal": "EXIT2",
-          "score": 16.3,
-          "price": 48.36,
+          "signal": "BUY2",
+          "score": 52.0,
+          "price": 48.97,
           "name": "VanEck S&P Global Mining UCITS ETF",
-          "entry": "13/12/2026"
+          "entry": "17/12/2026"
         },
         "GDX": {
           "signal": "EXIT2",
-          "score": 15.9,
-          "price": 79.94,
+          "score": 17.6,
+          "price": 81.47,
           "name": "VanEck Gold Miners UCITS ETF",
           "entry": "13/12/2026"
         },
         "GDXJ": {
           "signal": "EXIT2",
-          "score": 15.2,
-          "price": 79.02,
+          "score": 16.9,
+          "price": 80.25,
           "name": "VanEck Junior Gold Miners UCITS ETF",
           "entry": "13/12/2026"
         },
         "GENDEE": {
-          "signal": "EXIT2",
-          "score": 13.3,
-          "price": 28.485,
+          "signal": "EXIT1",
+          "score": 15.0,
+          "price": 28.905,
           "name": "UBS Global Gender Equality UCITS ETF hEUR acc",
-          "entry": "15/12/2026"
+          "entry": "17/12/2026"
         },
         "GLUG": {
-          "signal": "EXIT2",
-          "score": 16.7,
-          "price": 18.986,
+          "signal": "BUY2",
+          "score": 56.5,
+          "price": 19.228,
           "name": "L&G Clean Water UCITS ETF",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "GLUX": {
-          "signal": "EXIT2",
-          "score": 10.3,
-          "price": 199.5,
+          "signal": "EXIT1",
+          "score": 15.6,
+          "price": 203.93,
           "name": "Amundi Index Solutions - Amundi Global Luxury UCITS ETF EUR ",
-          "entry": "13/12/2026"
+          "entry": "17/12/2026"
         },
         "GNOM": {
           "signal": "BUY2",
-          "score": 66.6,
-          "price": 10.68,
+          "score": 73.6,
+          "price": 10.66,
           "name": "Global X Genomics & Biotechnology UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "GOAI": {
           "signal": "BUY1",
-          "score": 77.7,
+          "score": 86.8,
           "price": 142.5,
           "name": "Amundi MSCI Robotics & AI UCITS ETF Acc",
           "entry": "16/12/2026"
         },
         "GRC": {
           "signal": "EXIT2",
-          "score": 8.4,
-          "price": 2.768,
+          "score": 9.3,
+          "price": 2.767,
           "name": "Amundi MSCI Greece UCITS ETF Dist",
           "entry": "13/12/2026"
         },
         "GRCTB": {
           "signal": "WATCH",
-          "score": 19.2,
+          "score": 21.5,
           "price": 9.976,
           "name": "BNP PARIBAS Easy ICAV - BNP Paribas Easy FTSE EPRA Nareit Gl",
           "entry": "25/11/2026"
         },
         "GREAL": {
           "signal": "WATCH",
-          "score": 37.3,
+          "score": 41.6,
           "price": 6.754,
           "name": "BNP Paribas Easy FTSE EPRA Nareit Developed Europe Green CTB",
           "entry": "24/11/2026"
         },
         "GSCE": {
           "signal": "BUY1",
-          "score": 49.0,
+          "score": 54.7,
           "price": 20.275,
           "name": "BNP Paribas Easy Energy & Metals Enhanced Roll UCITS ETF EUR",
           "entry": "16/12/2026"
         },
         "GSM": {
           "signal": "EXIT2",
-          "score": 14.1,
-          "price": 11.74,
+          "score": 17.3,
+          "price": 11.81,
           "name": "UBS Solactive US Listed Gold & Silver Miners UCITS ETF USD a",
           "entry": "13/12/2026"
         },
         "HDRO": {
           "signal": "BUY2",
-          "score": 56.5,
-          "price": 6.634,
+          "score": 69.9,
+          "price": 6.699,
           "name": "VanEck Hydrogen Economy UCITS ETF A USD",
           "entry": "16/12/2026"
         },
         "HEAL": {
           "signal": "BUY1",
-          "score": 80.5,
-          "price": 10.6,
+          "score": 92.4,
+          "price": 10.642,
           "name": "iShares Healthcare Innovation UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "HERU": {
           "signal": "EXIT1",
-          "score": 20.4,
-          "price": 12.6,
+          "score": 30.0,
+          "price": 12.776,
           "name": "Global X Video Games & Esports ETF A",
           "entry": "17/12/2026"
         },
         "HIDIJ": {
           "signal": "EXIT2",
-          "score": 13.4,
-          "price": 12150.7598,
+          "score": 13.7,
+          "price": 12295.7197,
           "name": "Fineco AM MSCI World High Dividend Yield UCITS ETF J Acc",
           "entry": "08/12/2026"
         },
         "HLT": {
           "signal": "EXIT2",
-          "score": 18.2,
-          "price": 170.94,
+          "score": 20.1,
+          "price": 171.14,
           "name": "Multi Units Luxembourg - Amundi STOXX Europe 600 Healthcare ",
           "entry": "09/12/2026"
         },
         "HLTW": {
           "signal": "EXIT2",
-          "score": 16.9,
-          "price": 588.8,
+          "score": 18.0,
+          "price": 592.34,
           "name": "Amundi MSCI World Health Care UCITS ETF EUR Acc",
           "entry": "13/12/2026"
         },
         "HMXJ": {
           "signal": "EXIT2",
-          "score": 13.8,
-          "price": 14.64,
+          "score": 15.1,
+          "price": 14.778,
           "name": "HSBC MSCI Pacific ex Japan UCITS ETF",
           "entry": "09/12/2026"
         },
         "HNSC": {
           "signal": "BUY1",
-          "score": 93.7,
-          "price": 30.93,
+          "score": 108.5,
+          "price": 31.21,
           "name": "HSBC NASDAQ Global Semiconductor UCITS ETF USD",
           "entry": "16/12/2026"
         },
         "HPNA": {
           "signal": "WATCH",
-          "score": 38.5,
+          "score": 43.1,
           "price": 11.834,
           "name": "HSBC FTSE EPRA NAREIT Developed Paris Aligned UCITS ETF USD ",
           "entry": "15/12/2026"
         },
         "HSTE": {
           "signal": "WATCH",
-          "score": 32.8,
-          "price": 4.64,
+          "score": 47.5,
+          "price": 4.683,
           "name": "HSBC Hang Seng Tech UCITS ETF",
           "entry": "06/12/2026"
         },
         "HTWO": {
-          "signal": "EXIT2",
-          "score": 23.9,
-          "price": 5.909,
+          "signal": "BUY2",
+          "score": 58.6,
+          "price": 5.97,
           "name": "L&G Hydrogen Economy UCITS ETF-USD Acc",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "HYDE": {
           "signal": "BUY1",
-          "score": 64.0,
-          "price": 4.4895,
+          "score": 96.7,
+          "price": 4.5055,
           "name": "Invesco Markets II plc - Invesco Hydrogen Economy UCITS ETF ",
           "entry": "16/12/2026"
         },
         "HYGN": {
           "signal": "EXIT1",
-          "score": 30.2,
-          "price": 6.828,
+          "score": 33.6,
+          "price": 6.826,
           "name": "Global X Hydrogen UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "HYLD": {
-          "signal": "EXIT2",
-          "score": 13.0,
-          "price": 77.17,
+          "signal": "EXIT1",
+          "score": 16.1,
+          "price": 77.6,
           "name": "iShares Global High Yield Corp Bond UCITS ETF USD (Dist)",
-          "entry": "16/12/2026"
+          "entry": "17/12/2026"
         },
         "IAPD": {
           "signal": "EXIT2",
-          "score": 12.1,
-          "price": 26.915,
+          "score": 12.6,
+          "price": 27.1,
           "name": "iShares Asia Pacific Dividend UCITS ETF USD (Dist)",
           "entry": "10/12/2026"
         },
         "IBZL": {
-          "signal": "MEAN REV",
-          "score": 34.6,
-          "price": 22.54,
+          "signal": "BUY1",
+          "score": 67.1,
+          "price": 22.86,
           "name": "iShares MSCI Brazil UCITS ETF USD (Dist)",
-          "entry": "07/12/2026"
+          "entry": "17/12/2026"
         },
         "ICBR": {
           "signal": "BUY2",
-          "score": 81.3,
-          "price": 8.76,
+          "score": 98.1,
+          "price": 9.209,
           "name": "Invesco Markets II plc - Invesco Cybersecurity UCITS ETF",
           "entry": "25/11/2026"
         },
         "IEMO": {
           "signal": "BUY2",
-          "score": 38.2,
-          "price": 15.004,
+          "score": 46.0,
+          "price": 15.128,
           "name": "iShares Edge MSCI Europe Momentum Factor UCITS ETF EUR (Acc)",
           "entry": "17/12/2026"
         },
         "IJPE": {
           "signal": "BUY2",
-          "score": 47.4,
-          "price": 135.3,
+          "score": 58.0,
+          "price": 136.39,
           "name": "iShares MSCI Japan EUR Hedged UCITS ETF (Acc)",
           "entry": "16/12/2026"
         },
         "IMIB": {
           "signal": "BUY2",
-          "score": 34.7,
-          "price": 29.985,
+          "score": 44.0,
+          "price": 30.29,
           "name": "iShares FTSE MIB UCITS ETF EUR (Dist)",
           "entry": "16/12/2026"
         },
         "INDG": {
           "signal": "WATCH",
-          "score": 32.6,
+          "score": 36.4,
           "price": 146.72,
           "name": "Amundi STOXX Europe 600 Industrials UCITS ETF Acc",
           "entry": "14/12/2026"
         },
         "INDGW": {
           "signal": "BUY2",
-          "score": 42.2,
-          "price": 18.202,
+          "score": 57.2,
+          "price": 18.51,
           "name": "Amundi ETF ICAV - Amundi S&P World Industrials Screened UCIT",
           "entry": "16/12/2026"
         },
         "INDI": {
-          "signal": "WATCH",
-          "score": 26.7,
-          "price": 29.4,
+          "signal": "BUY2",
+          "score": 46.2,
+          "price": 29.565,
           "name": "Amundi MSCI India Swap UCITS ETF EUR ACC",
           "entry": "28/10/2026"
         },
         "INDO": {
-          "signal": "WATCH",
-          "score": 48.3,
-          "price": 66.68,
+          "signal": "BUY1",
+          "score": 71.5,
+          "price": 67.03,
           "name": "Amundi MSCI Indonesia UCITS ETF Acc",
           "entry": "17/12/2026"
         },
         "INQQ": {
           "signal": "WATCH",
-          "score": 67.2,
-          "price": 9.37,
+          "score": 83.6,
+          "price": 9.473,
           "name": "HANetf INQQ India Internet UCITS ETF Acc",
           "entry": "24/11/2026"
         },
         "INS": {
-          "signal": "EXIT2",
-          "score": 14.8,
-          "price": 102.44,
+          "signal": "BUY2",
+          "score": 51.6,
+          "price": 103.52,
           "name": "Multi Units Luxembourg - Amundi STOXX Europe 600 Insurance U",
-          "entry": "10/12/2026"
+          "entry": "17/12/2026"
         },
         "ISAC": {
           "signal": "BUY2",
-          "score": 43.3,
-          "price": 106.84,
+          "score": 58.8,
+          "price": 108.53,
           "name": "iShares MSCI All Country World UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "ISAG": {
           "signal": "EXIT2",
-          "score": 15.6,
-          "price": 47.59,
+          "score": 16.6,
+          "price": 48.11,
           "name": "iShares Agribusiness UCITS ETF USD (Acc)",
           "entry": "07/12/2026"
         },
         "ISPY": {
           "signal": "BUY2",
-          "score": 80.4,
-          "price": 53.34,
+          "score": 98.6,
+          "price": 56.56,
           "name": "L&G Cyber Security UCITS ETF",
           "entry": "25/11/2026"
         },
         "IUSE": {
-          "signal": "BUY2",
-          "score": 38.3,
-          "price": 146.73,
+          "signal": "BUY1",
+          "score": 67.7,
+          "price": 149.31,
           "name": "iShares S&P 500 EUR Hedged UCITS ETF (Acc)",
           "entry": "16/12/2026"
         },
         "IWDE": {
           "signal": "BUY2",
-          "score": 38.0,
-          "price": 112.58,
+          "score": 51.0,
+          "price": 114.26,
           "name": "iShares MSCI World EUR Hedged UCITS ETF (Acc)",
           "entry": "16/12/2026"
         },
         "IWMO": {
           "signal": "BUY1",
-          "score": 68.7,
-          "price": 93.03,
+          "score": 86.0,
+          "price": 94.25,
           "name": "iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "IWVL": {
           "signal": "BUY2",
-          "score": 48.9,
-          "price": 69.31,
+          "score": 57.7,
+          "price": 69.66,
           "name": "iShares Edge MSCI World Value Factor UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "JEDI": {
           "signal": "BUY2",
-          "score": 56.0,
-          "price": 64.56,
+          "score": 71.9,
+          "price": 65.68,
           "name": "VanEck Space Innovators UCITS ETF A USD Acc",
           "entry": "26/11/2026"
         },
         "JRGE": {
           "signal": "BUY2",
-          "score": 38.3,
-          "price": 53.43,
+          "score": 51.0,
+          "price": 54.22,
           "name": "JPMorgan ETFs (Ireland) ICAV - Global Research Enhanced Inde",
           "entry": "16/12/2026"
         },
         "KOR": {
-          "signal": "EXIT2",
-          "score": 20.3,
-          "price": 144.81,
+          "signal": "EXIT1",
+          "score": 23.3,
+          "price": 147.27,
           "name": "Amundi MSCI Korea UCITS ETF Acc",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "KRBN": {
           "signal": "EXIT2",
-          "score": -2.1,
+          "score": -2.4,
           "price": 26.155,
           "name": "KraneShares Global Carbon Strategy ETC Securities",
           "entry": "19/11/2026"
         },
         "KWBE": {
           "signal": "WATCH",
-          "score": 16.7,
-          "price": 10.718,
+          "score": 33.3,
+          "price": 10.864,
           "name": "KraneShares CSI China Internet UCITS ETF EUR",
           "entry": "26/11/2026"
         },
         "LABL": {
           "signal": "BUY1",
-          "score": 57.5,
-          "price": 16.23,
+          "score": 81.1,
+          "price": 16.482,
           "name": "L&G Global Brands ETF USD Accumulation",
           "entry": "16/12/2026"
         },
         "LAFRI": {
           "signal": "WATCH",
-          "score": 28.7,
-          "price": 13.424,
+          "score": 31.8,
+          "price": 13.388,
           "name": "Amundi Pan Africa UCITS ETF Acc",
           "entry": "13/12/2026"
         },
         "LCCN": {
-          "signal": "WATCH",
-          "score": 19.6,
-          "price": 16.834,
+          "signal": "BUY2",
+          "score": 44.3,
+          "price": 17.01,
           "name": "Amundi MSCI China UCITS ETF Acc",
           "entry": "26/11/2026"
         },
         "LEAD": {
           "signal": "WATCH",
-          "score": 30.2,
-          "price": 14.52,
+          "score": 32.6,
+          "price": 14.508,
           "name": "WisdomTree Lead",
           "entry": "25/11/2026"
         },
         "LGUS": {
-          "signal": "BUY2",
-          "score": 44.3,
-          "price": 27.195,
+          "signal": "BUY1",
+          "score": 80.9,
+          "price": 27.735,
           "name": "L&G US Equity UCITS ETF",
           "entry": "16/12/2026"
         },
         "LINXB": {
           "signal": "EXIT2",
-          "score": 12.3,
+          "score": 13.8,
           "price": 12.818,
           "name": "Investlinx Balanced Income UCITS ETF",
           "entry": "26/11/2026"
         },
         "LITM": {
           "signal": "BUY2",
-          "score": 74.6,
-          "price": 5.2,
+          "score": 85.5,
+          "price": 5.213,
           "name": "iShares Lithium & Battery Producers UCITS ETF USD Acc",
           "entry": "13/12/2026"
         },
         "LITU": {
           "signal": "BUY2",
-          "score": 53.1,
-          "price": 9.269,
+          "score": 74.5,
+          "price": 9.303,
           "name": "Global X Lithium & Battery Tech UCITS ETF USD Acc",
           "entry": "15/12/2026"
         },
         "LOCK": {
           "signal": "BUY2",
-          "score": 72.6,
-          "price": 13.102,
+          "score": 93.6,
+          "price": 13.614,
           "name": "iShares Digital Security UCITS ETF USD Acc",
           "entry": "25/11/2026"
         },
         "LTAM": {
-          "signal": "WATCH",
-          "score": 29.5,
-          "price": 16.67,
+          "signal": "BUY1",
+          "score": 58.6,
+          "price": 16.822,
           "name": "iShares MSCI EM Latin America UCITS ETF USD (Dist)",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "LVO": {
           "signal": "WATCH",
-          "score": 10.7,
-          "price": 0.6557,
+          "score": 2.7,
+          "price": 0.6424,
           "name": "Amundi S&P 500 VIX Futures Enhanced Roll UCITS ETF Acc",
           "entry": "16/12/2026"
         },
         "MACV": {
-          "signal": "EXIT2",
-          "score": 13.9,
-          "price": 5.3,
+          "signal": "BUY2",
+          "score": 35.1,
+          "price": 5.331,
           "name": "iShares Conservative Portfolio UCITS ETF EUR (Acc)",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "MAGR": {
           "signal": "BUY2",
-          "score": 38.1,
-          "price": 8.254,
+          "score": 49.7,
+          "price": 8.361,
           "name": "iShares Growth Portfolio UCITS ETF EUR (Acc)",
           "entry": "16/12/2026"
         },
         "MATW": {
-          "signal": "EXIT2",
-          "score": 18.7,
-          "price": 14.956,
+          "signal": "BUY2",
+          "score": 49.7,
+          "price": 15.176,
           "name": "Amundi ETF ICAV - Amundi S&P World Materials Screened UCITS ",
-          "entry": "10/12/2026"
+          "entry": "17/12/2026"
         },
         "MCHN": {
           "signal": "WATCH",
-          "score": 22.9,
-          "price": 24.265,
+          "score": 32.6,
+          "price": 24.395,
           "name": "Invesco MSCI China All Shares Connect UCITS ETF",
           "entry": "26/11/2026"
         },
         "MCHT": {
           "signal": "BUY1",
-          "score": 45.1,
-          "price": 21.565,
+          "score": 57.8,
+          "price": 21.615,
           "name": "Invesco MSCI China Technology All Shares Stock Connect UCITS",
           "entry": "15/12/2026"
         },
         "META": {
           "signal": "EXIT2",
-          "score": 8.3,
+          "score": 9.3,
           "price": 34.17,
           "name": "WisdomTree Industrial Metals Enhanced",
           "entry": "06/12/2026"
         },
         "METAA": {
           "signal": "WATCH",
-          "score": 13.6,
+          "score": 15.2,
           "price": 152.97,
           "name": "Fineco AM MarketVector Global Metaverse and e-Games Sustaina",
           "entry": "13/12/2026"
         },
         "METAJ": {
           "signal": "EXIT2",
-          "score": -0.9,
+          "score": -1.1,
           "price": 15437.2695,
           "name": "Fineco AM MarketVector Global Metaverse and e-Games Sustaina",
           "entry": "17/11/2026"
         },
         "METE": {
           "signal": "BUY1",
-          "score": 72.4,
-          "price": 41.285,
+          "score": 97.3,
+          "price": 42.135,
           "name": "Franklin AI, Metaverse and Blockchain UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "METL": {
           "signal": "BUY2",
-          "score": 45.4,
-          "price": 6.994,
+          "score": 56.0,
+          "price": 7.054,
           "name": "iShares Essential Metals Producers UCITS ETF USD Acc",
           "entry": "17/12/2026"
         },
         "MILL": {
-          "signal": "WATCH",
-          "score": 38.2,
-          "price": 17.564,
+          "signal": "BUY2",
+          "score": 68.7,
+          "price": 17.924,
           "name": "Amundi Global Sport and eSport UCITS ETF Acc",
-          "entry": "15/12/2026"
+          "entry": "17/12/2026"
         },
         "MLPS": {
           "signal": "EXIT1",
-          "score": 14.0,
+          "score": 15.7,
           "price": 140.62,
           "name": "Invesco Morningstar US Energy Infrastructure MLP UCITS ETF",
           "entry": "16/12/2026"
         },
         "MODR": {
-          "signal": "EXIT2",
-          "score": 11.9,
-          "price": 6.66,
+          "signal": "BUY1",
+          "score": 55.6,
+          "price": 6.749,
           "name": "iShares Moderate Portfolio UCITS ETF EUR (Acc)",
-          "entry": "06/12/2026"
+          "entry": "17/12/2026"
         },
         "MTVS": {
           "signal": "BUY1",
-          "score": 93.5,
-          "price": 35.23,
+          "score": 105.0,
+          "price": 35.495,
           "name": "L&G Metaverse ETF USD Acc",
           "entry": "16/12/2026"
         },
         "NATO": {
-          "signal": "BUY2",
-          "score": 47.1,
-          "price": 20.065,
+          "signal": "BUY1",
+          "score": 94.0,
+          "price": 20.695,
           "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating",
           "entry": "16/12/2026"
         },
         "NCLR": {
           "signal": "BUY1",
-          "score": 66.7,
+          "score": 74.6,
           "price": 33.725,
           "name": "WisdomTree Uranium and Nuclear Energy UCITS ETF - USD Acc",
           "entry": "16/12/2026"
         },
         "NGAS": {
           "signal": "WATCH",
-          "score": 9.6,
-          "price": 4.228,
+          "score": 6.4,
+          "price": 4.209,
           "name": "WisdomTree Natural Gas",
           "entry": "07/12/2026"
         },
         "NICK": {
           "signal": "EXIT2",
-          "score": 9.6,
-          "price": 12.07,
+          "score": 10.9,
+          "price": 12.118,
           "name": "WisdomTree Nickel",
           "entry": "06/12/2026"
         },
         "NRJC": {
-          "signal": "EXIT1",
-          "score": 30.6,
-          "price": 18.858,
+          "signal": "BUY2",
+          "score": 91.5,
+          "price": 19.236,
           "name": "Amundi MSCI New Energy UCITS ETF Acc",
           "entry": "15/12/2026"
         },
         "NTSG": {
           "signal": "EXIT1",
-          "score": 14.0,
+          "score": 15.7,
           "price": 28.865,
           "name": "WisdomTree Global Efficient Core UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "NUCL": {
           "signal": "BUY1",
-          "score": 82.0,
-          "price": 36.4,
+          "score": 101.6,
+          "price": 36.855,
           "name": "VanEck Uranium and Nuclear Technologies UCITS ETF A USD Acc",
           "entry": "16/12/2026"
         },
         "OCEAN": {
           "signal": "EXIT2",
-          "score": 12.0,
+          "score": 13.4,
           "price": 19.38,
           "name": "BNP PARIBAS EASY - ECPI Global ESG Blue Economy UCITS ETF Ca",
           "entry": "09/12/2026"
         },
         "OIH": {
-          "signal": "EXIT2",
-          "score": 4.9,
-          "price": 25.875,
+          "signal": "BUY2",
+          "score": 77.1,
+          "price": 26.775,
           "name": "VanEck Oil Services ETF A USD Acc",
-          "entry": "10/12/2026"
+          "entry": "17/12/2026"
         },
         "PAVE": {
-          "signal": "EXIT1",
-          "score": 16.9,
-          "price": 44.88,
+          "signal": "BUY2",
+          "score": 60.9,
+          "price": 45.835,
           "name": "Global X U.S. Infrastructure Development UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "PCOM": {
           "signal": "BUY2",
-          "score": 30.8,
+          "score": 34.4,
           "price": 14.294,
           "name": "WisdomTree Broad Commodities UCITS ETF - USD Acc",
           "entry": "16/12/2026"
         },
         "PHAG": {
           "signal": "WATCH",
-          "score": 29.6,
-          "price": 36.11,
+          "score": 34.0,
+          "price": 36.25,
           "name": "WisdomTree Physical Silver",
           "entry": "10/12/2026"
         },
         "PHPD": {
           "signal": "EXIT1",
-          "score": 17.8,
-          "price": 76.95,
+          "score": 24.7,
+          "price": 77.94,
           "name": "WisdomTree Physical Palladium",
           "entry": "16/12/2026"
         },
         "PHPM": {
           "signal": "WATCH",
-          "score": 25.6,
-          "price": 195.86,
+          "score": 29.3,
+          "price": 196.85,
           "name": "WisdomTree Physical Precious Metals",
           "entry": "10/12/2026"
         },
         "PHPT": {
           "signal": "BUY1",
-          "score": 43.6,
-          "price": 110.76,
+          "score": 56.2,
+          "price": 112.45,
           "name": "WisdomTree Physical Platinum",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "QNTM": {
           "signal": "BUY1",
-          "score": 83.3,
-          "price": 23.075,
+          "score": 101.9,
+          "price": 23.99,
           "name": "VanEck Quantum Computing UCITS ETF A USD Acc",
           "entry": "16/12/2026"
         },
         "QTOP": {
           "signal": "BUY1",
-          "score": 89.1,
-          "price": 5.936,
+          "score": 109.9,
+          "price": 6.034,
           "name": "iShares VII PLC - iShares Nasdaq 100 Top 30 UCITS ETF USD (A",
           "entry": "16/12/2026"
         },
         "QUAD": {
           "signal": "WATCH",
-          "score": 36.9,
+          "score": 41.3,
           "price": 6.514,
           "name": "Kotak Indo-Pacific Defence UCITS ETF Accumulation",
           "entry": "29/11/2026"
         },
         "RARE": {
           "signal": "EXIT1",
-          "score": 24.8,
+          "score": 27.7,
           "price": 37.35,
           "name": "WisdomTree Strategic Metals and Rare Earths Miners UCITS ETF",
           "entry": "16/12/2026"
         },
         "RAYZ": {
           "signal": "BUY2",
-          "score": 26.5,
+          "score": 29.6,
           "price": 6.986,
           "name": "Global X Solar UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "RBOT": {
           "signal": "BUY2",
-          "score": 62.2,
-          "price": 17.188,
+          "score": 79.4,
+          "price": 17.454,
           "name": "iShares Automation & Robotics UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "REMX": {
           "signal": "BUY1",
-          "score": 66.2,
-          "price": 8.333,
+          "score": 83.4,
+          "price": 8.443,
           "name": "VanEck Rare Earth and Strategic Metals UCITS ETF A USD Acc",
           "entry": "16/12/2026"
         },
         "RENW": {
           "signal": "BUY2",
-          "score": 59.5,
-          "price": 12.886,
+          "score": 75.4,
+          "price": 13.062,
           "name": "L&G Clean Energy UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "REUS": {
-          "signal": "EXIT2",
-          "score": 17.0,
-          "price": 25.28,
+          "signal": "BUY2",
+          "score": 52.0,
+          "price": 25.6,
           "name": "VanEck Circular Economy UCITS ETF A USD Acc",
-          "entry": "07/12/2026"
+          "entry": "17/12/2026"
         },
         "REUSE": {
-          "signal": "EXIT2",
-          "score": 17.2,
-          "price": 23.37,
+          "signal": "BUY2",
+          "score": 60.1,
+          "price": 23.755,
           "name": "BNP Paribas Easy ECPI Circular Economy Leaders UCITS ETF Cap",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "RNRG": {
           "signal": "BUY2",
-          "score": 54.6,
-          "price": 10.274,
+          "score": 64.8,
+          "price": 10.31,
           "name": "Global X Renewable Energy Producers UCITS ETF USD Acc",
           "entry": "26/11/2026"
         },
         "ROBO": {
           "signal": "BUY1",
-          "score": 92.2,
-          "price": 26.61,
+          "score": 110.7,
+          "price": 27.07,
           "name": "L&G ROBO Global Robotics and Automation UCITS ETF",
           "entry": "16/12/2026"
         },
         "ROE": {
-          "signal": "WATCH",
-          "score": 38.4,
-          "price": 10.566,
+          "signal": "BUY2",
+          "score": 54.2,
+          "price": 10.73,
           "name": "Goshawk Global Balanced UCITS ETF",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "SAUDI": {
-          "signal": "EXIT2",
-          "score": 16.9,
-          "price": 20.82,
+          "signal": "BUY2",
+          "score": 36.4,
+          "price": 21.3,
           "name": "Franklin FTSE Saudi Arabia UCITS ETF SINGLCLASS USD Accumula",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "SAUS": {
-          "signal": "EXIT2",
-          "score": 14.0,
-          "price": 53.99,
+          "signal": "BUY2",
+          "score": 39.1,
+          "price": 54.47,
           "name": "iShares MSCI Australia UCITS ETF USD (Acc)",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "SBIO": {
           "signal": "BUY2",
-          "score": 67.0,
-          "price": 73.34,
+          "score": 75.6,
+          "price": 73.45,
           "name": "Invesco NASDAQ Biotech UCITS ETF",
           "entry": "16/12/2026"
         },
         "SCITY": {
-          "signal": "WATCH",
-          "score": 39.2,
-          "price": 79.1,
+          "signal": "BUY1",
+          "score": 98.8,
+          "price": 84.12,
           "name": "Amundi MSCI Smart Cities UCITS ETF ACC",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "SDG9": {
           "signal": "BUY1",
-          "score": 53.0,
+          "score": 59.3,
           "price": 27.63,
           "name": "Xtrackers MSCI Global SDG 9 Industry, Innovation & Infrastru",
           "entry": "14/12/2026"
         },
         "SEMA": {
-          "signal": "EXIT2",
-          "score": 17.6,
-          "price": 51.69,
+          "signal": "EXIT1",
+          "score": 23.5,
+          "price": 52.3,
           "name": "iShares MSCI EM UCITS ETF USD (Acc)",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "SEME": {
           "signal": "BUY2",
-          "score": 73.5,
-          "price": 14.976,
+          "score": 87.2,
+          "price": 15.164,
           "name": "iShares MSCI Global Semiconductors UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "SGBS": {
           "signal": "WATCH",
-          "score": 29.8,
-          "price": 325.45,
+          "score": 33.2,
+          "price": 326.24,
           "name": "WisdomTree Physical Swiss Gold",
           "entry": "17/12/2026"
         },
         "SILV": {
           "signal": "EXIT2",
-          "score": 15.3,
-          "price": 29.345,
+          "score": 16.6,
+          "price": 29.98,
           "name": "Global X Silver Miners UCITS ETF USD Acc",
           "entry": "13/12/2026"
         },
         "SJPA": {
           "signal": "BUY2",
-          "score": 50.0,
-          "price": 71.65,
+          "score": 61.5,
+          "price": 72.32,
           "name": "iShares Core MSCI Japan IMI UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "SMCX": {
           "signal": "BUY2",
-          "score": 37.8,
-          "price": 395.35,
+          "score": 47.4,
+          "price": 400.0,
           "name": "State Street SPDR MSCI Europe Small Cap UCITS ETF",
           "entry": "17/12/2026"
         },
         "SMEA": {
-          "signal": "EXIT2",
-          "score": 15.7,
-          "price": 104.54,
+          "signal": "BUY2",
+          "score": 42.7,
+          "price": 104.98,
           "name": "iShares Core MSCI Europe UCITS ETF EUR (Acc)",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "SMH": {
           "signal": "BUY1",
-          "score": 94.9,
-          "price": 81.68,
+          "score": 109.4,
+          "price": 82.36,
           "name": "VanEck Semiconductor UCITS ETF",
           "entry": "16/12/2026"
         },
         "SNSR": {
           "signal": "WATCH",
-          "score": 88.4,
+          "score": 98.8,
           "price": 18.168,
           "name": "Global X Internet of Things UCITS ETF USD Acc",
           "entry": "29/11/2026"
         },
         "SOLR": {
           "signal": "BUY2",
-          "score": 56.1,
-          "price": 18.61,
+          "score": 68.3,
+          "price": 18.836,
           "name": "Invesco Solar Energy UCITS ETF",
           "entry": "26/11/2026"
         },
         "SOYB": {
           "signal": "BUY2",
-          "score": 63.1,
-          "price": 28.045,
+          "score": 75.6,
+          "price": 28.175,
           "name": "WisdomTree Soybeans",
           "entry": "15/12/2026"
         },
         "SOYO": {
-          "signal": "EXIT2",
-          "score": 4.8,
-          "price": 7.807,
+          "signal": "BUY2",
+          "score": 42.2,
+          "price": 7.886,
           "name": "WisdomTree Soybean Oil",
-          "entry": "03/12/2026"
+          "entry": "17/12/2026"
         },
         "SP1E": {
-          "signal": "EXIT1",
-          "score": 17.4,
-          "price": 10.832,
+          "signal": "BUY2",
+          "score": 66.9,
+          "price": 11.09,
           "name": "L&G S&P 100 Equal Weight UCITS ETF USD Accumulating",
           "entry": "16/12/2026"
         },
         "SP5A": {
-          "signal": "BUY2",
-          "score": 44.2,
-          "price": 16.646,
+          "signal": "BUY1",
+          "score": 80.9,
+          "price": 16.962,
           "name": "State Street SPDR S&P 500 UCITS ETF USD Accumulation UnHedge",
           "entry": "16/12/2026"
         },
         "SPXE": {
           "signal": "BUY2",
-          "score": 39.3,
-          "price": 17.346,
+          "score": 54.1,
+          "price": 17.638,
           "name": "State Street SPDR S&P 500 UCITS ETF EUR Accumulation Hedged",
           "entry": "16/12/2026"
         },
         "SPXJ": {
-          "signal": "EXIT2",
-          "score": 14.1,
-          "price": 47.125,
+          "signal": "BUY2",
+          "score": 39.8,
+          "price": 47.635,
           "name": "iShares MSCI Pacific ex-Japan UCITS ETF USD (Dist)",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "SPY5": {
-          "signal": "BUY2",
-          "score": 45.1,
-          "price": 670.9,
+          "signal": "BUY1",
+          "score": 80.5,
+          "price": 683.09,
           "name": "State Street SPDR S&P 500 UCITS ETF USD Distribution UnHedge",
           "entry": "16/12/2026"
         },
         "SRSA": {
           "signal": "WATCH",
-          "score": 27.0,
-          "price": 49.255,
+          "score": 30.6,
+          "price": 49.73,
           "name": "iShares MSCI South Africa UCITS ETF USD (Acc)",
           "entry": "13/12/2026"
         },
         "STAW": {
-          "signal": "EXIT2",
-          "score": 12.8,
-          "price": 12.318,
+          "signal": "EXIT1",
+          "score": 16.5,
+          "price": 12.474,
           "name": "Amundi ETF ICAV - Amundi S&P World Consumer Staples Screened",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "DFSV": {
           "signal": "EXIT2",
-          "score": 18.5,
-          "price": 10.376,
+          "score": 22.4,
+          "price": 10.534,
           "name": "State Street SPDR S&P Europe Defense Vision UCITS ETF EUR Un",
           "entry": "15/12/2026"
         },
         "STKX": {
           "signal": "BUY1",
-          "score": 80.2,
-          "price": 184.76,
+          "score": 97.9,
+          "price": 187.02,
           "name": "State Street SPDR MSCI Europe Technology UCITS ETF",
           "entry": "16/12/2026"
         },
         "STNX": {
-          "signal": "EXIT2",
-          "score": 15.1,
-          "price": 310.6,
+          "signal": "BUY2",
+          "score": 43.0,
+          "price": 313.8,
           "name": "State Street SPDR MSCI Europe Energy UCITS ETF",
-          "entry": "10/12/2026"
+          "entry": "17/12/2026"
         },
         "STPX": {
           "signal": "EXIT2",
-          "score": 10.9,
+          "score": 12.2,
           "price": 365.3,
           "name": "State Street SPDR MSCI Europe Materials UCITS ETF",
           "entry": "10/12/2026"
         },
         "STQX": {
-          "signal": "WATCH",
-          "score": 34.8,
-          "price": 430.3,
+          "signal": "BUY1",
+          "score": 63.4,
+          "price": 433.4,
           "name": "State Street SPDR MSCI Europe Industrials UCITS ETF",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "STRX": {
           "signal": "EXIT2",
-          "score": 10.2,
-          "price": 148.1,
+          "score": 10.6,
+          "price": 149.2,
           "name": "State Street SPDR MSCI Europe Consumer Discretionary UCITS E",
           "entry": "09/12/2026"
         },
         "STSX": {
           "signal": "EXIT2",
-          "score": 15.5,
+          "score": 17.3,
           "price": 258.35,
           "name": "State Street SPDR MSCI Europe Consumer Staples UCITS ETF",
           "entry": "15/12/2026"
         },
         "STTX": {
           "signal": "BUY2",
-          "score": 43.8,
-          "price": 80.68,
+          "score": 67.6,
+          "price": 81.94,
           "name": "State Street SPDR MSCI Europe Communication Services UCITS E",
           "entry": "10/12/2026"
         },
         "STUX": {
           "signal": "EXIT2",
-          "score": 21.9,
-          "price": 275.15,
+          "score": 28.5,
+          "price": 276.95,
           "name": "State Street SPDR MSCI Europe Utilities UCITS ETF",
           "entry": "07/12/2026"
         },
         "SUGA": {
           "signal": "BUY2",
-          "score": 51.0,
-          "price": 10.378,
+          "score": 58.7,
+          "price": 10.406,
           "name": "WisdomTree Sugar",
           "entry": "16/12/2026"
         },
         "SW2CHB": {
-          "signal": "EXIT2",
-          "score": 17.0,
-          "price": 37.5,
+          "signal": "BUY2",
+          "score": 43.6,
+          "price": 37.825,
           "name": "UBS MSCI Switzerland 20/35 UCITS ETF CHF acc",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "SWDA": {
-          "signal": "BUY2",
-          "score": 43.4,
-          "price": 128.15,
+          "signal": "BUY1",
+          "score": 73.6,
+          "price": 130.16,
           "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "SXLB": {
           "signal": "EXIT2",
-          "score": 11.5,
-          "price": 45.36,
+          "score": 18.0,
+          "price": 46.32,
           "name": "State Street SPDR S&P U.S. Materials Select Sector UCITS ETF",
           "entry": "09/12/2026"
         },
         "SXLC": {
           "signal": "BUY1",
-          "score": 79.7,
-          "price": 47.925,
+          "score": 108.3,
+          "price": 49.015,
           "name": "State Street SPDR S&P U.S. Communication Services Select Sec",
           "entry": "16/12/2026"
         },
         "SXLF": {
-          "signal": "EXIT2",
-          "score": 12.8,
-          "price": 60.29,
+          "signal": "BUY2",
+          "score": 55.4,
+          "price": 61.54,
           "name": "State Street SPDR S&P U.S. Financials Select Sector UCITS ET",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "SXLI": {
           "signal": "BUY2",
-          "score": 41.3,
-          "price": 66.39,
+          "score": 59.3,
+          "price": 67.84,
           "name": "State Street SPDR S&P U.S. Industrials Select Sector UCITS E",
           "entry": "16/12/2026"
         },
         "SXLK": {
-          "signal": "BUY2",
-          "score": 63.7,
-          "price": 152.93,
+          "signal": "BUY1",
+          "score": 99.9,
+          "price": 156.09,
           "name": "State Street SPDR S&P U.S. Technology Select Sector UCITS ET",
           "entry": "16/12/2026"
         },
         "SXLP": {
-          "signal": "EXIT2",
-          "score": 12.5,
-          "price": 45.57,
+          "signal": "EXIT1",
+          "score": 22.8,
+          "price": 46.375,
           "name": "State Street SPDR S&P U.S. Consumer Staples Select Sector UC",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "SXLU": {
-          "signal": "EXIT2",
-          "score": 17.3,
-          "price": 50.65,
+          "signal": "BUY2",
+          "score": 59.4,
+          "price": 51.25,
           "name": "State Street SPDR S&P U.S. Utilities Select Sector UCITS ETF",
-          "entry": "07/12/2026"
+          "entry": "17/12/2026"
         },
         "SXLV": {
-          "signal": "EXIT2",
-          "score": 15.1,
-          "price": 51.84,
+          "signal": "BUY2",
+          "score": 40.6,
+          "price": 52.18,
           "name": "State Street SPDR S&P U.S. Health Care Select Sector UCITS E",
-          "entry": "13/12/2026"
+          "entry": "17/12/2026"
         },
         "SXLY": {
           "signal": "BUY2",
-          "score": 50.7,
-          "price": 68.17,
+          "score": 72.6,
+          "price": 69.97,
           "name": "State Street SPDR S&P U.S. Consumer Discretionary Select Sec",
           "entry": "16/12/2026"
         },
         "TELE": {
           "signal": "BUY2",
-          "score": 61.9,
-          "price": 52.9,
+          "score": 86.0,
+          "price": 53.94,
           "name": "Multi Units Luxembourg - Amundi STOXX Europe 600 Telecommuni",
           "entry": "26/11/2026"
         },
         "TELEW": {
           "signal": "BUY1",
-          "score": 61.7,
-          "price": 20.155,
+          "score": 92.1,
+          "price": 20.55,
           "name": "Amundi ETF ICAV - Amundi S&P World Communication Services Sc",
           "entry": "16/12/2026"
         },
         "TLCO": {
           "signal": "BUY2",
-          "score": 64.9,
-          "price": 6.337,
+          "score": 89.7,
+          "price": 6.469,
           "name": "iShares V PLC - iShares MSCI Global Telecommunication Servic",
           "entry": "03/12/2026"
         },
         "TNO": {
           "signal": "BUY1",
-          "score": 76.0,
-          "price": 112.2,
+          "score": 97.2,
+          "price": 113.54,
           "name": "Multi Units Luxembourg - Amundi STOXX Europe 600 Technology ",
           "entry": "16/12/2026"
         },
         "TNOW": {
-          "signal": "BUY2",
-          "score": 66.2,
-          "price": 1127.84,
+          "signal": "BUY1",
+          "score": 101.3,
+          "price": 1150.25,
           "name": "Amundi MSCI World Information Technology UCITS ETF EUR Acc",
           "entry": "16/12/2026"
         },
         "TRVL": {
           "signal": "EXIT2",
-          "score": 15.9,
-          "price": 26.175,
+          "score": 14.8,
+          "price": 26.46,
           "name": "Amundi STOXX Europe 600 Consumer Discretionary UCITS ETF Acc",
           "entry": "10/12/2026"
         },
         "TUR": {
           "signal": "BUY1",
-          "score": 63.0,
-          "price": 45.865,
+          "score": 78.6,
+          "price": 46.23,
           "name": "Amundi MSCI Turkey UCITS ETF Acc",
           "entry": "16/12/2026"
         },
         "U3O8": {
-          "signal": "BUY2",
-          "score": 72.0,
-          "price": 9.04,
+          "signal": "BUY1",
+          "score": 93.5,
+          "price": 9.026,
           "name": "Sprott Uranium Miners UCITS ETF Accumulating",
           "entry": "16/12/2026"
         },
         "UGAS": {
           "signal": "EXIT1",
-          "score": 15.9,
+          "score": 17.7,
           "price": 81.91,
           "name": "WisdomTree Gasoline",
           "entry": "16/12/2026"
         },
         "UKE": {
           "signal": "EXIT2",
-          "score": 15.3,
-          "price": 22.08,
+          "score": 16.1,
+          "price": 22.24,
           "name": "UBS MSCI United Kingdom UCITS ETF hEUR acc",
           "entry": "09/12/2026"
         },
         "UNIC": {
           "signal": "BUY1",
-          "score": 83.4,
-          "price": 15.67,
+          "score": 91.2,
+          "price": 15.53,
           "name": "Amundi Global Memory Chips UCITS ETF Accumulation",
           "entry": "16/12/2026"
         },
         "URNJ": {
           "signal": "BUY2",
-          "score": 63.1,
-          "price": 5.049,
+          "score": 71.2,
+          "price": 5.077,
           "name": "Sprott Junior Uranium Miners UCITS ETF USD Acc",
           "entry": "26/11/2026"
         },
         "URNU": {
           "signal": "BUY2",
-          "score": 67.3,
-          "price": 16.286,
+          "score": 78.0,
+          "price": 16.446,
           "name": "Global X Uranium UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "USTEC": {
           "signal": "WATCH",
-          "score": 11.7,
+          "score": 13.1,
           "price": 18.082,
           "name": "UBS MSCI USA Tech 125 Universal UCITS ETF USD acc",
           "entry": "07/12/2026"
         },
         "UTI": {
           "signal": "EXIT2",
-          "score": 21.7,
-          "price": 108.98,
+          "score": 28.0,
+          "price": 109.78,
           "name": "Multi Units Luxembourg - Amundi STOXX Europe 600 Utilities U",
           "entry": "08/12/2026"
         },
         "UTIW": {
-          "signal": "EXIT2",
-          "score": 19.3,
-          "price": 14.58,
+          "signal": "BUY2",
+          "score": 60.0,
+          "price": 14.73,
           "name": "Amundi ETF ICAV - Amundi S&P World Utilities Screened UCITS ",
-          "entry": "07/12/2026"
+          "entry": "17/12/2026"
         },
         "VEGI": {
           "signal": "WATCH",
-          "score": 34.3,
+          "score": 38.3,
           "price": 19.942,
           "name": "VanEck Sustainable Future of Food UCITS ETF A USD Acc",
           "entry": "14/12/2026"
         },
         "VITA": {
-          "signal": "EXIT2",
-          "score": 13.7,
-          "price": 5.365,
+          "signal": "EXIT1",
+          "score": 23.2,
+          "price": 5.5,
           "name": "Rize Environmental Impact 100 UCITS ETF",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "VITU": {
           "signal": "EXIT1",
-          "score": 16.7,
+          "score": 18.6,
           "price": 5.324,
           "name": "Rize USA Environmental Impact UCITS ETF Class A USD Accumula",
           "entry": "16/12/2026"
         },
         "VJPE": {
           "signal": "BUY2",
-          "score": 44.3,
-          "price": 69.25,
+          "score": 54.8,
+          "price": 69.86,
           "name": "Vanguard FTSE Japan UCITS ETF EUR Hedged Accumulation",
           "entry": "16/12/2026"
         },
         "VNGA20": {
           "signal": "BUY2",
-          "score": 21.5,
-          "price": 25.955,
+          "score": 27.9,
+          "price": 26.01,
           "name": "Vanguard LifeStrategy 20% Equity UCITS ETF (EUR) Accumulatin",
           "entry": "25/11/2026"
         },
         "VNGA40": {
           "signal": "BUY2",
-          "score": 34.1,
-          "price": 31.03,
+          "score": 42.4,
+          "price": 31.235,
           "name": "Vanguard LifeStrategy 40% Equity UCITS ETF (EUR) Accumulatin",
           "entry": "16/12/2026"
         },
         "VNGA60": {
           "signal": "BUY2",
-          "score": 37.2,
-          "price": 36.97,
+          "score": 46.1,
+          "price": 37.305,
           "name": "Vanguard LifeStrategy 60% Equity UCITS ETF (EUR) Accumulatin",
           "entry": "16/12/2026"
         },
         "VNGA80": {
           "signal": "BUY2",
-          "score": 40.8,
-          "price": 43.85,
+          "score": 52.2,
+          "price": 44.4,
           "name": "Vanguard LifeStrategy 80% Equity UCITS ETF (EUR) Accumulatin",
           "entry": "16/12/2026"
         },
         "VOLT": {
           "signal": "BUY1",
-          "score": 52.7,
-          "price": 34.795,
+          "score": 81.0,
+          "price": 35.19,
           "name": "WisdomTree Battery Solutions UCITS ETF - USD Acc",
           "entry": "16/12/2026"
         },
         "VPN": {
           "signal": "BUY1",
-          "score": 102.4,
-          "price": 20.885,
+          "score": 120.2,
+          "price": 21.21,
           "name": "Global X Data Center REITS & Digital Infrastructure UCITS ET",
           "entry": "15/12/2026"
         },
         "VUKE": {
           "signal": "EXIT2",
-          "score": 15.2,
-          "price": 54.77,
+          "score": 15.7,
+          "price": 55.45,
           "name": "Vanguard FTSE 100 UCITS ETF",
           "entry": "10/12/2026"
         },
         "VUSA": {
-          "signal": "BUY2",
-          "score": 43.1,
-          "price": 126.81,
+          "signal": "BUY1",
+          "score": 78.5,
+          "price": 129.35,
           "name": "Vanguard S&P 500 UCITS ETF",
           "entry": "16/12/2026"
         },
         "WATC": {
-          "signal": "EXIT2",
-          "score": 15.3,
-          "price": 7.442,
+          "signal": "BUY2",
+          "score": 52.0,
+          "price": 7.528,
           "name": "Amundi MSCI Water UCITS ETF Acc",
-          "entry": "13/12/2026"
+          "entry": "17/12/2026"
         },
         "WBLK": {
           "signal": "EXIT2",
-          "score": 4.2,
+          "score": 4.7,
           "price": 32.08,
           "name": "WisdomTree Blockchain UCITS ETF - USD Acc",
           "entry": "02/12/2026"
         },
         "WCBR": {
           "signal": "BUY2",
-          "score": 76.5,
-          "price": 48.675,
+          "score": 91.7,
+          "price": 51.61,
           "name": "WisdomTree Cybersecurity UCITS ETF USD Acc",
           "entry": "25/11/2026"
         },
         "WCCA": {
-          "signal": "BUY1",
-          "score": 88.8,
-          "price": 28.115,
+          "signal": "BUY2",
+          "score": 93.8,
+          "price": 28.435,
           "name": "WisdomTree California Carbon",
           "entry": "14/12/2026"
         },
         "WCLD": {
           "signal": "BUY2",
-          "score": 60.9,
-          "price": 38.01,
+          "score": 96.0,
+          "price": 39.23,
           "name": "WisdomTree Cloud Computing UCITS ETF - USD Acc",
           "entry": "17/12/2026"
         },
         "WCOA": {
           "signal": "BUY2",
-          "score": 43.1,
-          "price": 19.582,
+          "score": 54.2,
+          "price": 19.75,
           "name": "WisdomTree Enhanced Commodity UCITS ETF - USD Acc",
           "entry": "16/12/2026"
         },
         "WCOD": {
           "signal": "EXIT2",
-          "score": 15.3,
+          "score": 17.1,
           "price": 77.73,
           "name": "State Street SPDR MSCI World Consumer Discretionary UCITS ET",
           "entry": "09/12/2026"
         },
         "WCOE": {
           "signal": "BUY2",
-          "score": 30.3,
-          "price": 16.58,
+          "score": 36.9,
+          "price": 16.69,
           "name": "WisdomTree Enhanced Commodity UCITS ETF - EUR Hedged Acc",
           "entry": "17/12/2026"
         },
         "WCOS": {
           "signal": "EXIT2",
-          "score": 13.6,
+          "score": 15.1,
           "price": 52.97,
           "name": "State Street SPDR MSCI World Consumer Staples UCITS ETF",
           "entry": "14/12/2026"
         },
         "WDEF": {
           "signal": "EXIT2",
-          "score": 18.2,
-          "price": 32.495,
+          "score": 22.0,
+          "price": 32.795,
           "name": "WisdomTree Europe Defence UCITS ETF - EUR Acc",
           "entry": "15/12/2026"
         },
         "WDNA": {
           "signal": "BUY2",
-          "score": 73.0,
-          "price": 24.31,
+          "score": 76.7,
+          "price": 24.045,
           "name": "WisdomTree BioRevolution UCITS ETF - USD Acc",
           "entry": "16/12/2026"
         },
         "WEAT": {
           "signal": "EXIT2",
-          "score": 6.1,
-          "price": 15.956,
+          "score": 6.8,
+          "price": 16.018,
           "name": "WisdomTree Wheat",
           "entry": "03/12/2026"
         },
         "WENU": {
           "signal": "WATCH",
-          "score": 24.7,
+          "score": 27.6,
           "price": 11.24,
           "name": "WisdomTree Strategic Metals UCITS ETF - USD Acc",
           "entry": "08/12/2026"
         },
         "WFIN": {
           "signal": "BUY2",
-          "score": 34.4,
-          "price": 88.67,
+          "score": 45.1,
+          "price": 90.08,
           "name": "State Street SPDR MSCI World Financials UCITS ETF USD Acc",
           "entry": "17/12/2026"
         },
         "WGRO": {
           "signal": "EXIT2",
-          "score": 15.1,
+          "score": 16.8,
           "price": 26.745,
           "name": "WisdomTree Global Quality Growth UCITS ETF - USD Acc",
           "entry": "07/12/2026"
         },
         "WHEA": {
-          "signal": "EXIT2",
-          "score": 16.8,
-          "price": 70.44,
+          "signal": "BUY2",
+          "score": 43.3,
+          "price": 70.89,
           "name": "State Street SPDR MSCI World Health Care UCITS ETF",
-          "entry": "13/12/2026"
+          "entry": "17/12/2026"
         },
         "WIND": {
           "signal": "EXIT1",
-          "score": 19.4,
+          "score": 21.7,
           "price": 83.45,
           "name": "State Street SPDR MSCI World Industrials UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "WMAT": {
           "signal": "EXIT2",
-          "score": 11.8,
+          "score": 13.2,
           "price": 68.64,
           "name": "State Street SPDR MSCI World Materials UCITS ETF USD Acc",
           "entry": "07/12/2026"
         },
         "WMGT": {
           "signal": "BUY1",
-          "score": 78.0,
+          "score": 87.1,
           "price": 33.015,
           "name": "WisdomTree Megatrends UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "WMIB": {
           "signal": "BUY2",
-          "score": 35.0,
-          "price": 58.93,
+          "score": 43.7,
+          "price": 59.42,
           "name": "WisdomTree FTSE MIB",
           "entry": "17/12/2026"
         },
         "WNAS": {
           "signal": "BUY1",
-          "score": 81.6,
-          "price": 37.25,
+          "score": 106.2,
+          "price": 37.935,
           "name": "WisdomTree NASDAQ-100 ETP",
           "entry": "16/12/2026"
         },
         "WNDE": {
           "signal": "EXIT2",
-          "score": 16.3,
+          "score": 18.2,
           "price": 5.573,
           "name": "Invesco Markets II plc - Invesco Wind Energy UCITS ETF USD A",
           "entry": "15/12/2026"
         },
         "WNDY": {
           "signal": "EXIT1",
-          "score": 6.8,
+          "score": 7.6,
           "price": 8.918,
           "name": "Global X Wind Energy UCITS ETF USD Acc",
           "entry": "30/11/2026"
         },
         "WNRG": {
-          "signal": "EXIT2",
-          "score": 15.3,
-          "price": 67.78,
+          "signal": "BUY2",
+          "score": 49.9,
+          "price": 69.22,
           "name": "State Street SPDR MSCI World Energy UCITS ETF",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "WRNW": {
           "signal": "BUY2",
-          "score": 45.3,
-          "price": 20.76,
+          "score": 52.0,
+          "price": 20.805,
           "name": "WisdomTree Renewable Energy UCITS ETF",
           "entry": "26/11/2026"
         },
         "WRTY": {
-          "signal": "EXIT2",
-          "score": 12.3,
-          "price": 35.75,
+          "signal": "BUY2",
+          "score": 39.3,
+          "price": 36.15,
           "name": "WisdomTree Russell 2000 ETP",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "WS5X": {
-          "signal": "EXIT2",
-          "score": 15.0,
-          "price": 44.745,
+          "signal": "BUY2",
+          "score": 43.4,
+          "price": 44.98,
           "name": "WisdomTree EURO STOXX 50",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "WSLV": {
           "signal": "WATCH",
-          "score": 30.2,
-          "price": 39.635,
+          "score": 34.4,
+          "price": 39.75,
           "name": "WisdomTree Core Physical Silver USD ETC",
           "entry": "10/12/2026"
         },
         "WSPE": {
           "signal": "BUY2",
-          "score": 38.8,
-          "price": 26.71,
+          "score": 52.8,
+          "price": 27.125,
           "name": "WisdomTree S&P 500 EUR Daily Hedged",
           "entry": "16/12/2026"
         },
         "WSPX": {
-          "signal": "BUY2",
-          "score": 43.6,
-          "price": 40.905,
+          "signal": "BUY1",
+          "score": 80.5,
+          "price": 41.69,
           "name": "WisdomTree S&P 500",
           "entry": "16/12/2026"
         },
         "WTAI": {
           "signal": "BUY1",
-          "score": 93.9,
-          "price": 94.02,
+          "score": 113.4,
+          "price": 96.34,
           "name": "WisdomTree Artificial Intelligence UCITS ETF - USD Acc",
           "entry": "16/12/2026"
         },
         "WTEC": {
-          "signal": "BUY2",
-          "score": 66.2,
-          "price": 221.67,
+          "signal": "BUY1",
+          "score": 100.2,
+          "price": 225.68,
           "name": "State Street SPDR MSCI World Technology UCITS ETF USD Acc",
           "entry": "16/12/2026"
         },
         "WTEL": {
           "signal": "WATCH",
-          "score": 38.1,
+          "score": 42.6,
           "price": 69.99,
           "name": "State Street SPDR MSCI World Communication Services UCITS ET",
           "entry": "14/12/2026"
         },
         "WTI": {
           "signal": "WATCH",
-          "score": 35.8,
+          "score": 40.0,
           "price": 25.39,
           "name": "CoreShares WTI Oil ETC",
           "entry": "03/12/2026"
         },
         "WTRE": {
           "signal": "WATCH",
-          "score": 52.1,
-          "price": 25.495,
+          "score": 77.5,
+          "price": 25.975,
           "name": "WisdomTree New Economy Real Estate UCITS ETF - USD Acc",
           "entry": "14/12/2026"
         },
         "WUTI": {
-          "signal": "EXIT2",
-          "score": 17.6,
-          "price": 64.22,
+          "signal": "EXIT1",
+          "score": 25.6,
+          "price": 65.09,
           "name": "State Street SPDR MSCI World Utilities UCITS ETF USD Acc",
-          "entry": "07/12/2026"
+          "entry": "17/12/2026"
         },
         "XAGZ": {
           "signal": "EXIT1",
-          "score": 0.3,
+          "score": 0.4,
           "price": 12.732,
           "name": "L&G Multi-Strategy Enhanced Commodities ex-Agriculture & Liv",
           "entry": "30/11/2026"
         },
         "XAIX": {
           "signal": "BUY1",
-          "score": 86.3,
-          "price": 205.14,
+          "score": 112.1,
+          "price": 210.08,
           "name": "Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XCHA": {
-          "signal": "WATCH",
-          "score": 21.3,
-          "price": 17.562,
+          "signal": "BUY2",
+          "score": 49.5,
+          "price": 17.704,
           "name": "Xtrackers CSI300 Swap UCITS ETF 1C",
           "entry": "26/11/2026"
         },
         "XCS5": {
-          "signal": "WATCH",
-          "score": 21.8,
-          "price": 18.964,
+          "signal": "BUY2",
+          "score": 46.0,
+          "price": 19.14,
           "name": "Xtrackers MSCI India Swap UCITS ETF 1C",
           "entry": "28/10/2026"
         },
         "XCTE": {
-          "signal": "BUY2",
-          "score": 32.5,
-          "price": 25.255,
+          "signal": "WATCH",
+          "score": 34.8,
+          "price": 25.265,
           "name": "Xtrackers Harvest MSCI China Tech 100 UCITS ETF 1C",
           "entry": "10/12/2026"
         },
         "XDAX": {
           "signal": "EXIT2",
-          "score": 15.7,
-          "price": 235.95,
+          "score": 17.3,
+          "price": 237.55,
           "name": "Xtrackers DAX UCITS ETF 1C",
           "entry": "09/12/2026"
         },
         "XDBC": {
           "signal": "EXIT2",
-          "score": 12.4,
-          "price": 31.315,
+          "score": 13.8,
+          "price": 31.44,
           "name": "Xtrackers Bloomberg Commodity ex-Agriculture & Livestock Swa",
           "entry": "09/12/2026"
         },
         "XDEE": {
-          "signal": "EXIT2",
-          "score": 13.9,
-          "price": 11.99,
+          "signal": "BUY2",
+          "score": 44.6,
+          "price": 12.208,
           "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 2C EUR Hedged",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "XDER": {
           "signal": "BUY1",
-          "score": 54.5,
-          "price": 24.52,
+          "score": 66.3,
+          "price": 24.62,
           "name": "Xtrackers FTSE Developed Europe Real Estate UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XDEV": {
           "signal": "BUY1",
-          "score": 62.0,
-          "price": 71.8,
+          "score": 72.3,
+          "price": 72.16,
           "name": "Xtrackers MSCI World Value UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XDG3": {
-          "signal": "EXIT2",
-          "score": 12.2,
-          "price": 39.365,
+          "signal": "EXIT1",
+          "score": 22.3,
+          "price": 39.575,
           "name": "Xtrackers MSCI Global SDG 3 Good Health UCITS ETF 1C USD",
-          "entry": "13/12/2026"
+          "entry": "17/12/2026"
         },
         "XDG6": {
           "signal": "EXIT2",
-          "score": 7.2,
+          "score": 8.1,
           "price": 34.16,
           "name": "Xtrackers MSCI Global Clean Water & Sanitation UCITS ETF 1C ",
           "entry": "09/12/2026"
         },
         "XDG7": {
           "signal": "WATCH",
-          "score": 17.2,
+          "score": 19.2,
           "price": 22.34,
           "name": "Xtrackers MSCI Global SDG 7 Affordable and Clean Energy UCIT",
           "entry": "26/11/2026"
         },
         "XDGI": {
           "signal": "EXIT2",
-          "score": 9.8,
+          "score": 11.0,
           "price": 29.97,
           "name": "Xtrackers MSCI Global SDGs UCITS ETF 1C USD",
           "entry": "07/12/2026"
         },
         "XDRE": {
           "signal": "WATCH",
-          "score": 47.9,
+          "score": 53.6,
           "price": 31.265,
           "name": "Xtrackers Developed Green Real Estate ESG UCITS ETF 1C",
           "entry": "11/10/2026"
         },
         "XDW0": {
-          "signal": "EXIT2",
-          "score": 14.8,
-          "price": 66.45,
+          "signal": "BUY2",
+          "score": 48.6,
+          "price": 67.74,
           "name": "Xtrackers MSCI World Energy UCITS ETF 1C",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "XDWC": {
           "signal": "BUY2",
-          "score": 38.2,
-          "price": 62.14,
+          "score": 67.7,
+          "price": 63.795,
           "name": "Xtrackers MSCI World Consumer Discretionary UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XDWF": {
-          "signal": "EXIT2",
-          "score": 13.2,
-          "price": 41.32,
+          "signal": "BUY2",
+          "score": 42.5,
+          "price": 41.95,
           "name": "Xtrackers MSCI World Financials UCITS ETF 1C",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "XDWH": {
           "signal": "EXIT2",
-          "score": 17.3,
-          "price": 61.06,
+          "score": 18.4,
+          "price": 61.37,
           "name": "Xtrackers MSCI World Health Care UCITS ETF 1C",
           "entry": "13/12/2026"
         },
         "XDWI": {
           "signal": "BUY2",
-          "score": 47.2,
-          "price": 74.47,
+          "score": 62.4,
+          "price": 75.74,
           "name": "Xtrackers MSCI World Industrials UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XDWM": {
           "signal": "EXIT2",
-          "score": 18.5,
-          "price": 66.8,
+          "score": 20.3,
+          "price": 67.66,
           "name": "Xtrackers MSCI World Materials UCITS ETF 1C",
           "entry": "09/12/2026"
         },
         "XDWS": {
-          "signal": "EXIT2",
-          "score": 13.3,
-          "price": 53.85,
+          "signal": "EXIT1",
+          "score": 17.1,
+          "price": 54.46,
           "name": "Xtrackers MSCI World Consumer Staples UCITS ETF 1C",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "XDWT": {
-          "signal": "BUY2",
-          "score": 67.6,
-          "price": 118.43,
+          "signal": "BUY1",
+          "score": 101.9,
+          "price": 120.81,
           "name": "Xtrackers MSCI World Information Technology UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XDWU": {
-          "signal": "EXIT2",
-          "score": 18.2,
-          "price": 43.97,
+          "signal": "BUY2",
+          "score": 57.6,
+          "price": 44.345,
           "name": "Xtrackers MSCI World Utilities UCITS ETF 1C",
-          "entry": "07/12/2026"
+          "entry": "17/12/2026"
         },
         "XFNT": {
-          "signal": "EXIT1",
-          "score": 15.9,
-          "price": 41.615,
+          "signal": "BUY2",
+          "score": 53.4,
+          "price": 42.4,
           "name": "Xtrackers MSCI Fintech Innovation UCITS ETF 1C USD Acc",
           "entry": "16/12/2026"
         },
         "XFVT": {
-          "signal": "EXIT2",
-          "score": 3.4,
-          "price": 33.905,
+          "signal": "EXIT1",
+          "score": 10.8,
+          "price": 34.185,
           "name": "Xtrackers Vietnam Swap UCITS ETF 1C",
-          "entry": "01/12/2026"
+          "entry": "17/12/2026"
         },
         "XG11": {
-          "signal": "EXIT1",
-          "score": 12.5,
-          "price": 34.025,
+          "signal": "BUY2",
+          "score": 42.1,
+          "price": 34.27,
           "name": "Xtrackers MSCI Global SDG 11 Sustainable Cities UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XG12": {
           "signal": "WATCH",
-          "score": 22.4,
+          "score": 25.0,
           "price": 35.435,
           "name": "Xtrackers Global Technology UCITS ETF 1C",
           "entry": "01/11/2026"
         },
         "XGEN": {
           "signal": "BUY1",
-          "score": 101.9,
-          "price": 42.92,
+          "score": 115.6,
+          "price": 42.995,
           "name": "Xtrackers MSCI Genomic Healthcare Innovation UCITS ETF 1C US",
           "entry": "16/12/2026"
         },
         "XIFE": {
           "signal": "EXIT2",
-          "score": 14.0,
+          "score": 15.7,
           "price": 33.685,
           "name": "Xtrackers (IE) Plc - Xtrackers Global Infrastructure ESG UCI",
           "entry": "07/12/2026"
         },
         "XLBS": {
           "signal": "EXIT2",
-          "score": 14.9,
-          "price": 559.07,
+          "score": 19.2,
+          "price": 568.65,
           "name": "Invesco Materials S&P US Select Sector UCITS ETF",
           "entry": "07/12/2026"
         },
         "XLCS": {
           "signal": "BUY1",
-          "score": 79.3,
-          "price": 88.93,
+          "score": 107.7,
+          "price": 91.13,
           "name": "Invesco Communications S&P US Select Sector UCITS ETF USD Ac",
           "entry": "16/12/2026"
         },
         "XLES": {
-          "signal": "EXIT2",
-          "score": 14.5,
-          "price": 777.13,
+          "signal": "BUY2",
+          "score": 51.0,
+          "price": 796.03,
           "name": "Invesco Energy S&P US Select Sector UCITS ETF",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "XLFS": {
-          "signal": "EXIT2",
-          "score": 13.3,
-          "price": 399.67,
+          "signal": "BUY2",
+          "score": 56.2,
+          "price": 408.15,
           "name": "Invesco Financials S&P US Select Sector UCITS ETF",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "XLIS": {
           "signal": "BUY2",
-          "score": 41.4,
-          "price": 845.53,
+          "score": 59.6,
+          "price": 864.64,
           "name": "Invesco Industrials S&P US Select Sector UCITS ETF",
           "entry": "16/12/2026"
         },
         "XLKS": {
-          "signal": "BUY2",
-          "score": 63.9,
-          "price": 874.2,
+          "signal": "BUY1",
+          "score": 99.3,
+          "price": 890.25,
           "name": "Invesco Technology S&P US Select Sector UCITS ETF",
           "entry": "16/12/2026"
         },
         "XLPE": {
-          "signal": "EXIT2",
-          "score": 15.8,
-          "price": 113.35,
+          "signal": "BUY2",
+          "score": 52.4,
+          "price": 115.48,
           "name": "Xtrackers LPX Private Equity Swap UCITS ETF 1C",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "XLPS": {
-          "signal": "EXIT2",
-          "score": 12.1,
-          "price": 751.95,
+          "signal": "EXIT1",
+          "score": 17.8,
+          "price": 764.72,
           "name": "Invesco Consumer Staples S&P US Select Sector UCITS ETF",
-          "entry": "14/12/2026"
+          "entry": "17/12/2026"
         },
         "XLUS": {
-          "signal": "EXIT2",
-          "score": 13.9,
-          "price": 581.67,
+          "signal": "BUY2",
+          "score": 59.9,
+          "price": 590.78,
           "name": "Invesco Utilities S&P US Select Sector UCITS ETF",
-          "entry": "08/12/2026"
+          "entry": "17/12/2026"
         },
         "XLVS": {
-          "signal": "EXIT2",
-          "score": 15.2,
-          "price": 826.66,
+          "signal": "BUY2",
+          "score": 41.1,
+          "price": 832.53,
           "name": "Invesco Health Care S&P US Select Sector UCITS ETF",
-          "entry": "13/12/2026"
+          "entry": "17/12/2026"
         },
         "XLYS": {
-          "signal": "BUY2",
-          "score": 38.1,
-          "price": 766.33,
+          "signal": "BUY1",
+          "score": 81.6,
+          "price": 787.11,
           "name": "Invesco Consumer Discretionary S&P US Select Sector UCITS ET",
           "entry": "16/12/2026"
         },
         "D5BI": {
-          "signal": "EXIT2",
-          "score": 11.8,
-          "price": 7.688,
+          "signal": "EXIT1",
+          "score": 16.1,
+          "price": 7.795,
           "name": "Xtrackers MSCI Mexico UCITS ETF 1C",
-          "entry": "06/12/2026"
+          "entry": "17/12/2026"
         },
         "XMME": {
-          "signal": "EXIT1",
-          "score": 18.2,
-          "price": 74.826,
+          "signal": "BUY2",
+          "score": 62.5,
+          "price": 75.672,
           "name": "Xtrackers MSCI Emerging Markets UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XMOV": {
-          "signal": "EXIT1",
-          "score": 21.1,
-          "price": 105.46,
+          "signal": "BUY2",
+          "score": 67.2,
+          "price": 106.84,
           "name": "Xtrackers Future Mobility UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XNGI": {
           "signal": "BUY1",
-          "score": 70.8,
-          "price": 66.21,
+          "score": 113.1,
+          "price": 67.42,
           "name": "Xtrackers MSCI Next Generation Internet Innovation UCITS ETF",
           "entry": "16/12/2026"
         },
         "XNNV": {
           "signal": "BUY1",
-          "score": 61.5,
+          "score": 68.7,
           "price": 52.52,
           "name": "Xtrackers MSCI Innovation UCITS ETF 1C USD Acc",
           "entry": "16/12/2026"
         },
         "XQUI": {
           "signal": "BUY2",
-          "score": 37.4,
-          "price": 357.78,
+          "score": 42.9,
+          "price": 359.2,
           "name": "Xtrackers Portfolio UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XRES": {
           "signal": "BUY2",
-          "score": 53.6,
-          "price": 25.8,
+          "score": 75.8,
+          "price": 26.155,
           "name": "Invesco Real Estate S&P US Select Sector UCITS ETF",
           "entry": "24/11/2026"
         },
         "XS8R": {
           "signal": "EXIT2",
-          "score": 4.1,
+          "score": 4.5,
           "price": 81.14,
           "name": "Xtrackers MSCI Europe Information Technology UCITS ETF 1C",
           "entry": "10/12/2026"
         },
         "XSFR": {
           "signal": "BUY1",
-          "score": 70.6,
-          "price": 25.635,
+          "score": 79.4,
+          "price": 25.645,
           "name": "Xtrackers S&P Select Frontier Swap UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "XSGI": {
-          "signal": "EXIT2",
-          "score": 17.9,
-          "price": 73.62,
+          "signal": "BUY2",
+          "score": 58.9,
+          "price": 74.41,
           "name": "Xtrackers S&P Global Infrastructure Swap UCITS ETF 1C",
-          "entry": "07/12/2026"
+          "entry": "17/12/2026"
         },
         "XSMI": {
-          "signal": "EXIT2",
-          "score": 17.3,
-          "price": 163.46,
+          "signal": "BUY2",
+          "score": 44.1,
+          "price": 164.68,
           "name": "Xtrackers Switzerland UCITS ETF 1D",
-          "entry": "08/12/2026"
+          "entry": "17/12/2026"
         },
         "XSX6": {
-          "signal": "EXIT2",
-          "score": 15.7,
-          "price": 167.44,
+          "signal": "BUY2",
+          "score": 42.6,
+          "price": 168.52,
           "name": "Xtrackers Stoxx Europe 600 UCITS ETF 1C",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "XUSA": {
           "signal": "EXIT2",
-          "score": 9.5,
+          "score": 10.6,
           "price": 28.41,
           "name": "WisdomTree Global Ex-USA Quality Dividend Growth UCITS ETF -",
           "entry": "10/12/2026"
         },
         "XUTC": {
-          "signal": "BUY2",
-          "score": 64.5,
-          "price": 140.65,
+          "signal": "BUY1",
+          "score": 99.5,
+          "price": 143.37,
           "name": "Xtrackers MSCI USA Information Technology UCITS ETF 1D",
           "entry": "16/12/2026"
         },
         "XWTS": {
           "signal": "BUY2",
-          "score": 59.8,
-          "price": 29.55,
+          "score": 82.2,
+          "price": 30.105,
           "name": "Xtrackers MSCI World Communication Services UCITS ETF 1C",
           "entry": "25/11/2026"
         },
         "XXSC": {
           "signal": "BUY2",
-          "score": 37.9,
-          "price": 75.03,
+          "score": 44.6,
+          "price": 75.47,
           "name": "Xtrackers MSCI Europe Small Cap UCITS ETF 1C",
           "entry": "17/12/2026"
         },
         "ZINC": {
           "signal": "BUY1",
-          "score": 69.3,
-          "price": 11.614,
+          "score": 91.6,
+          "price": 11.77,
           "name": "WisdomTree Zinc",
           "entry": "16/12/2026"
         },
         "EIDO": {
-          "signal": "EXIT2",
-          "score": 5.2,
-          "price": 9.83,
+          "signal": "EXIT1",
+          "score": 19.0,
+          "price": 10.135,
           "name": "iShares MSCI Indonesia ETF",
-          "entry": "09/12/2026"
+          "entry": "18/12/2026"
         },
         "EIRL": {
           "signal": "EXIT2",
-          "score": 3.4,
-          "price": 75.72,
+          "score": 5.2,
+          "price": 76.07,
           "name": "iShares MSCI Ireland ETF",
           "entry": "18/11/2026"
         },
         "IMOM": {
-          "signal": "EXIT2",
-          "score": 10.0,
-          "price": 33.647,
+          "signal": "BUY2",
+          "score": 43.2,
+          "price": 33.82,
           "name": "Alpha Architect International Quantitative Momentum ETF",
-          "entry": "10/12/2026"
+          "entry": "18/12/2026"
         },
         "DBMFE": {
           "signal": "WATCH",
-          "score": 38.5,
-          "price": 135.0,
+          "score": 54.0,
+          "price": 136.0,
           "name": "iMGP DBi Managed Futures R EUR ETF",
           "entry": "09/12/2026"
         },
         "MEUD": {
-          "signal": "EXIT2",
-          "score": 15.6,
-          "price": 316.95,
+          "signal": "BUY2",
+          "score": 43.5,
+          "price": 318.75,
           "name": "Amundi Core Stoxx Europe 600 UCITS ETF Acc",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "WRD": {
-          "signal": "BUY2",
-          "score": 43.3,
-          "price": 43.155,
+          "signal": "BUY1",
+          "score": 73.5,
+          "price": 43.867,
           "name": "HSBC MSCI World UCITS ETF",
           "entry": "16/12/2026"
         },
         "SXLE": {
-          "signal": "EXIT2",
-          "score": 14.1,
-          "price": 44.44,
+          "signal": "BUY2",
+          "score": 49.4,
+          "price": 45.49,
           "name": "State Street SPDR S&P U.S. Energy Select Sector UCITS ETF",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "STWX": {
           "signal": "EXIT2",
-          "score": 17.5,
-          "price": 256.5,
+          "score": 19.4,
+          "price": 256.7,
           "name": "State Street SPDR MSCI Europe Health Care UCITS ETF",
           "entry": "09/12/2026"
         },
         "STZX": {
           "signal": "EXIT2",
-          "score": 12.9,
-          "price": 149.04,
+          "score": 14.4,
+          "price": 150.6,
           "name": "State Street SPDR MSCI Europe Financials UCITS ETF",
           "entry": "09/12/2026"
         },
         "SWRD": {
-          "signal": "BUY2",
-          "score": 43.0,
-          "price": 46.84,
+          "signal": "BUY1",
+          "score": 73.4,
+          "price": 47.585,
           "name": "State Street SPDR MSCI World UCITS ETF",
           "entry": "16/12/2026"
         },
         "600X": {
           "signal": "BUY2",
-          "score": 38.0,
-          "price": 38.355,
+          "score": 43.9,
+          "price": 38.535,
           "name": "State Street SPDR STOXX Europe 600 SRI UCITS ETF EUR Acc",
           "entry": "17/12/2026"
         },
         "EIS": {
           "signal": "BUY1",
-          "score": 70.7,
-          "price": 113.28,
+          "score": 87.1,
+          "price": 113.525,
           "name": "iShares MSCI Israel ETF",
           "entry": "16/12/2026"
         },
         "ENZL": {
-          "signal": "EXIT1",
-          "score": 17.8,
-          "price": 44.21,
+          "signal": "BUY1",
+          "score": 54.0,
+          "price": 44.35,
           "name": "iShares MSCI New Zealand ETF",
           "entry": "17/12/2026"
         },
         "EPHE": {
-          "signal": "WATCH",
-          "score": 22.8,
-          "price": 21.37,
+          "signal": "BUY1",
+          "score": 55.0,
+          "price": 21.515,
           "name": "iShares MSCI Philippines ETF",
           "entry": "17/12/2026"
         },
         "EPI": {
           "signal": "EXIT2",
-          "score": 12.2,
-          "price": 44.0,
+          "score": 12.8,
+          "price": 44.08,
           "name": "WisdomTree India Earnings Fund",
           "entry": "09/12/2026"
         },
         "EPOL": {
           "signal": "EXIT2",
-          "score": 4.8,
-          "price": 39.15,
+          "score": 8.6,
+          "price": 39.3,
           "name": "iShares MSCI Poland ETF",
           "entry": "16/11/2026"
         },
         "EPU": {
           "signal": "EXIT2",
-          "score": 9.1,
-          "price": 73.38,
+          "score": 15.9,
+          "price": 73.56,
           "name": "iShares MSCI Peru ETF",
           "entry": "10/12/2026"
         },
         "EWA": {
           "signal": "EXIT2",
-          "score": 7.8,
-          "price": 26.03,
+          "score": 13.5,
+          "price": 26.275,
           "name": "iShares MSCI Australia ETF",
           "entry": "10/12/2026"
         },
         "EWC": {
           "signal": "EXIT2",
-          "score": 12.0,
-          "price": 56.06,
+          "score": 17.7,
+          "price": 56.775,
           "name": "iShares MSCI Canada ETF",
           "entry": "10/12/2026"
         },
         "EWD": {
           "signal": "EXIT2",
-          "score": 10.0,
-          "price": 48.45,
+          "score": 14.4,
+          "price": 49.1489,
           "name": "iShares MSCI Sweden ETF",
           "entry": "10/12/2026"
         },
         "EWG": {
           "signal": "EXIT2",
-          "score": 9.1,
-          "price": 39.24,
+          "score": 14.6,
+          "price": 39.46,
           "name": "iShares MSCI Germany ETF",
           "entry": "10/12/2026"
         },
         "EWH": {
           "signal": "EXIT2",
-          "score": 7.5,
-          "price": 21.34,
+          "score": 11.1,
+          "price": 21.495,
           "name": "iShares MSCI Hong Kong ETF",
           "entry": "10/12/2026"
         },
         "EWI": {
           "signal": "EXIT2",
-          "score": 8.4,
-          "price": 53.48,
+          "score": 12.9,
+          "price": 53.82,
           "name": "iShares MSCI Italy ETF",
           "entry": "10/12/2026"
         },
         "EWJ": {
-          "signal": "EXIT1",
-          "score": 18.4,
-          "price": 88.37,
+          "signal": "BUY2",
+          "score": 49.1,
+          "price": 88.935,
           "name": "iShares MSCI Japan ETF",
           "entry": "17/12/2026"
         },
         "EWK": {
           "signal": "EXIT2",
-          "score": 13.9,
-          "price": 26.27,
+          "score": 20.8,
+          "price": 26.295,
           "name": "iShares MSCI Belgium ETF",
           "entry": "10/12/2026"
         },
         "EWL": {
           "signal": "EXIT2",
-          "score": 11.9,
-          "price": 60.84,
+          "score": 15.2,
+          "price": 61.205,
           "name": "iShares MSCI Switzerland ETF",
           "entry": "09/12/2026"
         },
         "EWM": {
-          "signal": "EXIT2",
-          "score": 11.5,
-          "price": 24.02,
+          "signal": "BUY2",
+          "score": 35.7,
+          "price": 24.1321,
           "name": "iShares MSCI Malaysia ETF",
-          "entry": "04/12/2026"
+          "entry": "18/12/2026"
         },
         "EWN": {
           "signal": "EXIT2",
-          "score": 10.0,
-          "price": 60.8,
+          "score": 12.9,
+          "price": 61.23,
           "name": "iShares MSCI Netherlands ETF",
           "entry": "12/11/2026"
         },
         "EWO": {
           "signal": "EXIT2",
-          "score": 2.7,
-          "price": 36.91,
+          "score": 7.8,
+          "price": 36.97,
           "name": "iShares MSCI Austria ETF",
           "entry": "03/12/2026"
         },
         "EWP": {
           "signal": "EXIT2",
-          "score": 9.3,
-          "price": 54.08,
+          "score": 14.5,
+          "price": 54.265,
           "name": "iShares MSCI Spain ETF",
           "entry": "08/12/2026"
         },
         "EWQ": {
           "signal": "EXIT2",
-          "score": 11.1,
-          "price": 40.93,
+          "score": 14.9,
+          "price": 41.2051,
           "name": "iShares MSCI France ETF",
           "entry": "10/12/2026"
         },
         "EWS": {
           "signal": "EXIT2",
-          "score": 1.8,
-          "price": 26.57,
+          "score": 3.6,
+          "price": 26.4926,
           "name": "iShares MSCI Singapore ETF",
           "entry": "12/11/2026"
         },
         "EWT": {
           "signal": "WATCH",
-          "score": 40.7,
-          "price": 80.3,
+          "score": 39.7,
+          "price": 78.765,
           "name": "iShares MSCI Taiwan ETF",
           "entry": "04/12/2026"
         },
         "EWU": {
           "signal": "EXIT2",
-          "score": 10.0,
-          "price": 44.78,
+          "score": 16.8,
+          "price": 44.985,
           "name": "iShares MSCI United Kingdom ETF",
           "entry": "10/12/2026"
         },
         "EWW": {
           "signal": "EXIT2",
-          "score": 6.1,
-          "price": 68.18,
+          "score": 9.2,
+          "price": 68.63,
           "name": "iShares MSCI Mexico ETF",
           "entry": "03/12/2026"
         },
         "EWY": {
-          "signal": "BUY2",
-          "score": 49.3,
-          "price": 128.78,
+          "signal": "EXIT2",
+          "score": 19.3,
+          "price": 125.76,
           "name": "iShares MSCI South Korea ETF",
-          "entry": "17/12/2026"
+          "entry": "18/12/2026"
         },
         "EWZ": {
           "signal": "BUY1",
-          "score": 50.0,
-          "price": 29.6,
+          "score": 62.7,
+          "price": 29.64,
           "name": "iShares MSCI Brazil ETF",
           "entry": "17/12/2026"
         },
         "EZA": {
           "signal": "EXIT2",
-          "score": 11.9,
-          "price": 59.29,
+          "score": 16.1,
+          "price": 59.61,
           "name": "iShares MSCI South Africa ETF",
           "entry": "10/12/2026"
         },
         "FM": {
           "signal": "WATCH",
-          "score": 25.0,
-          "price": 27.73,
+          "score": 30.0,
+          "price": 27.75,
           "name": "First Quantum Minerals Ltd.",
           "entry": "10/12/2026"
         },
         "GREK": {
           "signal": "EXIT2",
-          "score": 3.3,
-          "price": 73.2,
+          "score": 7.4,
+          "price": 73.65,
           "name": "Global X MSCI Greece ETF",
           "entry": "08/12/2026"
         },
         "ICLN": {
-          "signal": "EXIT1",
-          "score": 26.2,
-          "price": 14.92,
+          "signal": "BUY2",
+          "score": 59.2,
+          "price": 14.89,
           "name": "iShares Global Clean Energy ETF",
           "entry": "17/12/2026"
         },
         "ILF": {
-          "signal": "EXIT2",
-          "score": 9.8,
-          "price": 29.03,
+          "signal": "BUY2",
+          "score": 37.1,
+          "price": 29.205,
           "name": "iShares Latin America 40 ETF",
-          "entry": "10/12/2026"
+          "entry": "18/12/2026"
         },
         "NORW": {
           "signal": "EXIT2",
-          "score": 6.4,
-          "price": 33.86,
+          "score": 15.5,
+          "price": 34.485,
           "name": "Global X MSCI Norway ETF",
           "entry": "10/12/2026"
         },
         "QQQ": {
-          "signal": "BUY2",
-          "score": 46.7,
-          "price": 667.39,
+          "signal": "BUY1",
+          "score": 86.2,
+          "price": 676.22,
           "name": "Invesco QQQ Trust",
           "entry": "17/12/2026"
         },
         "SPLV": {
-          "signal": "EXIT2",
-          "score": 9.8,
-          "price": 74.17,
+          "signal": "BUY2",
+          "score": 43.9,
+          "price": 75.07,
           "name": "Invesco S&P 500 Low Volatility ETF",
-          "entry": "10/12/2026"
+          "entry": "18/12/2026"
         },
         "SPY": {
-          "signal": "EXIT1",
-          "score": 17.1,
-          "price": 719.14,
+          "signal": "BUY1",
+          "score": 64.3,
+          "price": 727.82,
           "name": "State Street SPDR S&P 500 ETF Trust",
           "entry": "17/12/2026"
         },
         "THD": {
           "signal": "EXIT2",
-          "score": 8.5,
-          "price": 64.78,
+          "score": 5.1,
+          "price": 64.265,
           "name": "iShares MSCI Thailand ETF",
           "entry": "28/09/2026"
         },
         "UAE": {
-          "signal": "BUY2",
-          "score": 70.9,
-          "price": 23.22,
+          "signal": "WATCH",
+          "score": 65.4,
+          "price": 23.165,
           "name": "iShares MSCI UAE ETF",
           "entry": "11/12/2026"
         },
         "VNM": {
           "signal": "WATCH",
-          "score": 8.8,
-          "price": 16.06,
+          "score": 7.2,
+          "price": 15.915,
           "name": "VanEck Vietnam ETF",
           "entry": "25/11/2026"
         },
         "VPL": {
           "signal": "EXIT2",
-          "score": 14.3,
-          "price": 102.76,
+          "score": 10.8,
+          "price": 99.635,
           "name": "Vanguard FTSE Pacific Index Fund ETF Shares",
           "entry": "10/12/2026"
         },
         "ADS": {
-          "signal": "EXIT2",
-          "score": 6.2,
-          "price": 160.85,
+          "signal": "BUY2",
+          "score": 33.6,
+          "price": 162.7,
           "name": "adidas AG",
-          "entry": "08/12/2026"
+          "entry": "17/12/2026"
         },
         "ADYEN": {
-          "signal": "EXIT2",
-          "score": 16.8,
-          "price": 812.5,
+          "signal": "BUY2",
+          "score": 46.8,
+          "price": 817.1,
           "name": "Adyen N.V.",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "AI": {
           "signal": "EXIT2",
-          "score": 14.1,
-          "price": 182.4,
+          "score": 15.8,
+          "price": 182.18,
           "name": "L'Air Liquide S.A.",
           "entry": "08/12/2026"
         },
         "AIR": {
           "signal": "EXIT1",
-          "score": 12.1,
-          "price": 197.56,
+          "score": 16.1,
+          "price": 199.48,
           "name": "Airbus SE",
           "entry": "17/12/2026"
         },
         "AM": {
           "signal": "WATCH",
-          "score": 59.4,
-          "price": 351.2,
+          "score": 66.6,
+          "price": 351.6,
           "name": "Dassault Aviation société anonyme",
           "entry": "16/12/2026"
         },
         "ARGX": {
-          "signal": "WATCH",
-          "score": 52.1,
-          "price": 1141.08,
+          "signal": "EXIT2",
+          "score": 28.9,
+          "price": 1134.21,
           "name": "argenx SE",
           "entry": "10/12/2026"
         },
         "ASML": {
           "signal": "BUY1",
-          "score": 73.6,
-          "price": 1206.4,
+          "score": 97.7,
+          "price": 1209.8,
           "name": "ASML Holding N.V.",
           "entry": "16/12/2026"
         },
         "BEI": {
           "signal": "EXIT2",
-          "score": 10.1,
-          "price": 76.52,
+          "score": 11.6,
+          "price": 77.2,
           "name": "Beiersdorf Aktiengesellschaft",
           "entry": "15/12/2026"
         },
         "CBK": {
           "signal": "BUY1",
-          "score": 12.1,
-          "price": 31.54,
+          "score": 22.2,
+          "price": 31.9,
           "name": "Commerzbank AG",
-          "entry": "15/12/2026"
+          "entry": "17/12/2026"
         },
         "DB1": {
           "signal": "EXIT2",
-          "score": 10.4,
-          "price": 308.4,
+          "score": 13.8,
+          "price": 312.4,
           "name": "Deutsche Börse AG",
           "entry": "10/12/2026"
         },
         "DSY": {
           "signal": "BUY1",
-          "score": 59.8,
-          "price": 23.18,
+          "score": 73.8,
+          "price": 23.43,
           "name": "Dassault Systèmes SE",
           "entry": "17/12/2026"
         },
         "DTE": {
           "signal": "BUY2",
-          "score": 50.1,
-          "price": 27.78,
+          "score": 63.0,
+          "price": 27.95,
           "name": "Deutsche Telekom AG",
           "entry": "23/11/2026"
         },
         "EL": {
           "signal": "EXIT2",
-          "score": -0.8,
-          "price": 157.3,
+          "score": -0.7,
+          "price": 157.4,
           "name": "EssilorLuxottica Société anonyme",
           "entry": "09/12/2026"
         },
         "ENR": {
           "signal": "BUY1",
-          "score": 92.2,
-          "price": 131.44,
+          "score": 101.7,
+          "price": 131.04,
           "name": "Siemens Energy AG",
           "entry": "16/12/2026"
         },
         "FER": {
           "signal": "EXIT1",
-          "score": 17.6,
-          "price": 56.28,
+          "score": 18.6,
+          "price": 56.02,
           "name": "Ferrovial N.V.",
           "entry": "08/12/2026"
         },
         "HEI": {
           "signal": "EXIT2",
-          "score": -0.3,
-          "price": 163.35,
+          "score": -0.4,
+          "price": 163.4,
           "name": "Heidelberg Materials AG",
           "entry": "13/12/2026"
         },
         "HO": {
-          "signal": "EXIT2",
-          "score": 19.9,
-          "price": 265.1,
+          "signal": "EXIT1",
+          "score": 24.4,
+          "price": 268.7,
           "name": "Thales S.A.",
-          "entry": "15/12/2026"
+          "entry": "17/12/2026"
         },
         "IFX": {
           "signal": "BUY1",
-          "score": 87.3,
-          "price": 48.705,
+          "score": 108.8,
+          "price": 50.0,
           "name": "Infineon Technologies AG",
           "entry": "16/12/2026"
         },
         "KNEBV": {
           "signal": "EXIT2",
-          "score": 15.9,
-          "price": 58.96,
+          "score": 20.0,
+          "price": 59.04,
           "name": "KONE Oyj",
           "entry": "13/12/2026"
         },
         "LDO": {
           "signal": "WATCH",
-          "score": 42.4,
-          "price": 56.11,
+          "score": 54.7,
+          "price": 56.94,
           "name": "Leonardo S.p.a.",
-          "entry": "15/12/2026"
+          "entry": "17/12/2026"
         },
         "LR": {
           "signal": "BUY1",
-          "score": 86.0,
-          "price": 135.9,
+          "score": 95.7,
+          "price": 135.85,
           "name": "Legrand SA",
           "entry": "16/12/2026"
         },
         "MC": {
           "signal": "EXIT2",
-          "score": 5.1,
-          "price": 366.35,
+          "score": 5.8,
+          "price": 368.05,
           "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
           "entry": "09/12/2026"
         },
         "NOKIA": {
           "signal": "BUY1",
-          "score": 93.8,
-          "price": 7.576,
+          "score": 111.0,
+          "price": 7.696,
           "name": "Nokia Oyj",
           "entry": "16/12/2026"
         },
         "OR": {
           "signal": "EXIT2",
-          "score": 14.1,
-          "price": 449.4,
+          "score": 17.7,
+          "price": 451.65,
           "name": "L'Oréal S.A.",
           "entry": "14/12/2026"
         },
         "PRX": {
           "signal": "BUY2",
-          "score": 54.4,
-          "price": 32.585,
+          "score": 62.3,
+          "price": 32.635,
           "name": "Prosus N.V.",
           "entry": "06/12/2026"
         },
         "PRY": {
           "signal": "EXIT1",
-          "score": 21.3,
-          "price": 105.0,
+          "score": 21.9,
+          "price": 104.45,
           "name": "Prysmian S.p.A.",
           "entry": "16/12/2026"
         },
         "RACE": {
-          "signal": "EXIT2",
-          "score": 8.4,
-          "price": 364.85,
+          "signal": "EXIT1",
+          "score": 16.6,
+          "price": 371.75,
           "name": "Ferrari N.V.",
-          "entry": "15/12/2026"
+          "entry": "17/12/2026"
         },
         "RHM": {
-          "signal": "WATCH",
-          "score": 22.2,
-          "price": 783.3,
+          "signal": "BUY1",
+          "score": 45.5,
+          "price": 776.4,
           "name": "Rheinmetall AG",
-          "entry": "25/11/2026"
+          "entry": "17/12/2026"
         },
         "RMS": {
           "signal": "EXIT2",
-          "score": 6.4,
-          "price": 1172.5,
+          "score": 7.2,
+          "price": 1172.0,
           "name": "Hermès International Société en commandite par actions",
           "entry": "06/12/2026"
         },
         "RYA": {
           "signal": "WATCH",
-          "score": 36.5,
-          "price": 26.23,
+          "score": 41.9,
+          "price": 26.26,
           "name": "Ryanair Holdings plc",
           "entry": "09/12/2026"
         },
         "SAF": {
           "signal": "EXIT1",
-          "score": 10.9,
-          "price": 310.8,
+          "score": 16.1,
+          "price": 313.2,
           "name": "Safran SA",
           "entry": "17/12/2026"
         },
         "SAP": {
           "signal": "EXIT2",
-          "score": 17.8,
-          "price": 185.68,
+          "score": 20.3,
+          "price": 187.2,
           "name": "SAP SE",
           "entry": "09/12/2026"
         },
         "SHL": {
           "signal": "BUY2",
-          "score": 54.1,
-          "price": 44.32,
+          "score": 58.3,
+          "price": 44.12,
           "name": "Siemens Healthineers AG",
           "entry": "16/12/2026"
         },
         "SIE": {
           "signal": "EXIT2",
-          "score": 13.4,
-          "price": 255.9,
+          "score": 15.0,
+          "price": 255.75,
           "name": "Siemens Aktiengesellschaft",
           "entry": "10/12/2026"
         },
         "SRT": {
-          "signal": "EXIT2",
-          "score": 31.8,
-          "price": 236.0,
+          "signal": "BUY2",
+          "score": 77.7,
+          "price": 238.5,
           "name": "Sartorius Aktiengesellschaft",
-          "entry": "17/12/2026"
+          "entry": "16/12/2026"
         },
         "SU": {
           "signal": "WATCH",
-          "score": 24.7,
-          "price": 230.35,
+          "score": 27.7,
+          "price": 230.8,
           "name": "Schneider Electric S.E.",
           "entry": "03/12/2026"
         },
         "UCG": {
           "signal": "BUY1",
-          "score": 64.7,
-          "price": 79.02,
+          "score": 74.9,
+          "price": 79.22,
           "name": "UniCredit S.p.A.",
           "entry": "16/12/2026"
         },
         "UMG": {
           "signal": "WATCH",
-          "score": 24.5,
-          "price": 17.51,
+          "score": 33.5,
+          "price": 17.605,
           "name": "Universal Music Group N.V.",
           "entry": "29/10/2026"
         },
         "SWDA_B": {
-          "signal": "BUY2",
-          "score": 43.3,
-          "price": 128.13,
+          "signal": "BUY1",
+          "score": 73.6,
+          "price": 130.16,
           "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
           "entry": "16/12/2026"
         },
         "XDWD": {
           "signal": "BUY2",
-          "score": 42.9,
-          "price": 140.094,
+          "score": 58.2,
+          "price": 142.292,
           "name": "Xtrackers MSCI World UCITS ETF 1C",
           "entry": "16/12/2026"
         },
         "CW8": {
           "signal": "BUY2",
-          "score": 42.4,
-          "price": 694.92,
+          "score": 58.7,
+          "price": 706.53,
           "name": "Amundi Index Solutions - Amundi MSCI World Swap UCITS ETF EU",
           "entry": "16/12/2026"
         },
         "IMEU": {
-          "signal": "EXIT2",
-          "score": 16.4,
-          "price": 39.685,
+          "signal": "BUY2",
+          "score": 43.6,
+          "price": 40.065,
           "name": "iShares Core MSCI Europe UCITS ETF EUR (Dist)",
-          "entry": "09/12/2026"
+          "entry": "17/12/2026"
         },
         "INAA": {
           "signal": "BUY2",
-          "score": 42.9,
-          "price": 124.1,
+          "score": 64.1,
+          "price": 126.61,
           "name": "iShares MSCI North America UCITS ETF USD (Dist)",
           "entry": "16/12/2026"
         }
