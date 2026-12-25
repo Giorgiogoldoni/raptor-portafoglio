@@ -2,7 +2,7 @@
   "initialized": true,
   "sources": {
     "RAPTOR One": {
-      "timestamp": "2026-12-25T12:51:30.669082",
+      "timestamp": "2026-12-25T19:07:42.181501",
       "regime": "NORMALE",
       "symbols": {
         "IAEX": {
@@ -4033,7 +4033,7 @@
       }
     },
     "RAPTOR Two": {
-      "timestamp": "2026-12-25T13:28:48.938531",
+      "timestamp": "2026-12-25T19:40:55.370288",
       "regime": "NORMALE",
       "symbols": {
         "DHS": {
@@ -4611,14 +4611,6 @@
           "price": 29.055,
           "name": "Xtrackers II Target Maturity Sept 2036 EUR Corporate Bond UCITS ETF 1D",
           "entry": "10/12 23:00"
-        },
-        "SP1": {
-          "zone": "LONG_EARLY",
-          "quality": false,
-          "score": 62.7,
-          "price": 10.358,
-          "name": "L&G S&P 100 UCITS ETF USD Acc",
-          "entry": "21/12 23:00"
         },
         "XNDQ": {
           "zone": "LONG_EARLY",
