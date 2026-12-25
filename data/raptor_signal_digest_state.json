@@ -4033,7 +4033,7 @@
       }
     },
     "RAPTOR Two": {
-      "timestamp": "2026-12-24T13:38:13.609117",
+      "timestamp": "2026-12-24T19:53:07.071849",
       "regime": "NORMALE",
       "symbols": {
         "DHS": {
@@ -4375,8 +4375,8 @@
         "BLOC": {
           "zone": "LONG_EARLY",
           "quality": false,
-          "score": 76.2,
-          "price": 3.574,
+          "score": 76.6,
+          "price": 3.6,
           "name": "WisdomTree Physical Crypto Mega Cap",
           "entry": "23/12 23:00"
         },
@@ -4440,15 +4440,15 @@
           "zone": "STOP",
           "quality": false,
           "score": 30.4,
-          "price": 1.6086,
+          "price": 1.624,
           "name": "WisdomTree Physical Cardano",
           "entry": "23/12 23:00"
         },
         "ADAW": {
           "zone": "LONG_EARLY",
           "quality": false,
-          "score": 81.9,
-          "price": 1.5054,
+          "score": 83.0,
+          "price": 1.5182,
           "name": "WisdomTree Physical Cardano",
           "entry": "16/12 23:00"
         },
@@ -4463,8 +4463,8 @@
         "WDOT": {
           "zone": "USCITA",
           "quality": false,
-          "score": 41.3,
-          "price": 0.316,
+          "score": 41.0,
+          "price": 0.318,
           "name": "WisdomTree Physical Polkadot",
           "entry": "23/12 23:00"
         },
@@ -4472,7 +4472,7 @@
           "zone": "STOP",
           "quality": false,
           "score": 30.4,
-          "price": 0.295,
+          "price": 0.297,
           "name": "WisdomTree Physical Polkadot",
           "entry": "23/12 23:00"
         },
@@ -4611,14 +4611,6 @@
           "price": 29.055,
           "name": "Xtrackers II Target Maturity Sept 2036 EUR Corporate Bond UCITS ETF 1D",
           "entry": "10/12 23:00"
-        },
-        "SP1": {
-          "zone": "LONG_EARLY",
-          "quality": false,
-          "score": 62.7,
-          "price": 10.358,
-          "name": "L&G S&P 100 UCITS ETF USD Acc",
-          "entry": "21/12 23:00"
         },
         "XNDQ": {
           "zone": "LONG_EARLY",
@@ -9837,12 +9829,12 @@
           "entry": "21/12 23:00"
         },
         "ICLN": {
-          "zone": "STOP",
+          "zone": "USCITA",
           "quality": false,
-          "score": 15.5,
-          "price": 14.88,
+          "score": 37.1,
+          "price": 14.95,
           "name": "",
-          "entry": "22/12 05:00"
+          "entry": "24/12 05:00"
         },
         "AIGA": {
           "zone": "LONG_CONF",
@@ -10591,11 +10583,11 @@
       }
     },
     "SniperChatGPT PAPER": {
-      "timestamp": "2026-12-24T02:26:51.984388+00:00",
+      "timestamp": "2026-12-24T21:37:30.138590+00:00",
       "paper_only": true,
-      "freshness": "STALE_OR_HOLIDAY",
-      "expected_last_market_date": "2026-12-23",
-      "observed_last_market_date": "2026-12-22",
+      "freshness": "OK",
+      "expected_last_market_date": "2026-12-24",
+      "observed_last_market_date": "2026-12-24",
       "positions": {
         "GBEU.MI": {
           "name": "WisdomTree Short GBP Long EUR",
@@ -10605,10 +10597,10 @@
           "entry_price": 32.345001220703125,
           "initial_atr": 0.00862188028918407,
           "stop_price": 32.32775746012476,
-          "holding_sessions": 8,
+          "holding_sessions": 9,
           "walking_false_streak": 0,
           "latest_close": 32.38000107,
-          "latest_price_date": "2026-12-22",
+          "latest_price_date": "2026-12-23",
           "unrealized_return_pct": 0.1082,
           "stop_distance_pct": 0.1616,
           "stop_alert": "URGENTE"
@@ -10623,10 +10615,10 @@
           "stop_price": 106.7701370262853,
           "holding_sessions": 6,
           "walking_false_streak": 0,
-          "latest_close": 111.44999695,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": 2.6527,
-          "stop_distance_pct": 4.3831,
+          "latest_close": 112.08000183,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": 3.2329,
+          "stop_distance_pct": 4.9732,
           "stop_alert": "OK"
         },
         "EUUS.MI": {
@@ -10639,10 +10631,10 @@
           "stop_price": 61.52890236461284,
           "holding_sessions": 7,
           "walking_false_streak": 0,
-          "latest_close": 62.45000076,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": 1.0027,
-          "stop_distance_pct": 1.497,
+          "latest_close": 62.59000015,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": 1.2292,
+          "stop_distance_pct": 1.7246,
           "stop_alert": "ATTENZIONE"
         },
         "CRRP.L": {
@@ -10653,12 +10645,12 @@
           "entry_price": 20.25,
           "initial_atr": 31.581461850304432,
           "stop_price": -42.912923700608864,
-          "holding_sessions": 5,
+          "holding_sessions": 6,
           "walking_false_streak": 0,
-          "latest_close": 19.88999939,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": -1.7778,
-          "stop_distance_pct": -146.3497,
+          "latest_close": 19.97500038,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": -1.358,
+          "stop_distance_pct": -146.5477,
           "stop_alert": "URGENTE"
         },
         "CRRY.MI": {
@@ -10671,10 +10663,10 @@
           "stop_price": 18.832418826334443,
           "holding_sessions": 6,
           "walking_false_streak": 1,
-          "latest_close": 19.26399994,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": -1.6239,
-          "stop_distance_pct": 2.2917,
+          "latest_close": 19.43199921,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": -0.766,
+          "stop_distance_pct": 3.1838,
           "stop_alert": "OK"
         },
         "EUS5.MI": {
@@ -10687,10 +10679,10 @@
           "stop_price": 125.72229421791354,
           "holding_sessions": 4,
           "walking_false_streak": 0,
-          "latest_close": 131.03999329,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": -0.2892,
-          "stop_distance_pct": 4.2297,
+          "latest_close": 132.27000427,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": 0.6468,
+          "stop_distance_pct": 5.2081,
           "stop_alert": "OK"
         },
         "EJP3.MI": {
@@ -10703,10 +10695,10 @@
           "stop_price": 4.809819801916342,
           "holding_sessions": 3,
           "walking_false_streak": 0,
-          "latest_close": 5.03700018,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": 2.3677,
-          "stop_distance_pct": 4.7233,
+          "latest_close": 5.04199982,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": 2.4693,
+          "stop_distance_pct": 4.8272,
           "stop_alert": "OK"
         },
         "WCCA.MI": {
@@ -10719,11 +10711,11 @@
           "stop_price": 27.902866248166394,
           "holding_sessions": 3,
           "walking_false_streak": 0,
-          "latest_close": 28.43499947,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": 1.0663,
-          "stop_distance_pct": 1.9071,
-          "stop_alert": "ATTENZIONE"
+          "latest_close": 28.53000069,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": 1.4039,
+          "stop_distance_pct": 2.2476,
+          "stop_alert": "OK"
         },
         "XBJF.DE": {
           "name": "WisdomTree Short CNY Long USD",
@@ -10733,12 +10725,12 @@
           "entry_price": 36.71200180053711,
           "initial_atr": 0.1641930229902016,
           "stop_price": 36.38361575455671,
-          "holding_sessions": 2,
+          "holding_sessions": 3,
           "walking_false_streak": 0,
-          "latest_close": 36.61800003,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": -0.2561,
-          "stop_distance_pct": 0.6442,
+          "latest_close": 36.69400024,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": -0.049,
+          "stop_distance_pct": 0.8531,
           "stop_alert": "URGENTE"
         },
         "3FB.MI": {
@@ -10751,10 +10743,10 @@
           "stop_price": 3.904039567332789,
           "holding_sessions": 2,
           "walking_false_streak": 0,
-          "latest_close": 4.52950001,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": 2.1999,
-          "stop_distance_pct": 16.0209,
+          "latest_close": 4.3915,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": -0.9138,
+          "stop_distance_pct": 12.4861,
           "stop_alert": "OK"
         },
         "3LFB.MI": {
@@ -10767,10 +10759,10 @@
           "stop_price": 33.13960919737352,
           "holding_sessions": 2,
           "walking_false_streak": 0,
-          "latest_close": 38.35499954,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": 2.732,
-          "stop_distance_pct": 15.7376,
+          "latest_close": 36.97000122,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": -0.9776,
+          "stop_distance_pct": 11.5584,
           "stop_alert": "OK"
         },
         "CARB.MI": {
@@ -10783,10 +10775,10 @@
           "stop_price": 26.539475666082215,
           "holding_sessions": 2,
           "walking_false_streak": 0,
-          "latest_close": 27.22500038,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": -0.6024,
-          "stop_distance_pct": 2.583,
+          "latest_close": 27.46999931,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": 0.2921,
+          "stop_distance_pct": 3.5062,
           "stop_alert": "OK"
         },
         "COFF.MI": {
@@ -10799,10 +10791,10 @@
           "stop_price": 58.66342214428484,
           "holding_sessions": 2,
           "walking_false_streak": 0,
-          "latest_close": 60.93999863,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": -1.7097,
-          "stop_distance_pct": 3.8807,
+          "latest_close": 63.13000107,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": 1.8226,
+          "stop_distance_pct": 7.6139,
           "stop_alert": "OK"
         },
         "ZINC.MI": {
@@ -10815,10 +10807,10 @@
           "stop_price": 11.351122316967805,
           "holding_sessions": 2,
           "walking_false_streak": 0,
-          "latest_close": 11.80000019,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": 0.9583,
-          "stop_distance_pct": 3.9545,
+          "latest_close": 11.93999958,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": 2.1561,
+          "stop_distance_pct": 5.1878,
           "stop_alert": "OK"
         },
         "AIGS.MI": {
@@ -10831,10 +10823,10 @@
           "stop_price": 6.589096904298357,
           "holding_sessions": 1,
           "walking_false_streak": 0,
-          "latest_close": 6.75199986,
-          "latest_price_date": "2026-12-22",
-          "unrealized_return_pct": 0.4463,
-          "stop_distance_pct": 2.4723,
+          "latest_close": 6.80800009,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": 1.2794,
+          "stop_distance_pct": 3.3222,
           "stop_alert": "OK"
         },
         "CO2.MI": {
@@ -10845,20 +10837,32 @@
           "entry_price": 81.48999786376953,
           "initial_atr": 0.693143451698809,
           "stop_price": 80.10371096037191,
-          "holding_sessions": 1,
+          "holding_sessions": 2,
           "walking_false_streak": 0,
           "latest_close": 81.48999786,
-          "latest_price_date": "2026-12-22",
+          "latest_price_date": "2026-12-23",
           "unrealized_return_pct": 0.0,
           "stop_distance_pct": 1.7306,
+          "stop_alert": "ATTENZIONE"
+        },
+        "SNIK.MI": {
+          "name": "WisdomTree Nickel 1x Daily Short",
+          "category": "MATERIE_PRIME_SHORT",
+          "signal_date": "2026-12-22",
+          "entry_date": "2026-12-23",
+          "entry_price": 6.692999839782715,
+          "initial_atr": 0.052291824230368815,
+          "stop_price": 6.588416191321977,
+          "holding_sessions": 1,
+          "walking_false_streak": 0,
+          "latest_close": 6.69299984,
+          "latest_price_date": "2026-12-23",
+          "unrealized_return_pct": 0.0,
+          "stop_distance_pct": 1.5874,
           "stop_alert": "ATTENZIONE"
         }
       },
       "pending_entries": {
-        "SNIK.MI": {
-          "signal_date": "2026-12-22",
-          "atr": 0.052291824230368815
-        },
         "3CFL.MI": {
           "signal_date": "2026-12-23",
           "atr": 0.6145706114745277
