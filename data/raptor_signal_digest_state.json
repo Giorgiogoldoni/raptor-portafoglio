@@ -2,7 +2,7 @@
   "initialized": true,
   "sources": {
     "RAPTOR One": {
-      "timestamp": "2026-12-24T19:24:08.220005",
+      "timestamp": "2026-12-25T12:51:30.669082",
       "regime": "NORMALE",
       "symbols": {
         "IAEX": {
@@ -3394,9 +3394,9 @@
           "entry": "22/12/2026"
         },
         "IMOM": {
-          "signal": "EXIT1",
-          "score": 9.8,
-          "price": 33.7985,
+          "signal": "BUY2",
+          "score": 72.6,
+          "price": 33.799,
           "name": "Alpha Architect International Quantitative Momentum ETF",
           "entry": "18/12/2026"
         },
@@ -3472,8 +3472,8 @@
         },
         "EPHE": {
           "signal": "BUY1",
-          "score": 67.3,
-          "price": 21.7238,
+          "score": 67.1,
+          "price": 21.72,
           "name": "iShares MSCI Philippines ETF",
           "entry": "22/12/2026"
         },
@@ -3571,7 +3571,7 @@
         "EWN": {
           "signal": "BUY1",
           "score": 74.3,
-          "price": 61.965,
+          "price": 61.97,
           "name": "iShares MSCI Netherlands ETF",
           "entry": "24/12/2026"
         },
@@ -3675,8 +3675,8 @@
         },
         "NORW": {
           "signal": "BUY2",
-          "score": 77.2,
-          "price": 35.587,
+          "score": 77.3,
+          "price": 35.59,
           "name": "Global X MSCI Norway ETF",
           "entry": "21/12/2026"
         },
@@ -4033,7 +4033,7 @@
       }
     },
     "RAPTOR Two": {
-      "timestamp": "2026-12-24T19:53:07.071849",
+      "timestamp": "2026-12-25T13:28:48.938531",
       "regime": "NORMALE",
       "symbols": {
         "DHS": {
@@ -4191,8 +4191,8 @@
         "EGRW": {
           "zone": "LONG_EARLY",
           "quality": true,
-          "score": 67.5,
-          "price": 22.2225,
+          "score": 80.2,
+          "price": 22.3525,
           "name": "WisdomTree Eurozone Quality Dividend Growth UCITS ETF - EUR",
           "entry": "21/12 00:00"
         },
@@ -4373,12 +4373,12 @@
           "entry": "21/12 23:00"
         },
         "BLOC": {
-          "zone": "LONG_EARLY",
+          "zone": "USCITA",
           "quality": false,
-          "score": 76.6,
-          "price": 3.6,
+          "score": 17.8,
+          "price": 3.416,
           "name": "WisdomTree Physical Crypto Mega Cap",
-          "entry": "23/12 23:00"
+          "entry": "21/12 23:00"
         },
         "DGRP": {
           "zone": "USCITA",
@@ -4407,7 +4407,7 @@
         "DXJA": {
           "zone": "LONG_CONF",
           "quality": false,
-          "score": 103.8,
+          "score": 104.0,
           "price": 71.44,
           "name": "WisdomTree Japan Equity UCITS ETF - USD Hedged Acc",
           "entry": "21/12 00:00"
@@ -4437,18 +4437,18 @@
           "entry": "14/12 23:00"
         },
         "WADA": {
-          "zone": "STOP",
+          "zone": "USCITA",
           "quality": false,
-          "score": 30.4,
-          "price": 1.624,
+          "score": 28.5,
+          "price": 1.8364,
           "name": "WisdomTree Physical Cardano",
-          "entry": "23/12 23:00"
+          "entry": "22/11 23:00"
         },
         "ADAW": {
           "zone": "LONG_EARLY",
           "quality": false,
-          "score": 83.0,
-          "price": 1.5182,
+          "score": 68.7,
+          "price": 1.4958,
           "name": "WisdomTree Physical Cardano",
           "entry": "16/12 23:00"
         },
@@ -4463,24 +4463,24 @@
         "WDOT": {
           "zone": "USCITA",
           "quality": false,
-          "score": 41.0,
-          "price": 0.318,
+          "score": 30.4,
+          "price": 0.313,
           "name": "WisdomTree Physical Polkadot",
           "entry": "23/12 23:00"
         },
         "DOTW": {
-          "zone": "STOP",
+          "zone": "USCITA",
           "quality": false,
-          "score": 30.4,
-          "price": 0.297,
+          "score": 28.5,
+          "price": 0.324,
           "name": "WisdomTree Physical Polkadot",
-          "entry": "23/12 23:00"
+          "entry": "07/12 23:00"
         },
         "CODO": {
           "zone": "GRIGIA",
           "quality": false,
-          "score": 34.5,
-          "price": 97.875,
+          "score": 52.2,
+          "price": 97.99,
           "name": "WisdomTree AT1 CoCo Bond UCITS ETF - USD Hedged",
           "entry": "10/12 00:00"
         },
@@ -4611,6 +4611,14 @@
           "price": 29.055,
           "name": "Xtrackers II Target Maturity Sept 2036 EUR Corporate Bond UCITS ETF 1D",
           "entry": "10/12 23:00"
+        },
+        "SP1": {
+          "zone": "LONG_EARLY",
+          "quality": false,
+          "score": 62.7,
+          "price": 10.358,
+          "name": "L&G S&P 100 UCITS ETF USD Acc",
+          "entry": "21/12 23:00"
         },
         "XNDQ": {
           "zone": "LONG_EARLY",
@@ -10471,24 +10479,24 @@
         "USFR": {
           "zone": "LONG_CONF",
           "quality": false,
-          "score": 102.1,
-          "price": 50.79,
+          "score": 81.6,
+          "price": 50.78,
           "name": "WisdomTree USD Floating Rate Treasury Bond UCITS ETF - USD",
           "entry": "12/11 00:00"
         },
         "WENG": {
           "zone": "STOP",
           "quality": false,
-          "score": 30.7,
-          "price": 1202.0,
+          "score": 32.7,
+          "price": 1216.8,
           "name": "WisdomTree Strategic Metals UCITS ETF - GBP Hedged Acc",
           "entry": "07/12 00:00"
         },
         "WENP": {
           "zone": "STOP",
           "quality": false,
-          "score": 28.3,
-          "price": 1016.4,
+          "score": 40.6,
+          "price": 1028.6,
           "name": "WisdomTree Strategic Metals UCITS ETF - GBP Hedged",
           "entry": "10/12 00:00"
         },
@@ -10583,11 +10591,11 @@
       }
     },
     "SniperChatGPT PAPER": {
-      "timestamp": "2026-12-24T21:37:30.138590+00:00",
+      "timestamp": "2026-12-25T02:27:40.670576+00:00",
       "paper_only": true,
-      "freshness": "OK",
+      "freshness": "STALE_OR_HOLIDAY",
       "expected_last_market_date": "2026-12-24",
-      "observed_last_market_date": "2026-12-24",
+      "observed_last_market_date": "2026-12-23",
       "positions": {
         "GBEU.MI": {
           "name": "WisdomTree Short GBP Long EUR",
