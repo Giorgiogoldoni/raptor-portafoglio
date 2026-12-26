@@ -10583,11 +10583,11 @@
       }
     },
     "SniperChatGPT PAPER": {
-      "timestamp": "2026-12-25T02:27:40.670576+00:00",
+      "timestamp": "2026-12-25T21:39:36.671166+00:00",
       "paper_only": true,
       "freshness": "STALE_OR_HOLIDAY",
-      "expected_last_market_date": "2026-12-24",
-      "observed_last_market_date": "2026-12-23",
+      "expected_last_market_date": "2026-12-25",
+      "observed_last_market_date": "2026-12-24",
       "positions": {
         "GBEU.MI": {
           "name": "WisdomTree Short GBP Long EUR",
@@ -10645,12 +10645,12 @@
           "entry_price": 20.25,
           "initial_atr": 31.581461850304432,
           "stop_price": -42.912923700608864,
-          "holding_sessions": 6,
+          "holding_sessions": 7,
           "walking_false_streak": 0,
-          "latest_close": 19.97500038,
-          "latest_price_date": "2026-12-23",
-          "unrealized_return_pct": -1.358,
-          "stop_distance_pct": -146.5477,
+          "latest_close": 19.99500084,
+          "latest_price_date": "2026-12-24",
+          "unrealized_return_pct": -1.2593,
+          "stop_distance_pct": -146.5944,
           "stop_alert": "URGENTE"
         },
         "CRRY.MI": {
