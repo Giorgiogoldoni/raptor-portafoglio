@@ -2,7 +2,7 @@
   "initialized": true,
   "sources": {
     "RAPTOR One": {
-      "timestamp": "2026-12-31T13:41:23.450570",
+      "timestamp": "2026-12-31T20:44:51.196896",
       "regime": "NORMALE",
       "symbols": {
         "IAEX": {
@@ -34,9 +34,9 @@
           "entry": "21/12/2026"
         },
         "GXDW": {
-          "signal": "BUY2",
-          "score": 74.9,
-          "price": 23.901,
+          "signal": "WATCH",
+          "score": 38.6,
+          "price": 23.53,
           "name": "Global X Dorsey Wright Thematic ETF",
           "entry": "17/12/2026"
         },
@@ -3380,30 +3380,30 @@
           "entry": "16/12/2026"
         },
         "EIDO": {
-          "signal": "WATCH",
-          "score": 19.1,
-          "price": 10.09,
+          "signal": "EXIT1",
+          "score": 2.9,
+          "price": 10.035,
           "name": "iShares MSCI Indonesia ETF",
           "entry": "18/12/2026"
         },
         "EIRL": {
           "signal": "BUY1",
-          "score": 45.3,
-          "price": 77.0,
+          "score": 32.5,
+          "price": 76.13,
           "name": "iShares MSCI Ireland ETF",
           "entry": "30/12/2026"
         },
         "IMOM": {
-          "signal": "BUY2",
-          "score": 54.1,
-          "price": 33.825,
+          "signal": "WATCH",
+          "score": 30.0,
+          "price": 33.56,
           "name": "Alpha Architect International Quantitative Momentum ETF",
           "entry": "18/12/2026"
         },
         "DBMFE": {
           "signal": "BUY2",
-          "score": 70.5,
-          "price": 139.54,
+          "score": 67.7,
+          "price": 139.09,
           "name": "iMGP DBi Managed Futures R EUR ETF",
           "entry": "09/12/2026"
         },
@@ -3458,274 +3458,274 @@
         },
         "EIS": {
           "signal": "WATCH",
-          "score": 21.2,
-          "price": 111.51,
+          "score": 14.5,
+          "price": 109.87,
           "name": "iShares MSCI Israel ETF",
-          "entry": "16/12/2026"
+          "entry": "31/12/2026"
         },
         "ENZL": {
-          "signal": "BUY2",
-          "score": 49.7,
-          "price": 45.09,
+          "signal": "WATCH",
+          "score": 30.0,
+          "price": 44.698,
           "name": "iShares MSCI New Zealand ETF",
           "entry": "17/12/2026"
         },
         "EPHE": {
           "signal": "WATCH",
-          "score": 40.1,
-          "price": 21.84,
+          "score": 39.0,
+          "price": 21.795,
           "name": "iShares MSCI Philippines ETF",
           "entry": "22/12/2026"
         },
         "EPI": {
           "signal": "EXIT2",
-          "score": 5.0,
-          "price": 42.28,
+          "score": 5.5,
+          "price": 42.32,
           "name": "WisdomTree India Earnings Fund",
           "entry": "09/12/2026"
         },
         "EPOL": {
           "signal": "WATCH",
-          "score": 32.5,
-          "price": 40.53,
+          "score": 28.5,
+          "price": 40.27,
           "name": "iShares MSCI Poland ETF",
           "entry": "23/12/2026"
         },
         "EPU": {
-          "signal": "EXIT2",
-          "score": 1.4,
-          "price": 72.22,
+          "signal": "WATCH",
+          "score": 16.0,
+          "price": 73.925,
           "name": "iShares MSCI Peru ETF",
           "entry": "10/12/2026"
         },
         "EWA": {
           "signal": "WATCH",
-          "score": 23.9,
-          "price": 26.88,
+          "score": 13.8,
+          "price": 26.71,
           "name": "iShares MSCI Australia ETF",
           "entry": "21/12/2026"
         },
         "EWC": {
-          "signal": "WATCH",
-          "score": 37.1,
-          "price": 57.58,
+          "signal": "BUY1",
+          "score": 45.3,
+          "price": 57.155,
           "name": "iShares MSCI Canada ETF",
-          "entry": "21/12/2026"
+          "entry": "31/12/2026"
         },
         "EWD": {
           "signal": "WATCH",
-          "score": 31.3,
-          "price": 50.41,
+          "score": 18.9,
+          "price": 50.155,
           "name": "iShares MSCI Sweden ETF",
           "entry": "21/12/2026"
         },
         "EWG": {
-          "signal": "WATCH",
-          "score": 40.4,
-          "price": 40.69,
+          "signal": "BUY1",
+          "score": 45.1,
+          "price": 40.245,
           "name": "iShares MSCI Germany ETF",
-          "entry": "21/12/2026"
+          "entry": "31/12/2026"
         },
         "EWH": {
-          "signal": "BUY2",
-          "score": 50.4,
-          "price": 22.13,
+          "signal": "WATCH",
+          "score": 38.1,
+          "price": 22.155,
           "name": "iShares MSCI Hong Kong ETF",
           "entry": "22/12/2026"
         },
         "EWI": {
           "signal": "WATCH",
-          "score": 33.6,
-          "price": 55.35,
+          "score": 28.4,
+          "price": 54.855,
           "name": "iShares MSCI Italy ETF",
-          "entry": "21/12/2026"
+          "entry": "31/12/2026"
         },
         "EWJ": {
-          "signal": "BUY2",
-          "score": 52.6,
-          "price": 89.78,
+          "signal": "WATCH",
+          "score": 31.1,
+          "price": 89.3,
           "name": "iShares MSCI Japan ETF",
           "entry": "17/12/2026"
         },
         "EWK": {
           "signal": "EXIT2",
-          "score": 17.9,
-          "price": 26.67,
+          "score": 10.9,
+          "price": 26.49,
           "name": "iShares MSCI Belgium ETF",
           "entry": "30/12/2026"
         },
         "EWL": {
           "signal": "WATCH",
-          "score": 22.7,
-          "price": 62.24,
+          "score": 17.7,
+          "price": 61.81,
           "name": "iShares MSCI Switzerland ETF",
-          "entry": "21/12/2026"
+          "entry": "31/12/2026"
         },
         "EWM": {
           "signal": "WATCH",
-          "score": 45.4,
-          "price": 25.12,
+          "score": 61.3,
+          "price": 25.41,
           "name": "iShares MSCI Malaysia ETF",
           "entry": "22/12/2026"
         },
         "EWN": {
           "signal": "BUY1",
-          "score": 55.1,
-          "price": 61.12,
+          "score": 45.2,
+          "price": 60.725,
           "name": "iShares MSCI Netherlands ETF",
           "entry": "29/12/2026"
         },
         "EWO": {
-          "signal": "WATCH",
-          "score": 30.3,
-          "price": 37.86,
+          "signal": "BUY1",
+          "score": 36.9,
+          "price": 37.361,
           "name": "iShares MSCI Austria ETF",
-          "entry": "24/12/2026"
+          "entry": "31/12/2026"
         },
         "EWP": {
           "signal": "WATCH",
-          "score": 19.9,
-          "price": 55.42,
+          "score": 15.2,
+          "price": 54.75,
           "name": "iShares MSCI Spain ETF",
-          "entry": "22/12/2026"
+          "entry": "31/12/2026"
         },
         "EWQ": {
-          "signal": "BUY1",
-          "score": 44.4,
-          "price": 41.93,
+          "signal": "WATCH",
+          "score": 24.8,
+          "price": 41.69,
           "name": "iShares MSCI France ETF",
           "entry": "30/12/2026"
         },
         "EWS": {
           "signal": "BUY1",
-          "score": 35.5,
-          "price": 26.83,
+          "score": 33.3,
+          "price": 26.885,
           "name": "iShares MSCI Singapore ETF",
           "entry": "30/12/2026"
         },
         "EWT": {
           "signal": "WATCH",
-          "score": 3.4,
-          "price": 75.65,
+          "score": 2.3,
+          "price": 75.09,
           "name": "iShares MSCI Taiwan ETF",
           "entry": "04/12/2026"
         },
         "EWU": {
           "signal": "BUY1",
-          "score": 46.7,
-          "price": 45.82,
+          "score": 47.1,
+          "price": 45.87,
           "name": "iShares MSCI United Kingdom ETF",
-          "entry": "30/12/2026"
+          "entry": "31/12/2026"
         },
         "EWW": {
           "signal": "WATCH",
-          "score": 18.0,
-          "price": 70.35,
+          "score": 24.8,
+          "price": 70.38,
           "name": "iShares MSCI Mexico ETF",
           "entry": "21/12/2026"
         },
         "EWY": {
           "signal": "EXIT2",
-          "score": 8.1,
-          "price": 123.73,
+          "score": 1.5,
+          "price": 123.09,
           "name": "iShares MSCI South Korea ETF",
           "entry": "18/12/2026"
         },
         "EWZ": {
           "signal": "WATCH",
-          "score": 24.5,
-          "price": 29.98,
+          "score": 24.7,
+          "price": 29.9261,
           "name": "iShares MSCI Brazil ETF",
           "entry": "17/12/2026"
         },
         "EZA": {
           "signal": "EXIT2",
-          "score": 9.8,
-          "price": 59.17,
+          "score": 3.4,
+          "price": 59.295,
           "name": "iShares MSCI South Africa ETF",
           "entry": "28/12/2026"
         },
         "FM": {
-          "signal": "WATCH",
-          "score": 5.8,
-          "price": 26.99,
+          "signal": "BUY1",
+          "score": 94.3,
+          "price": 29.36,
           "name": "First Quantum Minerals Ltd.",
-          "entry": "10/12/2026"
+          "entry": "31/12/2026"
         },
         "GREK": {
-          "signal": "WATCH",
-          "score": 1.5,
-          "price": 70.88,
+          "signal": "EXIT2",
+          "score": 1.1,
+          "price": 70.67,
           "name": "Global X MSCI Greece ETF",
           "entry": "30/12/2026"
         },
         "ICLN": {
-          "signal": "EXIT1",
-          "score": 8.5,
-          "price": 14.73,
+          "signal": "EXIT2",
+          "score": 7.5,
+          "price": 14.645,
           "name": "iShares Global Clean Energy ETF",
-          "entry": "17/12/2026"
+          "entry": "31/12/2026"
         },
         "ILF": {
-          "signal": "WATCH",
-          "score": 21.3,
-          "price": 29.52,
+          "signal": "EXIT1",
+          "score": 13.9,
+          "price": 29.495,
           "name": "iShares Latin America 40 ETF",
           "entry": "18/12/2026"
         },
         "NORW": {
           "signal": "WATCH",
-          "score": 23.6,
-          "price": 34.46,
+          "score": 17.9,
+          "price": 34.385,
           "name": "Global X MSCI Norway ETF",
           "entry": "30/12/2026"
         },
         "QQQ": {
           "signal": "WATCH",
-          "score": 31.6,
-          "price": 669.63,
+          "score": 24.9,
+          "price": 660.705,
           "name": "Invesco QQQ Trust",
-          "entry": "17/12/2026"
+          "entry": "31/12/2026"
         },
         "SPLV": {
           "signal": "WATCH",
-          "score": 25.7,
-          "price": 75.44,
+          "score": 17.3,
+          "price": 74.72,
           "name": "Invesco S&P 500 Low Volatility ETF",
-          "entry": "18/12/2026"
+          "entry": "31/12/2026"
         },
         "SPY": {
           "signal": "WATCH",
-          "score": 35.1,
-          "price": 729.61,
+          "score": 24.8,
+          "price": 721.6099,
           "name": "State Street SPDR S&P 500 ETF Trust",
-          "entry": "17/12/2026"
+          "entry": "31/12/2026"
         },
         "THD": {
           "signal": "BUY1",
-          "score": 62.4,
-          "price": 66.03,
+          "score": 53.7,
+          "price": 65.545,
           "name": "iShares MSCI Thailand ETF",
-          "entry": "29/12/2026"
+          "entry": "31/12/2026"
         },
         "UAE": {
-          "signal": "BUY2",
-          "score": 69.2,
-          "price": 23.29,
+          "signal": "WATCH",
+          "score": 36.7,
+          "price": 23.27,
           "name": "iShares MSCI UAE ETF",
           "entry": "11/12/2026"
         },
         "VNM": {
           "signal": "EXIT2",
-          "score": -0.6,
-          "price": 14.89,
+          "score": 3.1,
+          "price": 14.925,
           "name": "VanEck Vietnam ETF",
           "entry": "25/11/2026"
         },
         "VPL": {
           "signal": "EXIT2",
-          "score": 3.0,
-          "price": 100.26,
+          "score": -1.6,
+          "price": 99.78,
           "name": "Vanguard FTSE Pacific Index Fund ETF Shares",
           "entry": "10/12/2026"
         },
@@ -3766,8 +3766,8 @@
         },
         "ARGX": {
           "signal": "EXIT1",
-          "score": 33.2,
-          "price": 1154.76,
+          "score": 10.8,
+          "price": 1148.511,
           "name": "argenx SE",
           "entry": "22/12/2026"
         },
