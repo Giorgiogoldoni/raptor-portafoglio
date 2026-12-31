@@ -1,66 +1,66 @@
 {
   "LCOP.MI": {
     "zona": "LONG",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "2PAL.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "NCLR.MI": {
-    "zona": "LONG",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "zona": "USCITA",
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "HSTE.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "INDO.MI": {
     "zona": "LONG",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "BATT.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "HIM3.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "INRG.MI": {
     "zona": "LONG",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "XFVT.MI": {
     "zona": "WATCH",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "LCOC.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "XWTS.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "XEON.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "XNAS.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "MLAY.DE": {
     "zona": "USCITA",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "WRNW.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   },
   "WRTY.MI": {
     "zona": "USCITA",
-    "last_sent": "2026-12-30T21:36:08.676801"
+    "last_sent": "2026-12-31T15:02:09.003953"
   }
 }
