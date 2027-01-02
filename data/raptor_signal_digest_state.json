@@ -4033,7 +4033,7 @@
       }
     },
     "RAPTOR Two": {
-      "timestamp": "2027-01-01T14:48:23.142742",
+      "timestamp": "2027-01-01T21:38:48.725745",
       "regime": "NORMALE",
       "symbols": {
         "DHS": {
@@ -10591,11 +10591,11 @@
       }
     },
     "SniperChatGPT PAPER": {
-      "timestamp": "2027-01-01T02:40:04.286399+00:00",
+      "timestamp": "2027-01-01T22:29:32.697447+00:00",
       "paper_only": true,
       "freshness": "STALE_OR_HOLIDAY",
-      "expected_last_market_date": "2026-12-31",
-      "observed_last_market_date": "2026-12-30",
+      "expected_last_market_date": "2027-01-01",
+      "observed_last_market_date": "2026-12-31",
       "positions": {
         "EUS3.MI": {
           "name": "WisdomTree Long USD Short EUR 3x Daily",
@@ -10612,22 +10612,6 @@
           "unrealized_return_pct": 5.1856,
           "stop_distance_pct": 6.9587,
           "stop_alert": "OK"
-        },
-        "CRRP.L": {
-          "name": "WisdomTree Enhanced Commodity Carry - GBP Daily Hedged",
-          "category": "MATERIE_PRIME_1X",
-          "signal_date": "2026-12-14",
-          "entry_date": "2026-12-15",
-          "entry_price": 20.25,
-          "initial_atr": 31.581461850304432,
-          "stop_price": -42.912923700608864,
-          "holding_sessions": 9,
-          "walking_false_streak": 0,
-          "latest_close": 20.40250015,
-          "latest_price_date": "2026-12-30",
-          "unrealized_return_pct": 0.7531,
-          "stop_distance_pct": -147.544,
-          "stop_alert": "URGENTE"
         },
         "EJP3.MI": {
           "name": "WisdomTree Long JPY Short EUR 3x Daily",
